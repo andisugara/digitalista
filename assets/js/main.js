@@ -48,20 +48,38 @@ function initNavbar() {
 }
 
 function initActiveNavLink() {
-  const path = window.location.pathname;
-  const navLinks = document.querySelectorAll('.nav-item');
+  const rawPath = window.location.pathname.replace(/\/$/, '') || '/';
+  const navLinks = document.querySelectorAll('.nav-item, .mobile-nav-link');
 
   navLinks.forEach(link => {
     const href = link.getAttribute('href');
     if (!href) return;
-    
-    // Check if current path matches link href
-    const isCurrent = path.endsWith(href) || 
-      (href === 'index.html' && (path.endsWith('/') || path.endsWith('/index') || path === '')) ||
-      (path.includes(href.replace('.html', '')));
+    const cleanHref = href.replace(/\/$/, '') || '/';
+
+    // Match root/homepage
+    const isHome = (cleanHref === '/' || cleanHref === '/index.html' || cleanHref === 'index.html') &&
+                   (rawPath === '/' || rawPath === '/index' || rawPath === '/index.html');
+
+    // Match subpages
+    const isAbout = (cleanHref === '/about' || cleanHref === '/tentang' || cleanHref === 'tentang.html' || cleanHref === 'about.html') &&
+                    (rawPath === '/about' || rawPath === '/tentang' || rawPath === '/tentang.html' || rawPath === '/about.html');
+
+    const isLayanan = (cleanHref === '/layanan' || cleanHref === 'layanan.html') &&
+                      (rawPath === '/layanan' || rawPath === '/layanan.html');
+
+    const isPortfolio = (cleanHref === '/portfolio' || cleanHref === 'portfolio.html') &&
+                        (rawPath === '/portfolio' || rawPath === '/portfolio.html');
+
+    const isKontak = (cleanHref === '/kontak' || cleanHref === 'kontak.html') &&
+                     (rawPath === '/kontak' || rawPath === '/kontak.html');
+
+    const isCurrent = isHome || isAbout || isLayanan || isPortfolio || isKontak;
 
     if (isCurrent) {
-      link.classList.add('text-brand-purple', 'font-bold', 'border-b-2', 'border-brand-purple', 'pb-1');
+      link.classList.add('text-brand-purple', 'font-bold');
+      if (link.classList.contains('nav-item')) {
+        link.classList.add('border-b-2', 'border-brand-purple', 'pb-1');
+      }
       link.classList.remove('text-slate-700');
     }
   });

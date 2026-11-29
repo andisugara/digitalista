@@ -12,35 +12,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
-  <!-- Tailwind CSS via CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            brand: {
-              pink: '#FF4D80',
-              purple: '#5C34FC',
-              violet: '#7C3AED',
-              indigo: '#4F46E5',
-              cyan: '#38BDF8',
-              blue: '#2563EB',
-              dark: '#0A0E1A',
-              card: '#111827',
-              gray: '#64748B',
-              light: '#F8FAFC'
-            }
-          },
-          fontFamily: {
-            heading: ['Outfit', 'sans-serif'],
-            sans: ['"Plus Jakarta Sans"', 'sans-serif']
-          }
-        }
-      }
-    }
-  </script>
-  <link rel="stylesheet" href="assets/css/style.css">
+  <!-- Precompiled Production CSS (Tailwind + Brand Utilities, Zero JS Dependency, Instant Mobile Render) -->
+  <link rel="stylesheet" href="/assets/css/bundle.min.css">
+  <link rel="stylesheet" href="assets/css/bundle.min.css">
 </head>
 <body class="bg-slate-50 text-slate-800 antialiased selection:bg-brand-pink selection:text-white">
 
@@ -62,20 +36,20 @@
   <!-- Sticky Navbar -->
   <header id="navbar" class="sticky top-0 z-40 transition-smooth py-5 bg-white/95 backdrop-blur-md border-b border-slate-100 shadow-xs">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
-      <a href="index.html" class="flex items-center gap-3 group">
+      <a href="/" class="flex items-center gap-3 group">
         <img src="assets/logo/logo-wide.svg" alt="Digitalista Indonesia" class="h-10 sm:h-12 w-auto object-contain transition-transform group-hover:scale-105">
       </a>
 
       <nav class="hidden lg:flex items-center gap-8 text-sm font-semibold text-slate-700">
-        <a href="index.html" class="nav-item hover:text-brand-purple transition-colors">Beranda</a>
-        <a href="tentang.html" class="nav-item hover:text-brand-purple transition-colors">Tentang Kami</a>
-        <a href="layanan.html" class="nav-item hover:text-brand-purple transition-colors">Layanan & Harga</a>
-        <a href="portfolio.html" class="nav-item hover:text-brand-purple transition-colors">Portfolio & Klien</a>
-        <a href="kontak.html" class="nav-item hover:text-brand-purple transition-colors">Kontak</a>
+        <a href="/" class="nav-item hover:text-brand-purple transition-colors">Beranda</a>
+        <a href="/about" class="nav-item hover:text-brand-purple transition-colors">Tentang Kami</a>
+        <a href="/layanan" class="nav-item hover:text-brand-purple transition-colors">Layanan & Harga</a>
+        <a href="/portfolio" class="nav-item hover:text-brand-purple transition-colors">Portfolio & Klien</a>
+        <a href="/kontak" class="nav-item hover:text-brand-purple transition-colors">Kontak</a>
       </nav>
 
       <div class="hidden lg:flex items-center gap-3">
-        <a href="kontak.html" class="inline-flex items-center justify-center px-5 py-2.5 rounded-full text-sm font-bold text-white bg-gradient-digitalista shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5">
+        <a href="/kontak" class="inline-flex items-center justify-center px-5 py-2.5 rounded-full text-sm font-bold text-white bg-gradient-digitalista shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5">
           <span>Konsultasi Sekarang</span>
           <svg class="w-4 h-4 ml-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
         </a>
@@ -90,13 +64,13 @@
 
     <!-- Mobile Menu -->
     <div id="mobile-menu" class="hidden lg:hidden bg-white/98 backdrop-blur-xl border-t border-slate-100 px-6 py-6 shadow-xl space-y-4">
-      <a href="index.html" class="mobile-nav-link block font-semibold text-slate-800 hover:text-brand-purple py-2">Beranda</a>
-      <a href="tentang.html" class="mobile-nav-link block font-semibold text-slate-800 hover:text-brand-purple py-2">Tentang Kami</a>
-      <a href="layanan.html" class="mobile-nav-link block font-semibold text-slate-800 hover:text-brand-purple py-2">Layanan & Harga</a>
-      <a href="portfolio.html" class="mobile-nav-link block font-semibold text-slate-800 hover:text-brand-purple py-2">Portfolio & Klien</a>
-      <a href="kontak.html" class="mobile-nav-link block font-semibold text-slate-800 hover:text-brand-purple py-2">Kontak</a>
+      <a href="/" class="mobile-nav-link block font-semibold text-slate-800 hover:text-brand-purple py-2">Beranda</a>
+      <a href="/about" class="mobile-nav-link block font-semibold text-slate-800 hover:text-brand-purple py-2">Tentang Kami</a>
+      <a href="/layanan" class="mobile-nav-link block font-semibold text-slate-800 hover:text-brand-purple py-2">Layanan & Harga</a>
+      <a href="/portfolio" class="mobile-nav-link block font-semibold text-slate-800 hover:text-brand-purple py-2">Portfolio & Klien</a>
+      <a href="/kontak" class="mobile-nav-link block font-semibold text-slate-800 hover:text-brand-purple py-2">Kontak</a>
       <div class="pt-2">
-        <a href="kontak.html" class="mobile-nav-link block w-full text-center px-5 py-3 rounded-xl font-bold text-white bg-gradient-digitalista shadow-md">
+        <a href="/kontak" class="mobile-nav-link block w-full text-center px-5 py-3 rounded-xl font-bold text-white bg-gradient-digitalista shadow-md">
           Konsultasi Gratis Via WhatsApp
         </a>
       </div>
@@ -372,7 +346,7 @@
           </div>
         </div>
         <div class="shrink-0 flex flex-col sm:flex-row gap-4">
-          <a href="kontak.html" class="px-7 py-3.5 rounded-full bg-gradient-digitalista text-white font-bold text-sm shadow-lg text-center hover:opacity-95 transition-all">
+          <a href="/kontak" class="px-7 py-3.5 rounded-full bg-gradient-digitalista text-white font-bold text-sm shadow-lg text-center hover:opacity-95 transition-all">
             Kunjungi Kontak & Petunjuk Arah &rarr;
           </a>
         </div>
@@ -390,7 +364,7 @@
         
         <!-- Brand Info -->
         <div class="lg:col-span-5 space-y-4">
-          <a href="index.html" class="inline-block">
+          <a href="/" class="inline-block">
             <img src="assets/logo/logo-wide-white.svg" alt="Digitalista Indonesia" class="h-10 w-auto object-contain">
           </a>
           <p class="text-slate-400 text-sm leading-relaxed max-w-sm">
@@ -416,11 +390,11 @@
         <div class="lg:col-span-2 space-y-3">
           <h4 class="font-bold text-white text-sm tracking-wider uppercase">Halaman</h4>
           <ul class="space-y-2 text-xs sm:text-sm text-slate-400 font-medium">
-            <li><a href="index.html" class="hover:text-white transition-colors">Beranda</a></li>
-            <li><a href="tentang.html" class="hover:text-white transition-colors">Tentang Kami</a></li>
-            <li><a href="layanan.html" class="hover:text-white transition-colors">Layanan & Harga</a></li>
-            <li><a href="portfolio.html" class="hover:text-white transition-colors">Portfolio & Klien</a></li>
-            <li><a href="kontak.html" class="hover:text-white transition-colors">Kontak Kami</a></li>
+            <li><a href="/" class="hover:text-white transition-colors">Beranda</a></li>
+            <li><a href="/about" class="hover:text-white transition-colors">Tentang Kami</a></li>
+            <li><a href="/layanan" class="hover:text-white transition-colors">Layanan & Harga</a></li>
+            <li><a href="/portfolio" class="hover:text-white transition-colors">Portfolio & Klien</a></li>
+            <li><a href="/kontak" class="hover:text-white transition-colors">Kontak Kami</a></li>
           </ul>
         </div>
 
@@ -428,10 +402,10 @@
         <div class="lg:col-span-2 space-y-3">
           <h4 class="font-bold text-white text-sm tracking-wider uppercase">Sub-Brand</h4>
           <ul class="space-y-2 text-xs sm:text-sm text-slate-400 font-medium">
-            <li><a href="tentang.html" class="hover:text-white transition-colors">Strategic Communications</a></li>
-            <li><a href="tentang.html" class="hover:text-white transition-colors">Digitalista Advertising</a></li>
-            <li><a href="tentang.html" class="hover:text-white transition-colors">Digitalista Event Organizer</a></li>
-            <li><a href="tentang.html" class="hover:text-white transition-colors">Digitalista Indonesia</a></li>
+            <li><a href="/about" class="hover:text-white transition-colors">Strategic Communications</a></li>
+            <li><a href="/about" class="hover:text-white transition-colors">Digitalista Advertising</a></li>
+            <li><a href="/about" class="hover:text-white transition-colors">Digitalista Event Organizer</a></li>
+            <li><a href="/about" class="hover:text-white transition-colors">Digitalista Indonesia</a></li>
           </ul>
         </div>
 

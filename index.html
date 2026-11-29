@@ -12,37 +12,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
-  <!-- Tailwind CSS via CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            brand: {
-              pink: '#FF4D80',
-              purple: '#5C34FC',
-              violet: '#7C3AED',
-              indigo: '#4F46E5',
-              cyan: '#38BDF8',
-              blue: '#2563EB',
-              dark: '#0A0E1A',
-              card: '#111827',
-              gray: '#64748B',
-              light: '#F8FAFC'
-            }
-          },
-          fontFamily: {
-            heading: ['Outfit', 'sans-serif'],
-            sans: ['"Plus Jakarta Sans"', 'sans-serif']
-          }
-        }
-      }
-    }
-  </script>
-
-  <!-- Custom CSS -->
-  <link rel="stylesheet" href="assets/css/style.css">
+  <!-- Precompiled Production CSS (Tailwind + Brand Utilities, Zero JS Dependency, Instant Mobile Render) -->
+  <link rel="stylesheet" href="/assets/css/bundle.min.css">
+  <link rel="stylesheet" href="assets/css/bundle.min.css">
 </head>
 <body class="bg-slate-50 text-slate-800 antialiased selection:bg-brand-pink selection:text-white">
 
@@ -75,22 +47,22 @@
   <header id="navbar" class="sticky top-0 z-40 transition-smooth py-5 bg-white/95 backdrop-blur-md border-b border-slate-100 shadow-xs">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
       <!-- Brand Logo -->
-      <a href="index.html" class="flex items-center gap-3 group">
+      <a href="/" class="flex items-center gap-3 group">
         <img src="assets/logo/logo-wide.svg" alt="Digitalista Indonesia" class="h-10 sm:h-12 w-auto object-contain transition-transform group-hover:scale-105">
       </a>
 
       <!-- Desktop Navigation -->
       <nav class="hidden lg:flex items-center gap-8 text-sm font-semibold text-slate-700">
-        <a href="index.html" class="nav-item hover:text-brand-purple transition-colors">Beranda</a>
-        <a href="tentang.html" class="nav-item hover:text-brand-purple transition-colors">Tentang Kami</a>
-        <a href="layanan.html" class="nav-item hover:text-brand-purple transition-colors">Layanan & Harga</a>
-        <a href="portfolio.html" class="nav-item hover:text-brand-purple transition-colors">Portfolio & Klien</a>
-        <a href="kontak.html" class="nav-item hover:text-brand-purple transition-colors">Kontak</a>
+        <a href="/" class="nav-item hover:text-brand-purple transition-colors">Beranda</a>
+        <a href="/about" class="nav-item hover:text-brand-purple transition-colors">Tentang Kami</a>
+        <a href="/layanan" class="nav-item hover:text-brand-purple transition-colors">Layanan & Harga</a>
+        <a href="/portfolio" class="nav-item hover:text-brand-purple transition-colors">Portfolio & Klien</a>
+        <a href="/kontak" class="nav-item hover:text-brand-purple transition-colors">Kontak</a>
       </nav>
 
       <!-- CTA Button Desktop -->
       <div class="hidden lg:flex items-center gap-3">
-        <a href="kontak.html" class="inline-flex items-center justify-center px-5 py-2.5 rounded-full text-sm font-bold text-white bg-gradient-digitalista shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5">
+        <a href="/kontak" class="inline-flex items-center justify-center px-5 py-2.5 rounded-full text-sm font-bold text-white bg-gradient-digitalista shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5">
           <span>Konsultasi Sekarang</span>
           <svg class="w-4 h-4 ml-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
         </a>
@@ -106,13 +78,13 @@
 
     <!-- Mobile Drawer Menu -->
     <div id="mobile-menu" class="hidden lg:hidden bg-white/98 backdrop-blur-xl border-t border-slate-100 px-6 py-6 shadow-xl space-y-4">
-      <a href="index.html" class="mobile-nav-link block font-semibold text-slate-800 hover:text-brand-purple py-2">Beranda</a>
-      <a href="tentang.html" class="mobile-nav-link block font-semibold text-slate-800 hover:text-brand-purple py-2">Tentang Kami</a>
-      <a href="layanan.html" class="mobile-nav-link block font-semibold text-slate-800 hover:text-brand-purple py-2">Layanan & Harga</a>
-      <a href="portfolio.html" class="mobile-nav-link block font-semibold text-slate-800 hover:text-brand-purple py-2">Portfolio & Klien</a>
-      <a href="kontak.html" class="mobile-nav-link block font-semibold text-slate-800 hover:text-brand-purple py-2">Kontak</a>
+      <a href="/" class="mobile-nav-link block font-semibold text-slate-800 hover:text-brand-purple py-2">Beranda</a>
+      <a href="/about" class="mobile-nav-link block font-semibold text-slate-800 hover:text-brand-purple py-2">Tentang Kami</a>
+      <a href="/layanan" class="mobile-nav-link block font-semibold text-slate-800 hover:text-brand-purple py-2">Layanan & Harga</a>
+      <a href="/portfolio" class="mobile-nav-link block font-semibold text-slate-800 hover:text-brand-purple py-2">Portfolio & Klien</a>
+      <a href="/kontak" class="mobile-nav-link block font-semibold text-slate-800 hover:text-brand-purple py-2">Kontak</a>
       <div class="pt-2">
-        <a href="kontak.html" class="mobile-nav-link block w-full text-center px-5 py-3 rounded-xl font-bold text-white bg-gradient-digitalista shadow-md">
+        <a href="/kontak" class="mobile-nav-link block w-full text-center px-5 py-3 rounded-xl font-bold text-white bg-gradient-digitalista shadow-md">
           Konsultasi Gratis Via WhatsApp
         </a>
       </div>
@@ -152,10 +124,10 @@
               </p>
             </div>
             <div class="flex flex-wrap items-center gap-4 pt-2">
-              <a href="kontak.html" class="px-7 py-3.5 rounded-full text-base font-bold text-white bg-gradient-digitalista shadow-lg hover:shadow-xl hover:opacity-95 transition-all transform hover:-translate-y-0.5">
+              <a href="/kontak" class="px-7 py-3.5 rounded-full text-base font-bold text-white bg-gradient-digitalista shadow-lg hover:shadow-xl hover:opacity-95 transition-all transform hover:-translate-y-0.5">
                 Pesan Sekarang &rarr;
               </a>
-              <a href="layanan.html" class="px-7 py-3.5 rounded-full text-base font-bold text-slate-700 bg-white border border-slate-200 hover:bg-slate-50 shadow-sm transition-all">
+              <a href="/layanan" class="px-7 py-3.5 rounded-full text-base font-bold text-slate-700 bg-white border border-slate-200 hover:bg-slate-50 shadow-sm transition-all">
                 Pelajari Layanan
               </a>
             </div>
@@ -204,10 +176,10 @@
               </p>
             </div>
             <div class="flex flex-wrap items-center gap-4 pt-2">
-              <a href="kontak.html" class="px-7 py-3.5 rounded-full text-base font-bold text-white bg-gradient-digitalista shadow-lg hover:shadow-xl hover:opacity-95 transition-all transform hover:-translate-y-0.5">
+              <a href="/kontak" class="px-7 py-3.5 rounded-full text-base font-bold text-white bg-gradient-digitalista shadow-lg hover:shadow-xl hover:opacity-95 transition-all transform hover:-translate-y-0.5">
                 Pasang Iklan Sekarang &rarr;
               </a>
-              <a href="layanan.html" class="px-7 py-3.5 rounded-full text-base font-bold text-slate-700 bg-white border border-slate-200 hover:bg-slate-50 shadow-sm transition-all">
+              <a href="/layanan" class="px-7 py-3.5 rounded-full text-base font-bold text-slate-700 bg-white border border-slate-200 hover:bg-slate-50 shadow-sm transition-all">
                 Titik Lokasi Videotron
               </a>
             </div>
@@ -259,10 +231,10 @@
               </ul>
             </div>
             <div class="flex flex-wrap items-center gap-4 pt-2">
-              <a href="kontak.html" class="px-7 py-3.5 rounded-full text-base font-bold text-white bg-gradient-digitalista shadow-lg hover:shadow-xl hover:opacity-95 transition-all transform hover:-translate-y-0.5">
+              <a href="/kontak" class="px-7 py-3.5 rounded-full text-base font-bold text-white bg-gradient-digitalista shadow-lg hover:shadow-xl hover:opacity-95 transition-all transform hover:-translate-y-0.5">
                 Mulai Kelola Media Sosial &rarr;
               </a>
-              <a href="layanan.html" class="px-7 py-3.5 rounded-full text-base font-bold text-slate-700 bg-white border border-slate-200 hover:bg-slate-50 shadow-sm transition-all">
+              <a href="/layanan" class="px-7 py-3.5 rounded-full text-base font-bold text-slate-700 bg-white border border-slate-200 hover:bg-slate-50 shadow-sm transition-all">
                 Pilihan Paket
               </a>
             </div>
@@ -384,11 +356,11 @@
           </p>
           
           <div class="pt-2 flex flex-wrap items-center gap-4">
-            <a href="tentang.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-full text-sm font-bold text-white bg-gradient-digitalista shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5">
+            <a href="/about" class="inline-flex items-center gap-2 px-6 py-3 rounded-full text-sm font-bold text-white bg-gradient-digitalista shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5">
               <span>Profil Lengkap & 4 Sub-Brand</span>
               <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
             </a>
-            <a href="portfolio.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-full text-sm font-bold text-slate-700 bg-white border border-slate-200 hover:bg-slate-50 transition-all">
+            <a href="/portfolio" class="inline-flex items-center gap-2 px-6 py-3 rounded-full text-sm font-bold text-slate-700 bg-white border border-slate-200 hover:bg-slate-50 transition-all">
               <span>Daftar Klien Kami</span>
             </a>
           </div>
@@ -456,7 +428,7 @@
           </p>
         </div>
         <div>
-          <a href="layanan.html" class="inline-flex items-center gap-2 text-sm font-bold text-brand-purple hover:text-brand-pink transition-colors">
+          <a href="/layanan" class="inline-flex items-center gap-2 text-sm font-bold text-brand-purple hover:text-brand-pink transition-colors">
             <span>Lihat Semua 25+ Layanan & Paket</span>
             <span class="text-lg">&rarr;</span>
           </a>
@@ -474,7 +446,7 @@
           <p class="text-slate-600 text-sm mt-3 leading-relaxed">
             Press release sindikasi online nasional, konferensi pers resmi, chief editor gathering, media coverage, serta TV program (softsale MTMA & Celebrity on Vacation).
           </p>
-          <a href="layanan.html" class="inline-block mt-6 text-xs font-bold text-brand-purple hover:underline">Pelajari Detail &rarr;</a>
+          <a href="/layanan" class="inline-block mt-6 text-xs font-bold text-brand-purple hover:underline">Pelajari Detail &rarr;</a>
         </div>
 
         <!-- 2. Advertising -->
@@ -487,7 +459,7 @@
           <p class="text-slate-600 text-sm mt-3 leading-relaxed">
             Iklan layar videotron digital LED di titik strategis jalan protokol, billboard luar ruang, iklan bioskop layar lebar (XXI, CGV, Cinepolis), dan transportasi MRT/KRL.
           </p>
-          <a href="layanan.html" class="inline-block mt-6 text-xs font-bold text-brand-pink hover:underline">Pelajari Detail &rarr;</a>
+          <a href="/layanan" class="inline-block mt-6 text-xs font-bold text-brand-pink hover:underline">Pelajari Detail &rarr;</a>
         </div>
 
         <!-- 3. Digital & Creative -->
@@ -500,7 +472,7 @@
           <p class="text-slate-600 text-sm mt-3 leading-relaxed">
             Pengelolaan media sosial terima beres, kolaborasi KOL influencer, video sinematik & company profile, Augmented Reality (AR), hingga website & mobile apps.
           </p>
-          <a href="layanan.html" class="inline-block mt-6 text-xs font-bold text-brand-blue hover:underline">Pelajari Detail &rarr;</a>
+          <a href="/layanan" class="inline-block mt-6 text-xs font-bold text-brand-blue hover:underline">Pelajari Detail &rarr;</a>
         </div>
       </div>
 
@@ -721,7 +693,7 @@
       </div>
 
       <div class="text-center mt-10">
-        <a href="portfolio.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-full text-xs sm:text-sm font-bold text-slate-800 bg-slate-100 hover:bg-gradient-digitalista hover:text-white border border-slate-200 hover:border-transparent shadow-xs transition-all duration-300 transform hover:-translate-y-0.5">
+        <a href="/portfolio" class="inline-flex items-center gap-2 px-6 py-3 rounded-full text-xs sm:text-sm font-bold text-slate-800 bg-slate-100 hover:bg-gradient-digitalista hover:text-white border border-slate-200 hover:border-transparent shadow-xs transition-all duration-300 transform hover:-translate-y-0.5">
           <span>Lihat Direktori Seluruh Klien &amp; Bukti Dokumentasi Kegiatan</span>
           <span class="text-base">&rarr;</span>
         </a>
@@ -805,7 +777,7 @@
           </p>
         </div>
         <div class="flex flex-col sm:flex-row items-center gap-4 shrink-0">
-          <a href="kontak.html" class="w-full sm:w-auto px-8 py-4 rounded-full bg-white text-brand-purple font-extrabold text-sm hover:bg-slate-100 transition-all shadow-lg text-center">
+          <a href="/kontak" class="w-full sm:w-auto px-8 py-4 rounded-full bg-white text-brand-purple font-extrabold text-sm hover:bg-slate-100 transition-all shadow-lg text-center">
             Buka Formulir Konsultasi &rarr;
           </a>
           <a href="https://wa.me/6281931807456" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-8 py-4 rounded-full bg-slate-950/40 border border-white/30 text-white font-extrabold text-sm hover:bg-slate-950/60 transition-all text-center">
@@ -826,7 +798,7 @@
         
         <!-- Brand Info -->
         <div class="lg:col-span-5 space-y-4">
-          <a href="index.html" class="inline-block">
+          <a href="/" class="inline-block">
             <img src="assets/logo/logo-wide-white.svg" alt="Digitalista Indonesia" class="h-10 w-auto object-contain">
           </a>
           <p class="text-slate-400 text-sm leading-relaxed max-w-sm">
@@ -852,11 +824,11 @@
         <div class="lg:col-span-2 space-y-3">
           <h4 class="font-bold text-white text-sm tracking-wider uppercase">Halaman</h4>
           <ul class="space-y-2 text-xs sm:text-sm text-slate-400 font-medium">
-            <li><a href="index.html" class="hover:text-white transition-colors">Beranda</a></li>
-            <li><a href="tentang.html" class="hover:text-white transition-colors">Tentang Kami</a></li>
-            <li><a href="layanan.html" class="hover:text-white transition-colors">Layanan & Harga</a></li>
-            <li><a href="portfolio.html" class="hover:text-white transition-colors">Portfolio & Klien</a></li>
-            <li><a href="kontak.html" class="hover:text-white transition-colors">Kontak Kami</a></li>
+            <li><a href="/" class="hover:text-white transition-colors">Beranda</a></li>
+            <li><a href="/about" class="hover:text-white transition-colors">Tentang Kami</a></li>
+            <li><a href="/layanan" class="hover:text-white transition-colors">Layanan & Harga</a></li>
+            <li><a href="/portfolio" class="hover:text-white transition-colors">Portfolio & Klien</a></li>
+            <li><a href="/kontak" class="hover:text-white transition-colors">Kontak Kami</a></li>
           </ul>
         </div>
 
@@ -864,10 +836,10 @@
         <div class="lg:col-span-2 space-y-3">
           <h4 class="font-bold text-white text-sm tracking-wider uppercase">Sub-Brand</h4>
           <ul class="space-y-2 text-xs sm:text-sm text-slate-400 font-medium">
-            <li><a href="tentang.html" class="hover:text-white transition-colors">Strategic Communications</a></li>
-            <li><a href="tentang.html" class="hover:text-white transition-colors">Digitalista Advertising</a></li>
-            <li><a href="tentang.html" class="hover:text-white transition-colors">Digitalista Event Organizer</a></li>
-            <li><a href="tentang.html" class="hover:text-white transition-colors">Digitalista Indonesia</a></li>
+            <li><a href="/about" class="hover:text-white transition-colors">Strategic Communications</a></li>
+            <li><a href="/about" class="hover:text-white transition-colors">Digitalista Advertising</a></li>
+            <li><a href="/about" class="hover:text-white transition-colors">Digitalista Event Organizer</a></li>
+            <li><a href="/about" class="hover:text-white transition-colors">Digitalista Indonesia</a></li>
           </ul>
         </div>
 
