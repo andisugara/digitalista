@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 80" fill="none">
+  <g transform="translate(10, 18)">
+    <path d="M8 20 C14 10, 24 10, 30 18 C36 10, 46 10, 52 20" stroke="#DC2626" stroke-width="4" stroke-linecap="round" fill="none"/>
+  </g>
+  <text x="70" y="36" font-family="'Outfit', sans-serif" font-size="20" font-weight="900" fill="#1E3A8A">berdikari</text>
+  <text x="70" y="49" font-family="'Plus Jakarta Sans', sans-serif" font-size="7.5" font-weight="700" fill="#16A34A">member of ID FOOD</text>
+  <text x="70" y="59" font-family="'Plus Jakarta Sans', sans-serif" font-size="6.5" font-weight="500" fill="#64748B">BUMN Pangan Nasional</text>
+</svg>

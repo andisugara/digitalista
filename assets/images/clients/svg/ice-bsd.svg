@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 80" fill="none">
+  <g transform="translate(10, 18)">
+    <path d="M8 32 L8 8 L18 8 L18 32 Z M24 8 L38 8 L38 14 L24 14 Z M24 17 L36 17 L36 23 L24 23 Z M24 26 L38 26 L38 32 L24 32 Z M44 8 L58 8 L58 32 L44 32 Z" fill="#0284C7"/>
+  </g>
+  <text x="76" y="36" font-family="'Outfit', sans-serif" font-size="20" font-weight="900" fill="#0F172A">ICE BSD</text>
+  <text x="76" y="48" font-family="'Plus Jakarta Sans', sans-serif" font-size="7.5" font-weight="700" fill="#0284C7">Indonesia Convention Exhibition</text>
+  <text x="76" y="58" font-family="'Plus Jakarta Sans', sans-serif" font-size="6.5" font-weight="500" fill="#64748B">Sinar Mas Land</text>
+</svg>

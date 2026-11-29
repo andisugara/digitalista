@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 80" fill="none">
+  <g transform="translate(12, 14)">
+    <circle cx="24" cy="26" r="22" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.5"/>
+    <path d="M24 12 L28 18 L34 18 L30 24 L34 30 L28 30 L24 36 L20 30 L14 30 L18 24 L14 18 L20 18 Z" fill="#DC2626"/>
+    <circle cx="24" cy="24" r="4" fill="#16A34A"/>
+  </g>
+  <text x="64" y="36" font-family="'Outfit', sans-serif" font-size="15" font-weight="900" fill="#0F172A">KEMENPERIN</text>
+  <text x="64" y="49" font-family="'Plus Jakarta Sans', sans-serif" font-size="7.5" font-weight="700" fill="#DC2626">Kementerian Perindustrian</text>
+  <text x="64" y="59" font-family="'Plus Jakarta Sans', sans-serif" font-size="6.5" font-weight="500" fill="#64748B">Republik Indonesia</text>
+</svg>

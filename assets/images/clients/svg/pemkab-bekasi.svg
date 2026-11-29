@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 80" fill="none">
+  <g transform="translate(14, 12)">
+    <path d="M24 4 L44 14 L40 44 L24 52 L8 44 L4 14 Z" fill="#16A34A" stroke="#EAB308" stroke-width="2"/>
+    <rect x="10" y="24" width="28" height="12" fill="#DC2626"/>
+    <path d="M22 14 L26 14 L24 36 Z" fill="#FFFFFF"/>
+  </g>
+  <text x="66" y="36" font-family="'Outfit', sans-serif" font-size="16" font-weight="900" fill="#0F172A">PEMKAB BEKASI</text>
+  <text x="66" y="49" font-family="'Plus Jakarta Sans', sans-serif" font-size="7" font-weight="700" fill="#15803D">Swatantra Wibawa Mukti</text>
+  <text x="66" y="59" font-family="'Plus Jakarta Sans', sans-serif" font-size="6.5" font-weight="500" fill="#64748B">Pemerintah Kabupaten Bekasi</text>
+</svg>

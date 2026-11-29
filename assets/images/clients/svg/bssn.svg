@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 80" fill="none">
+  <g transform="translate(14, 14)">
+    <path d="M26 4 L48 12 L48 30 C48 42, 26 50, 26 50 C26 50, 4 42, 4 30 L4 12 Z" fill="#1E293B" stroke="#38BDF8" stroke-width="2"/>
+    <circle cx="26" cy="24" r="8" fill="#0284C7"/>
+    <path d="M26 16 L26 32 M18 24 L34 24" stroke="#E0F2FE" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="26" cy="24" r="3" fill="#FFFFFF"/>
+  </g>
+  <text x="72" y="38" font-family="'Outfit', sans-serif" font-size="22" font-weight="900" fill="#0F172A">BSSN</text>
+  <text x="72" y="50" font-family="'Plus Jakarta Sans', sans-serif" font-size="7.5" font-weight="700" fill="#475569">Badan Siber &amp; Sandi Negara</text>
+  <text x="72" y="60" font-family="'Plus Jakarta Sans', sans-serif" font-size="6.5" font-weight="500" fill="#94A3B8">Republik Indonesia</text>
+</svg>

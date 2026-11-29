@@ -1,0 +1,10 @@
+.git
+.gitignore
+.agents
+.DS_Store
+Digitalista-ref-logo
+company_profile.pdf
+content.md
+assets/images/extracted
+*.ai
+*.tmp

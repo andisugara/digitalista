@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 80" fill="none">
+  <g transform="translate(14, 12)">
+    <path d="M24 4 L44 14 L40 46 L24 52 L8 46 L4 14 Z" fill="#047857" stroke="#F59E0B" stroke-width="2"/>
+    <polygon points="24,12 26,17 31,17 27,20 29,25 24,22 19,25 21,20 17,17 22,17" fill="#FBBF24"/>
+    <rect x="14" y="28" width="20" height="12" rx="2" fill="#1E40AF"/>
+  </g>
+  <text x="66" y="36" font-family="'Outfit', sans-serif" font-size="16" font-weight="900" fill="#0F172A">PEMKOT DEPOK</text>
+  <text x="66" y="49" font-family="'Plus Jakarta Sans', sans-serif" font-size="7" font-weight="700" fill="#047857">Paricara Dharma</text>
+  <text x="66" y="59" font-family="'Plus Jakarta Sans', sans-serif" font-size="6.5" font-weight="500" fill="#64748B">Pemerintah Kota Depok</text>
+</svg>

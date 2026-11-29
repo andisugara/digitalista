@@ -1,0 +1,379 @@
+// PT Digitalista Kreasi Indonesia - Multi-Page Main JavaScript
+
+document.addEventListener('DOMContentLoaded', () => {
+  initNavbar();
+  initActiveNavLink();
+  initHeroSlider();
+  initServiceTabs();
+  initPortfolioTabs();
+  initLightbox();
+  initContactForm();
+  initCounters();
+  initBackToTop();
+});
+
+/* -------------------------------------------------------------
+   1. NAVBAR & ACTIVE NAVIGATION HIGHLIGHT
+   ------------------------------------------------------------- */
+function initNavbar() {
+  const navbar = document.getElementById('navbar');
+  const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+  const mobileMenu = document.getElementById('mobile-menu');
+  const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+  // Sticky navbar with blur & shadow on scroll
+  window.addEventListener('scroll', () => {
+    if (!navbar) return;
+    if (window.scrollY > 20) {
+      navbar.classList.add('bg-white/95', 'backdrop-blur-md', 'shadow-md', 'py-3');
+      navbar.classList.remove('bg-transparent', 'py-5');
+    } else {
+      navbar.classList.remove('bg-white/95', 'backdrop-blur-md', 'shadow-md', 'py-3');
+      navbar.classList.add('bg-transparent', 'py-5');
+    }
+  });
+
+  // Toggle mobile drawer
+  if (mobileMenuBtn && mobileMenu) {
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+  }
+}
+
+function initActiveNavLink() {
+  const path = window.location.pathname;
+  const navLinks = document.querySelectorAll('.nav-item');
+
+  navLinks.forEach(link => {
+    const href = link.getAttribute('href');
+    if (!href) return;
+    
+    // Check if current path matches link href
+    const isCurrent = path.endsWith(href) || 
+      (href === 'index.html' && (path.endsWith('/') || path.endsWith('/index') || path === '')) ||
+      (path.includes(href.replace('.html', '')));
+
+    if (isCurrent) {
+      link.classList.add('text-brand-purple', 'font-bold', 'border-b-2', 'border-brand-purple', 'pb-1');
+      link.classList.remove('text-slate-700');
+    }
+  });
+}
+
+/* -------------------------------------------------------------
+   2. HERO SLIDER (HOMEPAGE)
+   ------------------------------------------------------------- */
+function initHeroSlider() {
+  const slides = document.querySelectorAll('.hero-slide');
+  const dots = document.querySelectorAll('.slider-dot');
+  const prevBtn = document.getElementById('hero-prev');
+  const nextBtn = document.getElementById('hero-next');
+  const sliderContainer = document.getElementById('hero-slider-container');
+
+  if (!slides.length) return;
+
+  let currentSlide = 0;
+  let slideInterval = null;
+  const slideDuration = 6000;
+
+  function showSlide(index) {
+    slides.forEach((slide, i) => {
+      if (i === index) {
+        slide.classList.remove('opacity-0', 'pointer-events-none', 'translate-x-6');
+        slide.classList.add('opacity-100', 'pointer-events-auto', 'translate-x-0');
+      } else {
+        slide.classList.add('opacity-0', 'pointer-events-none', 'translate-x-6');
+        slide.classList.remove('opacity-100', 'pointer-events-auto', 'translate-x-0');
+      }
+    });
+
+    dots.forEach((dot, i) => {
+      if (i === index) {
+        dot.classList.remove('bg-gray-300', 'w-3');
+        dot.classList.add('bg-gradient-digitalista', 'w-8');
+      } else {
+        dot.classList.add('bg-gray-300', 'w-3');
+        dot.classList.remove('bg-gradient-digitalista', 'w-8');
+      }
+    });
+
+    currentSlide = index;
+  }
+
+  function nextSlide() {
+    const next = (currentSlide + 1) % slides.length;
+    showSlide(next);
+  }
+
+  function prevSlide() {
+    const prev = (currentSlide - 1 + slides.length) % slides.length;
+    showSlide(prev);
+  }
+
+  function startAutoplay() {
+    stopAutoplay();
+    slideInterval = setInterval(nextSlide, slideDuration);
+  }
+
+  function stopAutoplay() {
+    if (slideInterval) clearInterval(slideInterval);
+  }
+
+  if (nextBtn) nextBtn.addEventListener('click', () => { nextSlide(); startAutoplay(); });
+  if (prevBtn) prevBtn.addEventListener('click', () => { prevSlide(); startAutoplay(); });
+
+  dots.forEach((dot, idx) => {
+    dot.addEventListener('click', () => {
+      showSlide(idx);
+      startAutoplay();
+    });
+  });
+
+  if (sliderContainer) {
+    sliderContainer.addEventListener('mouseenter', stopAutoplay);
+    sliderContainer.addEventListener('mouseleave', startAutoplay);
+  }
+
+  showSlide(0);
+  startAutoplay();
+}
+
+/* -------------------------------------------------------------
+   3. SERVICES FILTER TABS (LAYANAN.HTML)
+   ------------------------------------------------------------- */
+function initServiceTabs() {
+  const tabBtns = document.querySelectorAll('.service-tab-btn');
+  const serviceCards = document.querySelectorAll('.service-card');
+
+  if (!tabBtns.length) return;
+
+  tabBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const category = btn.getAttribute('data-category');
+
+      // Update button active state
+      tabBtns.forEach(b => {
+        b.classList.remove('bg-gradient-digitalista', 'text-white', 'shadow-md');
+        b.classList.add('bg-white', 'text-slate-700', 'hover:bg-slate-100');
+      });
+      btn.classList.add('bg-gradient-digitalista', 'text-white', 'shadow-md');
+      btn.classList.remove('bg-white', 'text-slate-700', 'hover:bg-slate-100');
+
+      // Filter cards with smooth fade
+      serviceCards.forEach(card => {
+        const cardCat = card.getAttribute('data-category');
+        if (category === 'all' || cardCat === category) {
+          card.classList.remove('hidden');
+          setTimeout(() => {
+            card.classList.remove('opacity-0', 'scale-95');
+            card.classList.add('opacity-100', 'scale-100');
+          }, 20);
+        } else {
+          card.classList.add('opacity-0', 'scale-95');
+          card.classList.remove('opacity-100', 'scale-100');
+          setTimeout(() => card.classList.add('hidden'), 200);
+        }
+      });
+    });
+  });
+}
+
+/* -------------------------------------------------------------
+   4. PORTFOLIO FILTER TABS (PORTFOLIO.HTML)
+   ------------------------------------------------------------- */
+function initPortfolioTabs() {
+  const tabBtns = document.querySelectorAll('.portfolio-tab-btn');
+  const items = document.querySelectorAll('.portfolio-item');
+
+  if (!tabBtns.length) return;
+
+  tabBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const cat = btn.getAttribute('data-filter');
+
+      tabBtns.forEach(b => {
+        b.classList.remove('bg-gradient-digitalista', 'text-white', 'shadow-md');
+        b.classList.add('bg-white', 'text-slate-700', 'hover:bg-slate-100');
+      });
+      btn.classList.add('bg-gradient-digitalista', 'text-white', 'shadow-md');
+      btn.classList.remove('bg-white', 'text-slate-700', 'hover:bg-slate-100');
+
+      items.forEach(item => {
+        const itemCat = item.getAttribute('data-category');
+        if (cat === 'all' || itemCat === cat) {
+          item.classList.remove('hidden');
+          setTimeout(() => {
+            item.classList.remove('opacity-0', 'scale-95');
+            item.classList.add('opacity-100', 'scale-100');
+          }, 20);
+        } else {
+          item.classList.add('opacity-0', 'scale-95');
+          item.classList.remove('opacity-100', 'scale-100');
+          setTimeout(() => item.classList.add('hidden'), 200);
+        }
+      });
+    });
+  });
+}
+
+/* -------------------------------------------------------------
+   5. LIGHTBOX MODAL
+   ------------------------------------------------------------- */
+function initLightbox() {
+  const modal = document.getElementById('lightbox-modal');
+  const modalImg = document.getElementById('lightbox-img');
+  const modalCaption = document.getElementById('lightbox-caption');
+  const closeBtn = document.getElementById('lightbox-close');
+  const triggers = document.querySelectorAll('[data-lightbox]');
+
+  if (!modal || !modalImg) return;
+
+  triggers.forEach(trigger => {
+    trigger.addEventListener('click', (e) => {
+      e.preventDefault();
+      const imgSrc = trigger.getAttribute('data-lightbox-src') || trigger.querySelector('img')?.src;
+      const caption = trigger.getAttribute('data-lightbox-caption') || trigger.querySelector('img')?.alt || '';
+
+      if (imgSrc) {
+        modalImg.src = imgSrc;
+        if (modalCaption) modalCaption.textContent = caption;
+        modal.classList.remove('hidden');
+        setTimeout(() => modal.classList.remove('opacity-0'), 20);
+      }
+    });
+  });
+
+  const closeModal = () => {
+    modal.classList.add('opacity-0');
+    setTimeout(() => modal.classList.add('hidden'), 250);
+  };
+
+  if (closeBtn) closeBtn.addEventListener('click', closeModal);
+  modal.addEventListener('click', (e) => {
+    if (e.target === modal || e.target.id === 'lightbox-backdrop') closeModal();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closeModal();
+  });
+}
+
+/* -------------------------------------------------------------
+   6. CONTACT FORM & WHATSAPP GENERATOR
+   ------------------------------------------------------------- */
+function initContactForm() {
+  const form = document.getElementById('contact-form');
+  if (!form) return;
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+
+    const name = document.getElementById('form-name')?.value.trim() || '';
+    const phone = document.getElementById('form-phone')?.value.trim() || '';
+    const company = document.getElementById('form-company')?.value.trim() || 'Perorangan';
+    const service = document.getElementById('form-service')?.value.trim() || 'Umum';
+    const message = document.getElementById('form-message')?.value.trim() || '';
+
+    const text = 
+`Halo Tim PT Digitalista Kreasi Indonesia,
+
+Saya ingin berkonsultasi mengenai layanan:
+*Nama:* ${name}
+*Instansi/Brand:* ${company}
+*Nomor Kontak:* ${phone}
+*Layanan yang diminati:* ${service}
+
+*Pesan/Kebutuhan:*
+${message}
+
+Mohon informasi lebih lanjut terkait penawaran dan proposal kerjasamanya. Terima kasih!`;
+
+    const encodedText = encodeURIComponent(text);
+    const waNumber = '6281931807456';
+    const waUrl = `https://wa.me/${waNumber}?text=${encodedText}`;
+
+    const submitBtn = form.querySelector('button[type="submit"]');
+    if (submitBtn) {
+      const originalText = submitBtn.innerHTML;
+      submitBtn.innerHTML = `
+        <svg class="animate-spin -ml-1 mr-2 h-5 w-5 text-white inline-block" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+          <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+          <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v8H4z"></path>
+        </svg> Menghubungkan ke WhatsApp...
+      `;
+      setTimeout(() => {
+        submitBtn.innerHTML = originalText;
+        window.open(waUrl, '_blank');
+      }, 600);
+    } else {
+      window.open(waUrl, '_blank');
+    }
+  });
+}
+
+/* -------------------------------------------------------------
+   7. STATS COUNTER ON SCROLL
+   ------------------------------------------------------------- */
+function initCounters() {
+  const counters = document.querySelectorAll('.counter-number');
+  if (!counters.length) return;
+
+  let started = false;
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting && !started) {
+        started = true;
+        counters.forEach(counter => {
+          const target = parseInt(counter.getAttribute('data-target') || '0', 10);
+          const duration = 2000;
+          const stepTime = 20;
+          const steps = duration / stepTime;
+          const increment = target / steps;
+          let current = 0;
+
+          const timer = setInterval(() => {
+            current += increment;
+            if (current >= target) {
+              counter.textContent = target + '+';
+              clearInterval(timer);
+            } else {
+              counter.textContent = Math.floor(current) + '+';
+            }
+          }, stepTime);
+        });
+      }
+    });
+  }, { threshold: 0.3 });
+
+  const statsSection = document.getElementById('stats-section');
+  if (statsSection) observer.observe(statsSection);
+}
+
+/* -------------------------------------------------------------
+   8. BACK TO TOP BUTTON
+   ------------------------------------------------------------- */
+function initBackToTop() {
+  const bttBtn = document.getElementById('back-to-top');
+  if (!bttBtn) return;
+
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 400) {
+      bttBtn.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-4');
+      bttBtn.classList.add('opacity-100', 'pointer-events-auto', 'translate-y-0');
+    } else {
+      bttBtn.classList.add('opacity-0', 'pointer-events-none', 'translate-y-4');
+      bttBtn.classList.remove('opacity-100', 'pointer-events-auto', 'translate-y-0');
+    }
+  });
+
+  bttBtn.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+}

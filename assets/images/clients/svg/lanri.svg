@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 80" fill="none">
+  <g transform="translate(12, 14)">
+    <!-- Isometric Cube -->
+    <path d="M24 6 L44 18 L24 30 L4 18 Z" fill="#10B981"/>
+    <path d="M4 18 L24 30 L24 50 L4 38 Z" fill="#EF4444"/>
+    <path d="M44 18 L24 30 L24 50 L44 38 Z" fill="#3B82F6"/>
+  </g>
+  <text x="66" y="38" font-family="'Outfit', sans-serif" font-size="22" font-weight="900" fill="#0F172A">LAN RI</text>
+  <text x="66" y="49" font-family="'Plus Jakarta Sans', sans-serif" font-size="7" font-weight="700" fill="#475569">LEMBAGA ADMINISTRASI NEGARA</text>
+  <text x="66" y="59" font-family="'Plus Jakarta Sans', sans-serif" font-size="6.5" font-weight="600" fill="#64748B">Makarti Bhakti Nagari</text>
+</svg>

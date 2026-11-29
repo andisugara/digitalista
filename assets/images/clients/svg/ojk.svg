@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 80" fill="none">
+  <g transform="translate(10, 15)">
+    <path d="M10 26 C10 14, 20 6, 32 6 C42 6, 48 12, 50 20 L40 22 C38 17, 35 14, 31 14 C24 14, 19 19, 19 26 C19 33, 24 38, 31 38 C36 38, 40 34, 42 29 L52 31 C49 39, 41 46, 31 46 C19 46, 10 38, 10 26 Z" fill="#DC2626"/>
+    <path d="M48 8 L60 8 L44 44 L32 44 Z" fill="#EF4444"/>
+    <path d="M46 22 L62 44 L50 44 L38 28 Z" fill="#B91C1C"/>
+  </g>
+  <text x="76" y="38" font-family="'Outfit', sans-serif" font-size="24" font-weight="900" fill="#DC2626">OJK</text>
+  <text x="76" y="50" font-family="'Plus Jakarta Sans', sans-serif" font-size="7.5" font-weight="700" fill="#334155">OTORITAS JASA KEUANGAN</text>
+</svg>
