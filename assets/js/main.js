@@ -25,11 +25,11 @@ function initNavbar() {
   window.addEventListener('scroll', () => {
     if (!navbar) return;
     if (window.scrollY > 20) {
-      navbar.classList.add('bg-white/95', 'backdrop-blur-md', 'shadow-md', 'py-3');
-      navbar.classList.remove('bg-transparent', 'py-5');
+      navbar.classList.add('bg-white/95', 'backdrop-blur-md', 'shadow-md', 'py-2.5');
+      navbar.classList.remove('bg-transparent', 'py-3.5');
     } else {
-      navbar.classList.remove('bg-white/95', 'backdrop-blur-md', 'shadow-md', 'py-3');
-      navbar.classList.add('bg-transparent', 'py-5');
+      navbar.classList.remove('bg-white/95', 'backdrop-blur-md', 'shadow-md', 'py-2.5');
+      navbar.classList.add('bg-transparent', 'py-3.5');
     }
   });
 

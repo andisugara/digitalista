@@ -113,6 +113,35 @@ h1, h2, h3, h4, h5, h6, .font-heading {
   animation-play-state: paused;
 }
 
+/* Smooth Running Text Promo Bar */
+@keyframes promo-marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-promo-marquee {
+  display: flex;
+  width: max-content;
+  animation: promo-marquee 32s linear infinite;
+  will-change: transform;
+}
+
+.animate-promo-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Service Grid Card Elevation (Image 2 style) */
+.service-grid-card {
+  background: #ffffff;
+  box-shadow: 0 6px 28px rgba(15, 23, 42, 0.055);
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.service-grid-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 42px rgba(92, 52, 252, 0.11);
+}
+
 /* Scrollbar styling */
 ::-webkit-scrollbar {
   width: 10px;

@@ -18,29 +18,49 @@
 </head>
 <body class="bg-slate-50 text-slate-800 antialiased selection:bg-brand-pink selection:text-white">
 
-  <!-- Top Announcement Bar -->
-  <div class="bg-gradient-digitalista text-white text-xs sm:text-sm py-2 px-4 shadow-sm relative z-50">
-    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
-      <div class="flex items-center gap-2 font-medium">
-        <span class="inline-flex items-center justify-center bg-white/20 px-2.5 py-0.5 rounded-full text-[11px] font-bold tracking-wide uppercase">Paket Populer</span>
-        <span>Press Release mulai 100 Ribuan &bull; Videotron mulai 50 Ribuan &bull; Kelola Sosmed 299 Ribu/Bulan</span>
+  <!-- ========================================================
+       TOP ANNOUNCEMENT BAR (RUNNING TEXT MARQUEE)
+       ======================================================== -->
+  <div class="bg-gradient-digitalista text-white text-xs sm:text-sm py-2.5 shadow-sm relative z-50 overflow-hidden">
+    <div class="animate-promo-marquee flex items-center whitespace-nowrap">
+      <!-- Track 1 -->
+      <div class="flex items-center gap-10 pr-10">
+        <span class="inline-flex items-center gap-2 font-semibold">
+          <span class="bg-white/20 px-2.5 py-0.5 rounded-full text-[11px] font-extrabold tracking-wide uppercase">Promo Spesial</span>
+          <span>Jasa Press Release Media Online mulai dari Rp 100 Ribuan</span>
+        </span>
+        <span class="text-white/50">&bull;</span>
+        <span class="font-semibold">Iklan Videotron LED Strategis mulai dari Rp 50 Ribuan</span>
+        <span class="text-white/50">&bull;</span>
+        <span class="font-semibold">Kelola Media Sosial All-in-One mulai dari Rp 299 Ribu/Bulan</span>
+        <span class="text-white/50">&bull;</span>
+        <span class="font-semibold">Gratis Konsultasi Strategi Brand, PR &amp; Digital Marketing</span>
+        <span class="text-white/50">&bull;</span>
       </div>
-      <div class="flex items-center gap-4 text-xs font-semibold">
-        <a href="https://wa.me/6281931807456" target="_blank" rel="noopener noreferrer" class="hover:underline flex items-center gap-1">
-          WhatsApp: 0819 3180 7456
-        </a>
+      <!-- Track 2 (Duplicate for Seamless Loop) -->
+      <div class="flex items-center gap-10 pr-10" aria-hidden="true">
+        <span class="inline-flex items-center gap-2 font-semibold">
+          <span class="bg-white/20 px-2.5 py-0.5 rounded-full text-[11px] font-extrabold tracking-wide uppercase">Promo Spesial</span>
+          <span>Jasa Press Release Media Online mulai dari Rp 100 Ribuan</span>
+        </span>
+        <span class="text-white/50">&bull;</span>
+        <span class="font-semibold">Iklan Videotron LED Strategis mulai dari Rp 50 Ribuan</span>
+        <span class="text-white/50">&bull;</span>
+        <span class="font-semibold">Kelola Media Sosial All-in-One mulai dari Rp 299 Ribu/Bulan</span>
+        <span class="text-white/50">&bull;</span>
+        <span class="font-semibold">Gratis Konsultasi Strategi Brand, PR &amp; Digital Marketing</span>
+        <span class="text-white/50">&bull;</span>
       </div>
     </div>
   </div>
-
   <!-- Sticky Navbar -->
-  <header id="navbar" class="sticky top-0 z-40 transition-smooth py-5 bg-white/95 backdrop-blur-md border-b border-slate-100 shadow-xs">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
+  <header id="navbar" class="sticky top-0 z-40 transition-smooth py-3.5 bg-white/95 backdrop-blur-md border-b border-slate-100 shadow-xs">
+    <div class="w-full px-5 sm:px-8 lg:px-14 xl:px-20 flex items-center justify-between">
       <a href="/" class="flex items-center gap-3 group">
-        <img src="assets/logo/logo-wide.svg" alt="Digitalista Indonesia" class="h-10 sm:h-12 w-auto object-contain transition-transform group-hover:scale-105">
+        <img src="assets/logo/logo-wide.svg" alt="Digitalista Indonesia" class="h-12 sm:h-14 lg:h-16 w-auto object-contain transition-transform group-hover:scale-105">
       </a>
 
-      <nav class="hidden lg:flex items-center gap-8 text-sm font-semibold text-slate-700">
+      <nav class="hidden lg:flex items-center gap-9 xl:gap-11 text-base font-semibold text-slate-700">
         <a href="/" class="nav-item hover:text-brand-purple transition-colors">Beranda</a>
         <a href="/about" class="nav-item hover:text-brand-purple transition-colors">Tentang Kami</a>
         <a href="/layanan" class="nav-item hover:text-brand-purple transition-colors">Layanan & Harga</a>
@@ -49,7 +69,7 @@
       </nav>
 
       <div class="hidden lg:flex items-center gap-3">
-        <a href="/kontak" class="inline-flex items-center justify-center px-5 py-2.5 rounded-full text-sm font-bold text-white bg-gradient-digitalista shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5">
+        <a href="/kontak" class="inline-flex items-center justify-center px-6 py-3 rounded-full text-sm xl:text-base font-bold text-white bg-gradient-digitalista shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5">
           <span>Konsultasi Sekarang</span>
           <svg class="w-4 h-4 ml-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
         </a>
@@ -81,11 +101,11 @@
        HERO HEADER
        ======================================================== -->
   <section class="py-16 md:py-24 bg-gradient-to-b from-pink-50/40 via-white to-slate-50 text-center relative overflow-hidden">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+    <div class="w-full px-5 sm:px-8 lg:px-14 xl:px-20 relative z-10">
       <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-pink-100 text-brand-pink text-xs font-bold tracking-wide uppercase mb-4">
         Katalog Layanan & Penawaran
       </div>
-      <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 tracking-tight">
+      <h1 class="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-extrabold text-slate-900 tracking-tight">
         Solusi Komunikasi & Promosi <br>
         <span class="text-gradient">Terintegrasi dalam Satu Atap</span>
       </h1>
@@ -98,8 +118,8 @@
   <!-- ========================================================
        SERVICES CATALOG WITH INTERACTIVE TABS
        ======================================================== -->
-  <section class="py-16 bg-white border-y border-slate-200/80">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+  <section class="py-20 bg-slate-50/90 border-y border-slate-200/80">
+    <div class="w-full px-5 sm:px-8 lg:px-14 xl:px-20">
       
       <!-- Filter Tabs -->
       <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-12">
@@ -123,195 +143,215 @@
         </button>
       </div>
 
-      <!-- Services Grid -->
-      <div id="services-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <!-- Services Grid (Image 2 Clean Minimalist Card Grid Style) -->
+      <div id="services-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7 lg:gap-9">
         
         <!-- Service 1: Press Release -->
-        <div class="service-card group p-8 rounded-3xl bg-slate-50 border border-slate-200/80 hover:bg-white hover:border-brand-purple/50 hover:shadow-xl transition-all" data-category="mass-media">
-          <div class="flex items-center justify-between mb-4">
-            <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-purple-100 text-brand-purple">Mass Media</span>
-            <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-pink-100 text-brand-pink">Mulai 100 Ribuan</span>
+        <div class="service-card service-grid-card group p-9 sm:p-10 rounded-2xl border border-slate-100 text-center flex flex-col items-center justify-between" data-category="mass-media">
+          <div class="flex flex-col items-center">
+            <div class="relative w-20 h-20 flex items-center justify-center mb-5 transition-transform duration-300 group-hover:scale-110">
+              <svg viewBox="0 0 80 80" class="w-20 h-20 absolute inset-0" aria-hidden="true">
+                <path d="M43.8,6.5C57.6,7.9,70.2,17.4,73.9,30.8C77.6,44.2,72.4,61.5,60.3,69.5C48.2,77.5,29.2,76.3,17.5,67.1C5.8,57.9,1.4,40.7,6.8,26.6C12.2,12.5,30,5.1,43.8,6.5Z" fill="#0B0F19"/>
+              </svg>
+              <svg class="w-8 h-8 relative z-10 text-brand-cyan" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 12h4l2.5-6 4 12 2.5-6H21"/>
+              </svg>
+            </div>
+            <span class="px-3 py-1 rounded-full text-xs font-bold bg-pink-100 text-brand-pink mb-3">Mulai 100 Ribuan</span>
+            <h3 class="text-xl sm:text-2xl font-extrabold text-slate-900 group-hover:text-brand-purple transition-colors">Press Release Media Online</h3>
+            <p class="text-slate-500 text-sm sm:text-base mt-3 leading-relaxed">
+              Publikasi siaran pers ke ratusan media nasional terverifikasi Dewan Pers (Detik, Kompas, Tribun, Antara, Bisnis, Liputan6), tayang cepat 1–2 hari kerja beserta laporan clipping.
+            </p>
           </div>
-          <h3 class="text-xl font-extrabold text-slate-900 group-hover:text-brand-purple transition-colors">Press Release Media Online</h3>
-          <p class="text-slate-600 text-sm mt-3 leading-relaxed">
-            Publikasikan siaran pers atau berita promosi ke ratusan media online nasional terkemuka (Detik, Kompas, Tribun, Antara, Bisnis, Liputan6, Viva, dll).
-          </p>
-          <ul class="mt-4 space-y-2 text-xs text-slate-600 font-medium">
-            <li class="flex items-center gap-2"><span class="text-emerald-500 font-bold">&#10003;</span> Jaringan media terverifikasi Dewan Pers</li>
-            <li class="flex items-center gap-2"><span class="text-emerald-500 font-bold">&#10003;</span> Garansi tayang cepat (1-2 hari kerja)</li>
-            <li class="flex items-center gap-2"><span class="text-emerald-500 font-bold">&#10003;</span> Laporan link & clipping komprehensif</li>
-          </ul>
-          <div class="mt-6 pt-4 border-t border-slate-200/60 flex items-center justify-between">
-            <span class="text-xs text-slate-400">Tersedia Paket Bundling</span>
-            <a href="/kontak" class="text-xs font-bold text-brand-purple hover:underline">Pesan Sekarang &rarr;</a>
+          <div class="mt-6 pt-5 border-t border-slate-100 w-full flex items-center justify-between text-xs sm:text-sm">
+            <span class="text-slate-400 font-medium">Mass Media PR</span>
+            <a href="/kontak" class="font-bold text-brand-purple hover:underline">Pesan Sekarang &rarr;</a>
           </div>
         </div>
 
         <!-- Service 2: Videotron -->
-        <div class="service-card group p-8 rounded-3xl bg-slate-50 border border-slate-200/80 hover:bg-white hover:border-brand-pink/50 hover:shadow-xl transition-all" data-category="advertising">
-          <div class="flex items-center justify-between mb-4">
-            <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-pink-100 text-brand-pink">Advertising</span>
-            <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-amber-100 text-amber-700">Mulai 50 Ribuan</span>
+        <div class="service-card service-grid-card group p-9 sm:p-10 rounded-2xl border border-slate-100 text-center flex flex-col items-center justify-between" data-category="advertising">
+          <div class="flex flex-col items-center">
+            <div class="relative w-20 h-20 flex items-center justify-center mb-5 transition-transform duration-300 group-hover:scale-110">
+              <svg viewBox="0 0 80 80" class="w-20 h-20 absolute inset-0" aria-hidden="true">
+                <path d="M47.2,7.2C61.1,10.6,72.9,22.4,74.8,36.4C76.7,50.4,68.7,66.6,55.6,72.5C42.5,78.4,24.3,74,13.6,63.2C2.9,52.4,-0.3,35.2,6.4,22.2C13.1,9.2,33.3,3.8,47.2,7.2Z" fill="#0D9488"/>
+              </svg>
+              <svg class="w-8 h-8 relative z-10 text-white" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h14a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V5zM8 21l4-5 4 5M12 16v5"/>
+              </svg>
+            </div>
+            <span class="px-3 py-1 rounded-full text-xs font-bold bg-amber-100 text-amber-700 mb-3">Mulai 50 Ribuan</span>
+            <h3 class="text-xl sm:text-2xl font-extrabold text-slate-900 group-hover:text-brand-pink transition-colors">Iklan Videotron LED Luar Ruang</h3>
+            <p class="text-slate-500 text-sm sm:text-base mt-3 leading-relaxed">
+              Penayangan iklan video dan poster digital di layar videotron prime persimpangan kota besar se-Indonesia, fleksibel harian/bulanan dengan bukti tayang lokasi.
+            </p>
           </div>
-          <h3 class="text-xl font-extrabold text-slate-900 group-hover:text-brand-pink transition-colors">Iklan Videotron LED Luar Ruang</h3>
-          <p class="text-slate-600 text-sm mt-3 leading-relaxed">
-            Tayangkan iklan video atau poster digital Anda di layar videotron megah pada titik-titik persimpangan strategis dan jalan protokol kota-kota besar di Indonesia.
-          </p>
-          <ul class="mt-4 space-y-2 text-xs text-slate-600 font-medium">
-            <li class="flex items-center gap-2"><span class="text-emerald-500 font-bold">&#10003;</span> Spot tayang fleksibel harian / mingguan / bulanan</li>
-            <li class="flex items-center gap-2"><span class="text-emerald-500 font-bold">&#10003;</span> Lokasi prime jalan protokol & pusat belanja</li>
-            <li class="flex items-center gap-2"><span class="text-emerald-500 font-bold">&#10003;</span> Bukti tayang video & foto di lokasi</li>
-          </ul>
-          <div class="mt-6 pt-4 border-t border-slate-200/60 flex items-center justify-between">
-            <span class="text-xs text-slate-400">Titik Seluruh Indonesia</span>
-            <a href="/kontak" class="text-xs font-bold text-brand-pink hover:underline">Pilih Lokasi &rarr;</a>
+          <div class="mt-6 pt-5 border-t border-slate-100 w-full flex items-center justify-between text-xs sm:text-sm">
+            <span class="text-slate-400 font-medium">Advertising OOH</span>
+            <a href="/kontak" class="font-bold text-brand-pink hover:underline">Pilih Lokasi &rarr;</a>
           </div>
         </div>
 
         <!-- Service 3: Social Media Management -->
-        <div class="service-card group p-8 rounded-3xl bg-slate-50 border border-slate-200/80 hover:bg-white hover:border-brand-blue/50 hover:shadow-xl transition-all" data-category="digital-media">
-          <div class="flex items-center justify-between mb-4">
-            <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-blue-100 text-brand-blue">Digital Media</span>
-            <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-700">299 Ribu/Bulan</span>
+        <div class="service-card service-grid-card group p-9 sm:p-10 rounded-2xl border border-slate-100 text-center flex flex-col items-center justify-between" data-category="digital-media">
+          <div class="flex flex-col items-center">
+            <div class="relative w-20 h-20 flex items-center justify-center mb-5 transition-transform duration-300 group-hover:scale-110">
+              <svg viewBox="0 0 80 80" class="w-20 h-20 absolute inset-0" aria-hidden="true">
+                <path d="M36.5,5.8C50.9,2.8,67.4,11.6,73.1,25.2C78.8,38.8,73.7,57.2,61.9,67.2C50.1,77.2,31.6,78.8,19.1,70.1C6.6,61.4,0.1,42.4,5.4,27.8C10.7,13.2,22.1,8.8,36.5,5.8Z" fill="#0B0F19"/>
+              </svg>
+              <svg class="w-8 h-8 relative z-10 text-brand-pink" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8.5 16.5a5 5 0 010-9m7 0a5 5 0 010 9M5.5 19.5a9 9 0 010-15m13 0a9 9 0 010 15M12 12h.01"/>
+                <circle cx="12" cy="12" r="1.5" fill="currentColor"/>
+              </svg>
+            </div>
+            <span class="px-3 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-700 mb-3">299 Ribu/Bulan</span>
+            <h3 class="text-xl sm:text-2xl font-extrabold text-slate-900 group-hover:text-brand-blue transition-colors">Kelola Media Sosial All-in-One</h3>
+            <p class="text-slate-500 text-sm sm:text-base mt-3 leading-relaxed">
+              Perencanaan konten, desain visual estetis, copywriting persuasif, riset hashtag, penjadwalan &amp; upload rutin Instagram, TikTok, LinkedIn, dan Facebook.
+            </p>
           </div>
-          <h3 class="text-xl font-extrabold text-slate-900 group-hover:text-brand-blue transition-colors">Kelola Media Sosial All-in-One</h3>
-          <p class="text-slate-600 text-sm mt-3 leading-relaxed">
-            Tidak punya admin media sosial? Serahkan kepada kami! Mulai dari riset ide, desain visual, penulisan copy, penjadwalan, hingga upload rutin terima beres.
-          </p>
-          <ul class="mt-4 space-y-2 text-xs text-slate-600 font-medium">
-            <li class="flex items-center gap-2"><span class="text-emerald-500 font-bold">&#10003;</span> Instagram, TikTok, LinkedIn & Facebook</li>
-            <li class="flex items-center gap-2"><span class="text-emerald-500 font-bold">&#10003;</span> Desain grafis menarik sesuai identitas brand</li>
-            <li class="flex items-center gap-2"><span class="text-emerald-500 font-bold">&#10003;</span> Copywriting persuasif & hashtag riset</li>
-          </ul>
-          <div class="mt-6 pt-4 border-t border-slate-200/60 flex items-center justify-between">
-            <span class="text-xs text-slate-400">Hemat Biaya Rekrutmen</span>
-            <a href="/kontak" class="text-xs font-bold text-brand-blue hover:underline">Pesan Paket &rarr;</a>
+          <div class="mt-6 pt-5 border-t border-slate-100 w-full flex items-center justify-between text-xs sm:text-sm">
+            <span class="text-slate-400 font-medium">Digital Media</span>
+            <a href="/kontak" class="font-bold text-brand-blue hover:underline">Pesan Paket &rarr;</a>
           </div>
         </div>
 
         <!-- Service 4: Press Conference -->
-        <div class="service-card group p-8 rounded-3xl bg-slate-50 border border-slate-200/80 hover:bg-white hover:border-brand-purple/50 hover:shadow-xl transition-all" data-category="mass-media">
-          <div class="flex items-center justify-between mb-4">
-            <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-purple-100 text-brand-purple">Mass Media</span>
-            <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-slate-200 text-slate-700">Full PR Service</span>
+        <div class="service-card service-grid-card group p-9 sm:p-10 rounded-2xl border border-slate-100 text-center flex flex-col items-center justify-between" data-category="mass-media">
+          <div class="flex flex-col items-center">
+            <div class="relative w-20 h-20 flex items-center justify-center mb-5 transition-transform duration-300 group-hover:scale-110">
+              <svg viewBox="0 0 80 80" class="w-20 h-20 absolute inset-0" aria-hidden="true">
+                <path d="M40.4,5.4C54.8,4.9,69.5,14.2,74.1,27.8C78.7,41.4,73.2,59.3,61.1,68.8C49,78.3,30.3,79.4,17.8,70.2C5.3,61,-1,41.5,5.1,26.8C11.2,12.1,26,5.9,40.4,5.4Z" fill="#0B0F19"/>
+              </svg>
+              <svg class="w-8 h-8 relative z-10 text-rose-500" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z"/>
+              </svg>
+            </div>
+            <span class="px-3 py-1 rounded-full text-xs font-bold bg-purple-100 text-brand-purple mb-3">Full PR Service</span>
+            <h3 class="text-xl sm:text-2xl font-extrabold text-slate-900 group-hover:text-brand-purple transition-colors">Press Conference &amp; Gathering</h3>
+            <p class="text-slate-500 text-sm sm:text-base mt-3 leading-relaxed">
+              Konferensi pers mengundang puluhan jurnalis cetak, online &amp; TV nasional, Chief Editor gathering, media visit, media kit, dan dokumentasi liputan terbit.
+            </p>
           </div>
-          <h3 class="text-xl font-extrabold text-slate-900 group-hover:text-brand-purple transition-colors">Press Conference & Gathering</h3>
-          <p class="text-slate-600 text-sm mt-3 leading-relaxed">
-            Pengorganisasian konferensi pers lengkap mengundang puluhan jurnalis cetak, online, dan TV nasional untuk pengumuman penting, rilis produk, atau klarifikasi isu.
-          </p>
-          <ul class="mt-4 space-y-2 text-xs text-slate-600 font-medium">
-            <li class="flex items-center gap-2"><span class="text-emerald-500 font-bold">&#10003;</span> Media briefing & penyusunan Press Release kit</li>
-            <li class="flex items-center gap-2"><span class="text-emerald-500 font-bold">&#10003;</span> Chief Editor gathering & media visit</li>
-            <li class="flex items-center gap-2"><span class="text-emerald-500 font-bold">&#10003;</span> Dokumentasi & liputan berita terbit</li>
-          </ul>
-          <div class="mt-6 pt-4 border-t border-slate-200/60 flex items-center justify-between">
-            <span class="text-xs text-slate-400">End-to-End Execution</span>
-            <a href="/kontak" class="text-xs font-bold text-brand-purple hover:underline">Konsultasi PR &rarr;</a>
+          <div class="mt-6 pt-5 border-t border-slate-100 w-full flex items-center justify-between text-xs sm:text-sm">
+            <span class="text-slate-400 font-medium">Mass Media PR</span>
+            <a href="/kontak" class="font-bold text-brand-purple hover:underline">Konsultasi PR &rarr;</a>
           </div>
         </div>
 
         <!-- Service 5: TV Program & Running Text -->
-        <div class="service-card group p-8 rounded-3xl bg-slate-50 border border-slate-200/80 hover:bg-white hover:border-brand-purple/50 hover:shadow-xl transition-all" data-category="mass-media">
-          <div class="flex items-center justify-between mb-4">
-            <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-purple-100 text-brand-purple">Mass Media</span>
-            <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-blue-100 text-brand-blue">National TV</span>
+        <div class="service-card service-grid-card group p-9 sm:p-10 rounded-2xl border border-slate-100 text-center flex flex-col items-center justify-between" data-category="mass-media">
+          <div class="flex flex-col items-center">
+            <div class="relative w-20 h-20 flex items-center justify-center mb-5 transition-transform duration-300 group-hover:scale-110">
+              <svg viewBox="0 0 80 80" class="w-20 h-20 absolute inset-0" aria-hidden="true">
+                <path d="M44.6,7.1C58.8,9.8,71.7,20.3,74.5,34.1C77.3,47.9,70,65,57.1,72.1C44.2,79.2,25.7,76.3,14.5,65.7C3.3,55.1,-0.6,36.8,5.8,23.2C12.2,9.6,30.4,4.4,44.6,7.1Z" fill="#0B0F19"/>
+              </svg>
+              <svg class="w-8 h-8 relative z-10 text-brand-purple" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <rect x="2" y="7" width="20" height="13" rx="2"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 2l-5 5-5-5"/>
+              </svg>
+            </div>
+            <span class="px-3 py-1 rounded-full text-xs font-bold bg-blue-100 text-brand-blue mb-3">National TV</span>
+            <h3 class="text-xl sm:text-2xl font-extrabold text-slate-900 group-hover:text-brand-purple transition-colors">TV Program &amp; Running Text TV</h3>
+            <p class="text-slate-500 text-sm sm:text-base mt-3 leading-relaxed">
+              Integrasi soft-selling program TV populer (MTMA, Celebrity on Vacation, Insert) serta running text prime time di tvOne, Kompas TV, Metro TV, dan iNews TV.
+            </p>
           </div>
-          <h3 class="text-xl font-extrabold text-slate-900 group-hover:text-brand-purple transition-colors">TV Program & Running Text TV</h3>
-          <p class="text-slate-600 text-sm mt-3 leading-relaxed">
-            Kampanye soft-selling melalui integrasi program TV populer (My Trip My Adventure, Celebrity on Vacation, Insert) serta running text TV di tvOne, Kompas TV, Metro TV, dan iNews TV.
-          </p>
-          <ul class="mt-4 space-y-2 text-xs text-slate-600 font-medium">
-            <li class="flex items-center gap-2"><span class="text-emerald-500 font-bold">&#10003;</span> Jangkauan puluhan juta pemirsa TV nasional</li>
-            <li class="flex items-center gap-2"><span class="text-emerald-500 font-bold">&#10003;</span> Integrasi produk natural & non-hard-selling</li>
-            <li class="flex items-center gap-2"><span class="text-emerald-500 font-bold">&#10003;</span> Jadwal tayang jam prime time</li>
-          </ul>
-          <div class="mt-6 pt-4 border-t border-slate-200/60 flex items-center justify-between">
-            <span class="text-xs text-slate-400">Stasiun TV Terkemuka</span>
-            <a href="/kontak" class="text-xs font-bold text-brand-purple hover:underline">Pelajari Detail &rarr;</a>
+          <div class="mt-6 pt-5 border-t border-slate-100 w-full flex items-center justify-between text-xs sm:text-sm">
+            <span class="text-slate-400 font-medium">Mass Media TV</span>
+            <a href="/kontak" class="font-bold text-brand-purple hover:underline">Pelajari Detail &rarr;</a>
           </div>
         </div>
 
         <!-- Service 6: Cinema Advertising -->
-        <div class="service-card group p-8 rounded-3xl bg-slate-50 border border-slate-200/80 hover:bg-white hover:border-brand-pink/50 hover:shadow-xl transition-all" data-category="advertising">
-          <div class="flex items-center justify-between mb-4">
-            <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-pink-100 text-brand-pink">Advertising</span>
-            <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-purple-100 text-brand-purple">Cinema Network</span>
+        <div class="service-card service-grid-card group p-9 sm:p-10 rounded-2xl border border-slate-100 text-center flex flex-col items-center justify-between" data-category="advertising">
+          <div class="flex flex-col items-center">
+            <div class="relative w-20 h-20 flex items-center justify-center mb-5 transition-transform duration-300 group-hover:scale-110">
+              <svg viewBox="0 0 80 80" class="w-20 h-20 absolute inset-0" aria-hidden="true">
+                <path d="M38.9,6.2C52.6,4.5,67.8,12.8,73.5,26.1C79.2,39.4,75.4,57.7,63.7,67.8C52,77.9,32.4,79.8,19.3,71.2C6.2,62.6,-0.4,43.5,4.8,28.9C10,14.3,25.2,7.9,38.9,6.2Z" fill="#0B0F19"/>
+              </svg>
+              <svg class="w-8 h-8 relative z-10 text-amber-400" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M7 4v16M17 4v16M3 8h4m10 0h4M3 12h18M3 16h4m10 0h4M4 20h16a1 1 0 001-1V5a1 1 0 00-1-1H4a1 1 0 00-1 1v14a1 1 0 001 1z"/>
+              </svg>
+            </div>
+            <span class="px-3 py-1 rounded-full text-xs font-bold bg-pink-100 text-brand-pink mb-3">Cinema &amp; Transit</span>
+            <h3 class="text-xl sm:text-2xl font-extrabold text-slate-900 group-hover:text-brand-pink transition-colors">Cinema &amp; Transportation Ads</h3>
+            <p class="text-slate-500 text-sm sm:text-base mt-3 leading-relaxed">
+              Iklan layar bioskop XXI, Cinepolis, CGV Blitz &amp; Platinum Cineplex, serta media transportasi publik (TransJakarta, KRL Commuter Line, MRT Jakarta).
+            </p>
           </div>
-          <h3 class="text-xl font-extrabold text-slate-900 group-hover:text-brand-pink transition-colors">Cinema & Transportation Ads</h3>
-          <p class="text-slate-600 text-sm mt-3 leading-relaxed">
-            Iklan bioskop di 4 jaringan bioskop terbesar (XXI, Cinepolis, CGV Blitz, Platinum Cineplex) dan media transportasi publik harian (TransJakarta, KRL Commuter Line, MRT).
-          </p>
-          <ul class="mt-4 space-y-2 text-xs text-slate-600 font-medium">
-            <li class="flex items-center gap-2"><span class="text-emerald-500 font-bold">&#10003;</span> Layar bioskop sebelum pemutaran film bioskop</li>
-            <li class="flex items-center gap-2"><span class="text-emerald-500 font-bold">&#10003;</span> Stasiun, hand grip, dan badan kereta KRL / bus</li>
-            <li class="flex items-center gap-2"><span class="text-emerald-500 font-bold">&#10003;</span> Audiens captive dengan daya beli menengah ke atas</li>
-          </ul>
-          <div class="mt-6 pt-4 border-t border-slate-200/60 flex items-center justify-between">
-            <span class="text-xs text-slate-400">XXI, CGV & Cinepolis</span>
-            <a href="/kontak" class="text-xs font-bold text-brand-pink hover:underline">Pasang Iklan &rarr;</a>
+          <div class="mt-6 pt-5 border-t border-slate-100 w-full flex items-center justify-between text-xs sm:text-sm">
+            <span class="text-slate-400 font-medium">Advertising Network</span>
+            <a href="/kontak" class="font-bold text-brand-pink hover:underline">Pasang Iklan &rarr;</a>
           </div>
         </div>
 
         <!-- Service 7: Creative Video & Film -->
-        <div class="service-card group p-8 rounded-3xl bg-slate-50 border border-slate-200/80 hover:bg-white hover:border-brand-blue/50 hover:shadow-xl transition-all" data-category="creative">
-          <div class="flex items-center justify-between mb-4">
-            <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-blue-100 text-brand-blue">Creative Production</span>
-            <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-slate-200 text-slate-700">Cinematic</span>
+        <div class="service-card service-grid-card group p-9 sm:p-10 rounded-2xl border border-slate-100 text-center flex flex-col items-center justify-between" data-category="creative">
+          <div class="flex flex-col items-center">
+            <div class="relative w-20 h-20 flex items-center justify-center mb-5 transition-transform duration-300 group-hover:scale-110">
+              <svg viewBox="0 0 80 80" class="w-20 h-20 absolute inset-0" aria-hidden="true">
+                <path d="M43.8,6.5C57.6,7.9,70.2,17.4,73.9,30.8C77.6,44.2,72.4,61.5,60.3,69.5C48.2,77.5,29.2,76.3,17.5,67.1C5.8,57.9,1.4,40.7,6.8,26.6C12.2,12.5,30,5.1,43.8,6.5Z" fill="#0B0F19"/>
+              </svg>
+              <svg class="w-8 h-8 relative z-10 text-brand-blue" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/>
+              </svg>
+            </div>
+            <span class="px-3 py-1 rounded-full text-xs font-bold bg-blue-100 text-brand-blue mb-3">Cinematic Studio</span>
+            <h3 class="text-xl sm:text-2xl font-extrabold text-slate-900 group-hover:text-brand-blue transition-colors">Video &amp; Film Production</h3>
+            <p class="text-slate-500 text-sm sm:text-base mt-3 leading-relaxed">
+              Produksi video Company Profile, Commercial TVC, reels &amp; short-form video, skenario, syuting sinematik, hingga animasi 2D/3D dan motion graphics.
+            </p>
           </div>
-          <h3 class="text-xl font-extrabold text-slate-900 group-hover:text-brand-blue transition-colors">Video & Film Production</h3>
-          <p class="text-slate-600 text-sm mt-3 leading-relaxed">
-            Pembuatan video profesional mulai dari ide konsep, penulisan skenario, syuting kamera sinematik, hingga editing visual, audio, animasi 2D/3D, dan motion graphics.
-          </p>
-          <ul class="mt-4 space-y-2 text-xs text-slate-600 font-medium">
-            <li class="flex items-center gap-2"><span class="text-emerald-500 font-bold">&#10003;</span> Company Profile & Commercial TVC</li>
-            <li class="flex items-center gap-2"><span class="text-emerald-500 font-bold">&#10003;</span> Video edukasi, reels, & short-form video</li>
-            <li class="flex items-center gap-2"><span class="text-emerald-500 font-bold">&#10003;</span> Animasi 2D/3D interaktif</li>
-          </ul>
-          <div class="mt-6 pt-4 border-t border-slate-200/60 flex items-center justify-between">
-            <span class="text-xs text-slate-400">Full Equipment Studio</span>
-            <a href="/kontak" class="text-xs font-bold text-brand-blue hover:underline">Konsultasi Video &rarr;</a>
+          <div class="mt-6 pt-5 border-t border-slate-100 w-full flex items-center justify-between text-xs sm:text-sm">
+            <span class="text-slate-400 font-medium">Creative Production</span>
+            <a href="/kontak" class="font-bold text-brand-blue hover:underline">Konsultasi Video &rarr;</a>
           </div>
         </div>
 
         <!-- Service 8: 360 Camera & AR -->
-        <div class="service-card group p-8 rounded-3xl bg-slate-50 border border-slate-200/80 hover:bg-white hover:border-brand-blue/50 hover:shadow-xl transition-all" data-category="creative">
-          <div class="flex items-center justify-between mb-4">
-            <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-blue-100 text-brand-blue">Creative Production</span>
-            <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-purple-100 text-brand-purple">Next-Gen AR</span>
+        <div class="service-card service-grid-card group p-9 sm:p-10 rounded-2xl border border-slate-100 text-center flex flex-col items-center justify-between" data-category="creative">
+          <div class="flex flex-col items-center">
+            <div class="relative w-20 h-20 flex items-center justify-center mb-5 transition-transform duration-300 group-hover:scale-110">
+              <svg viewBox="0 0 80 80" class="w-20 h-20 absolute inset-0" aria-hidden="true">
+                <path d="M40.4,5.4C54.8,4.9,69.5,14.2,74.1,27.8C78.7,41.4,73.2,59.3,61.1,68.8C49,78.3,30.3,79.4,17.8,70.2C5.3,61,-1,41.5,5.1,26.8C11.2,12.1,26,5.9,40.4,5.4Z" fill="#0B0F19"/>
+              </svg>
+              <svg class="w-8 h-8 relative z-10 text-violet-400" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9"/>
+              </svg>
+            </div>
+            <span class="px-3 py-1 rounded-full text-xs font-bold bg-purple-100 text-brand-purple mb-3">Next-Gen AR</span>
+            <h3 class="text-xl sm:text-2xl font-extrabold text-slate-900 group-hover:text-brand-blue transition-colors">360&deg; Camera &amp; AR Development</h3>
+            <p class="text-slate-500 text-sm sm:text-base mt-3 leading-relaxed">
+              Virtual Tour 360 derajat interaktif untuk properti dan event, filter Augmented Reality (AR) Instagram &amp; TikTok, serta visualisasi objek 3D imersif.
+            </p>
           </div>
-          <h3 class="text-xl font-extrabold text-slate-900 group-hover:text-brand-blue transition-colors">360° Camera & AR Development</h3>
-          <p class="text-slate-600 text-sm mt-3 leading-relaxed">
-            Pembuatan konten visual 360 derajat untuk virtual tour properti atau event virtual, serta pengembangan filter dan visualisasi objek virtual Augmented Reality (AR).
-          </p>
-          <ul class="mt-4 space-y-2 text-xs text-slate-600 font-medium">
-            <li class="flex items-center gap-2"><span class="text-emerald-500 font-bold">&#10003;</span> Virtual Tour 360 interaktif</li>
-            <li class="flex items-center gap-2"><span class="text-emerald-500 font-bold">&#10003;</span> Filter AR Instagram & TikTok terintegrasi</li>
-            <li class="flex items-center gap-2"><span class="text-emerald-500 font-bold">&#10003;</span> Visualisasi 3D produk imersif</li>
-          </ul>
-          <div class="mt-6 pt-4 border-t border-slate-200/60 flex items-center justify-between">
-            <span class="text-xs text-slate-400">Teknologi Terdepan</span>
-            <a href="/kontak" class="text-xs font-bold text-brand-blue hover:underline">Konsultasi AR &rarr;</a>
+          <div class="mt-6 pt-5 border-t border-slate-100 w-full flex items-center justify-between text-xs sm:text-sm">
+            <span class="text-slate-400 font-medium">Creative Tech</span>
+            <a href="/kontak" class="font-bold text-brand-blue hover:underline">Konsultasi AR &rarr;</a>
           </div>
         </div>
 
         <!-- Service 9: Website & App Dev -->
-        <div class="service-card group p-8 rounded-3xl bg-slate-50 border border-slate-200/80 hover:bg-white hover:border-brand-purple/50 hover:shadow-xl transition-all" data-category="it-support">
-          <div class="flex items-center justify-between mb-4">
-            <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-purple-100 text-brand-purple">IT Support</span>
-            <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-cyan-100 text-cyan-800">Fast & Secure</span>
+        <div class="service-card service-grid-card group p-9 sm:p-10 rounded-2xl border border-slate-100 text-center flex flex-col items-center justify-between" data-category="it-support">
+          <div class="flex flex-col items-center">
+            <div class="relative w-20 h-20 flex items-center justify-center mb-5 transition-transform duration-300 group-hover:scale-110">
+              <svg viewBox="0 0 80 80" class="w-20 h-20 absolute inset-0" aria-hidden="true">
+                <path d="M36.5,5.8C50.9,2.8,67.4,11.6,73.1,25.2C78.8,38.8,73.7,57.2,61.9,67.2C50.1,77.2,31.6,78.8,19.1,70.1C6.6,61.4,0.1,42.4,5.4,27.8C10.7,13.2,22.1,8.8,36.5,5.8Z" fill="#0B0F19"/>
+              </svg>
+              <svg class="w-8 h-8 relative z-10 text-brand-cyan" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/>
+              </svg>
+            </div>
+            <span class="px-3 py-1 rounded-full text-xs font-bold bg-cyan-100 text-cyan-800 mb-3">Fast &amp; Secure</span>
+            <h3 class="text-xl sm:text-2xl font-extrabold text-slate-900 group-hover:text-brand-purple transition-colors">Website &amp; Mobile App Development</h3>
+            <p class="text-slate-500 text-sm sm:text-base mt-3 leading-relaxed">
+              Website company profile, landing page promosi, web portal institusi, aplikasi mobile Android &amp; iOS, integrasi SEO, analitik Google &amp; keamanan siber.
+            </p>
           </div>
-          <h3 class="text-xl font-extrabold text-slate-900 group-hover:text-brand-purple transition-colors">Website & Mobile App Development</h3>
-          <p class="text-slate-600 text-sm mt-3 leading-relaxed">
-            Pengembangan website company profile, landing page promosi, web portal institusi, serta pengembangan aplikasi mobile Android & iOS dengan proteksi keamanan tinggi.
-          </p>
-          <ul class="mt-4 space-y-2 text-xs text-slate-600 font-medium">
-            <li class="flex items-center gap-2"><span class="text-emerald-500 font-bold">&#10003;</span> Desain modern, responsive di semua gadget</li>
-            <li class="flex items-center gap-2"><span class="text-emerald-500 font-bold">&#10003;</span> Integrasi SEO & analitik Google</li>
-            <li class="flex items-center gap-2"><span class="text-emerald-500 font-bold">&#10003;</span> Mobile Security & backup berkala</li>
-          </ul>
-          <div class="mt-6 pt-4 border-t border-slate-200/60 flex items-center justify-between">
-            <span class="text-xs text-slate-400">Solusi Teknologi Bisnis</span>
-            <a href="/kontak" class="text-xs font-bold text-brand-purple hover:underline">Bangun Web/App &rarr;</a>
+          <div class="mt-6 pt-5 border-t border-slate-100 w-full flex items-center justify-between text-xs sm:text-sm">
+            <span class="text-slate-400 font-medium">IT Support</span>
+            <a href="/kontak" class="font-bold text-brand-purple hover:underline">Bangun Web/App &rarr;</a>
           </div>
         </div>
 
@@ -324,7 +364,7 @@
        WORKFLOW METHODOLOGY (4 STEPS)
        ======================================================== -->
   <section class="py-20 bg-slate-50">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="w-full px-5 sm:px-8 lg:px-14 xl:px-20">
       
       <div class="text-center max-w-3xl mx-auto mb-16">
         <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-purple-100 text-brand-purple text-xs font-bold tracking-wide uppercase">
@@ -369,8 +409,8 @@
 
   <!-- CTA Banner -->
   <section class="py-16 bg-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-      <div class="p-10 rounded-3xl bg-gradient-digitalista text-white shadow-xl max-w-4xl mx-auto space-y-4">
+    <div class="w-full px-5 sm:px-8 lg:px-14 xl:px-20 text-center">
+      <div class="p-10 rounded-3xl bg-gradient-digitalista text-white shadow-xl w-full space-y-4">
         <h3 class="text-2xl sm:text-3xl font-extrabold">Butuh Penawaran Khusus atau Paket Custom?</h3>
         <p class="text-white/90 text-sm max-w-xl mx-auto">
           Hubungi kami melalui WhatsApp untuk proposal penawaran harga resmi dan konsultasi cuma-cuma.
@@ -385,32 +425,29 @@
   </section>
 
   <!-- ========================================================
-       FOOTER
+       FOOTER (FULL WIDTH)
        ======================================================== -->
   <footer class="bg-slate-950 text-white pt-16 pb-12 border-t border-slate-800">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="w-full px-5 sm:px-8 lg:px-14 xl:px-20">
       
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-slate-800/80">
         
         <!-- Brand Info -->
         <div class="lg:col-span-5 space-y-4">
           <a href="/" class="inline-block">
-            <img src="assets/logo/logo-wide-white.svg" alt="Digitalista Indonesia" class="h-10 w-auto object-contain">
+            <img src="assets/logo/logo-wide-white.svg" alt="Digitalista Indonesia" class="h-14 sm:h-16 w-auto object-contain">
           </a>
-          <p class="text-slate-400 text-sm leading-relaxed max-w-sm">
-            <strong>PT Digitalista Kreasi Indonesia</strong> adalah agensi public relations, strategic communications, periklanan luar ruang, dan digital marketing terintegrasi di Indonesia.
+          <p class="text-slate-400 text-sm sm:text-base leading-relaxed max-w-md">
+            <strong>PT Digitalista Kreasi Indonesia</strong> adalah agensi public relations, periklanan luar ruang, event organizer, dan digital marketing terintegrasi di Indonesia.
           </p>
-          <div class="text-xs text-brand-pink font-bold">
-            Digitalista Indonesia — Make Your Brand Awareness
-          </div>
           <div class="flex items-center gap-3 pt-2">
-            <a href="https://instagram.com/digitalistaindo" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full bg-slate-800 hover:bg-brand-pink transition-colors flex items-center justify-center text-slate-300 hover:text-white" aria-label="Instagram">
+            <a href="https://instagram.com/digitalistaindo" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-slate-800 hover:bg-brand-pink transition-colors flex items-center justify-center text-slate-300 hover:text-white" aria-label="Instagram">
               <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
             </a>
-            <a href="https://tiktok.com/@digitalistaindo" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full bg-slate-800 hover:bg-brand-purple transition-colors flex items-center justify-center text-slate-300 hover:text-white" aria-label="TikTok">
+            <a href="https://tiktok.com/@digitalistaindo" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-slate-800 hover:bg-brand-purple transition-colors flex items-center justify-center text-slate-300 hover:text-white" aria-label="TikTok">
               <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64c.298-.002.595.042.88.13V9.4a6.33 6.33 0 0 0-1-.08A6.34 6.34 0 0 0 3 15.66a6.34 6.34 0 0 0 10.86 4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-2.04-.52 4.85 4.85 0 0 1-1.92-1.84V6.69h4.92z"/></svg>
             </a>
-            <a href="https://wa.me/6281931807456" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full bg-slate-800 hover:bg-emerald-600 transition-colors flex items-center justify-center text-slate-300 hover:text-white" aria-label="WhatsApp">
+            <a href="https://wa.me/6281931807456" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-slate-800 hover:bg-emerald-600 transition-colors flex items-center justify-center text-slate-300 hover:text-white" aria-label="WhatsApp">
               <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.303-.058.116-.087.188-.173.289l-.26.303c-.087.087-.177.182-.076.355.101.173.449.741.964 1.201.662.591 1.221.774 1.394.861.173.086.275.072.376-.044.101-.116.433-.506.549-.68.116-.173.231-.144.39-.086s1.011.477 1.184.564.289.13.332.202c.043.073.043.419-.101.824z"/></svg>
             </a>
           </div>
@@ -419,7 +456,7 @@
         <!-- Quick Links -->
         <div class="lg:col-span-2 space-y-3">
           <h4 class="font-bold text-white text-sm tracking-wider uppercase">Halaman</h4>
-          <ul class="space-y-2 text-xs sm:text-sm text-slate-400 font-medium">
+          <ul class="space-y-2.5 text-sm text-slate-400 font-medium">
             <li><a href="/" class="hover:text-white transition-colors">Beranda</a></li>
             <li><a href="/about" class="hover:text-white transition-colors">Tentang Kami</a></li>
             <li><a href="/layanan" class="hover:text-white transition-colors">Layanan & Harga</a></li>
@@ -428,21 +465,21 @@
           </ul>
         </div>
 
-        <!-- Sub Brands -->
+        <!-- Core Services -->
         <div class="lg:col-span-2 space-y-3">
-          <h4 class="font-bold text-white text-sm tracking-wider uppercase">Sub-Brand</h4>
-          <ul class="space-y-2 text-xs sm:text-sm text-slate-400 font-medium">
-            <li><a href="/about" class="hover:text-white transition-colors">Strategic Communications</a></li>
-            <li><a href="/about" class="hover:text-white transition-colors">Digitalista Advertising</a></li>
-            <li><a href="/about" class="hover:text-white transition-colors">Digitalista Event Organizer</a></li>
-            <li><a href="/about" class="hover:text-white transition-colors">Digitalista Indonesia</a></li>
+          <h4 class="font-bold text-white text-sm tracking-wider uppercase">Layanan Utama</h4>
+          <ul class="space-y-2.5 text-sm text-slate-400 font-medium">
+            <li><a href="/layanan" class="hover:text-white transition-colors">Press Release &amp; PR</a></li>
+            <li><a href="/layanan" class="hover:text-white transition-colors">Iklan Videotron &amp; OOH</a></li>
+            <li><a href="/layanan" class="hover:text-white transition-colors">Kelola Media Sosial</a></li>
+            <li><a href="/layanan" class="hover:text-white transition-colors">Creative &amp; Event Organizer</a></li>
           </ul>
         </div>
 
         <!-- Location -->
         <div class="lg:col-span-3 space-y-3">
           <h4 class="font-bold text-white text-sm tracking-wider uppercase">Kantor Pusat</h4>
-          <div class="text-xs text-slate-400 leading-relaxed space-y-2">
+          <div class="text-sm text-slate-400 leading-relaxed space-y-2">
             <p>
               <strong class="text-slate-200">The Manhattan Square</strong><br>
               Mid Tower, 12th Floor<br>
@@ -458,7 +495,7 @@
       </div>
 
       <!-- Copyright -->
-      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-4 text-center sm:text-left">
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs sm:text-sm text-slate-500 gap-4 text-center sm:text-left">
         <div>
           &copy; 2026 PT Digitalista Kreasi Indonesia. All rights reserved.
         </div>
