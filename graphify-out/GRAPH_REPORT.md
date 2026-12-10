@@ -1,23 +1,23 @@
-# Graph Report - digitalista  (2026-12-09)
+# Graph Report - digitalista  (2026-12-10)
 
 ## Corpus Check
-- 6 files · ~919,279 words
+- 6 files · ~924,080 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 34 nodes · 28 edges · 7 communities (5 shown, 2 thin omitted)
+- 36 nodes · 30 edges · 7 communities (5 shown, 2 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `74322412`
+- Built from commit: `59d2f625`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
 - Company Profile PT Digitalista Kreasi Indonesia
 - package.json
-- scripts
+- devDependencies
 - rules/graphify.md
 - workflows/graphify.md
 
@@ -47,11 +47,11 @@ Nodes (8): 1. Menggunakan Docker Compose (Direkomendasikan), 2. Menggunakan Dock
 
 ### Community 2 - "package.json"
 Cohesion: 0.29
-Nodes (6): description, devDependencies, tailwindcss, name, version, tailwindcss
+Nodes (6): description, name, scripts, build:css, watch:css, version
 
-### Community 3 - "scripts"
+### Community 3 - "devDependencies"
 Cohesion: 0.67
-Nodes (3): scripts, build:css, watch:css
+Nodes (3): devDependencies, tailwindcss, tailwindcss
 
 ## Knowledge Gaps
 - **14 isolated node(s):** `name`, `version`, `description`, `build:css`, `watch:css` (+9 more)
@@ -61,7 +61,7 @@ Nodes (3): scripts, build:css, watch:css
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `scripts` connect `scripts` to `package.json`?**
-  _High betweenness centrality (0.028) - this node is a cross-community bridge._
+- **Why does `devDependencies` connect `devDependencies` to `package.json`?**
+  _High betweenness centrality (0.024) - this node is a cross-community bridge._
 - **What connects `name`, `version`, `description` to the rest of the system?**
   _14 weakly-connected nodes found - possible documentation gaps or missing edges._

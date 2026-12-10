@@ -1,7 +1,7 @@
 {
   "assets/js/main.js": {
-    "mtime": 1796112563.7058463,
-    "ast_hash": "03ef2e57f2501e4718bc34b7a5b6bbe7",
+    "mtime": 1796835724.7803364,
+    "ast_hash": "09f8857bae8f2790fc69e4c6afdc5e36",
     "semantic_hash": ""
   },
   "package.json": {
@@ -10,8 +10,8 @@
     "semantic_hash": ""
   },
   "tailwind.config.js": {
-    "mtime": 1795921622.0656195,
-    "ast_hash": "1b42945a0040b34716d56220dcad58e0",
+    "mtime": 1796835724.7307231,
+    "ast_hash": "442b9db2bcb4fab7303cd0e5f7b225a7",
     "semantic_hash": ""
   },
   ".agents/rules/graphify.md": {
@@ -30,8 +30,8 @@
     "semantic_hash": ""
   },
   "about.html": {
-    "mtime": 1796834758.1395173,
-    "ast_hash": "25356613093d0e6f1e2e66ddef681c21",
+    "mtime": 1796836520.2511392,
+    "ast_hash": "3ac6358693a78a8c0550541d029f32de",
     "semantic_hash": ""
   },
   "docker-compose.yml": {
@@ -40,28 +40,28 @@
     "semantic_hash": ""
   },
   "index.html": {
-    "mtime": 1796834758.1188834,
-    "ast_hash": "19f296f0b3b28e8a86cea0e141288b76",
+    "mtime": 1796835888.0215206,
+    "ast_hash": "331ea2333f8950c2865bd8c69e6f7298",
     "semantic_hash": ""
   },
   "kontak.html": {
-    "mtime": 1796112565.0840616,
-    "ast_hash": "56f904b40ca65c596c78f8c78b4c6a68",
+    "mtime": 1796836520.2942436,
+    "ast_hash": "2b2fc0fa9b62f6c128958403d2e0dcd8",
     "semantic_hash": ""
   },
   "layanan.html": {
-    "mtime": 1796112565.0847225,
-    "ast_hash": "d258225520eb7de8cc88116b742ffbc8",
+    "mtime": 1796836520.1974134,
+    "ast_hash": "a55003f5f90879e2e894f32ae83ecc57",
     "semantic_hash": ""
   },
   "portfolio.html": {
-    "mtime": 1796834906.9330518,
-    "ast_hash": "778c5cb793f0ae583c71c4b2d3668f9a",
+    "mtime": 1796836247.1293437,
+    "ast_hash": "d1c3a81403cce892e71ba0ed34458399",
     "semantic_hash": ""
   },
   "tentang.html": {
-    "mtime": 1796834758.1629028,
-    "ast_hash": "25356613093d0e6f1e2e66ddef681c21",
+    "mtime": 1796836596.6556902,
+    "ast_hash": "3ac6358693a78a8c0550541d029f32de",
     "semantic_hash": ""
   },
   "Digitalista-ref-logo/Bonus/Digitalista Indonesia-14.png": {

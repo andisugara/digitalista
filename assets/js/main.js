@@ -6,9 +6,11 @@ document.addEventListener('DOMContentLoaded', () => {
   initHeroSlider();
   initServiceTabs();
   initPortfolioTabs();
+  initClientTabs();
   initLightbox();
   initContactForm();
   initCounters();
+  initScrollReveal();
   initBackToTop();
 });
 
@@ -21,19 +23,20 @@ function initNavbar() {
   const mobileMenu = document.getElementById('mobile-menu');
   const mobileLinks = document.querySelectorAll('.mobile-nav-link');
 
-  // Sticky navbar with blur & shadow on scroll
-  window.addEventListener('scroll', () => {
+  const updateNavbar = () => {
     if (!navbar) return;
-    if (window.scrollY > 20) {
-      navbar.classList.add('bg-white/95', 'backdrop-blur-md', 'shadow-md', 'py-2.5');
-      navbar.classList.remove('bg-transparent', 'py-3.5');
+    if (window.scrollY > 24) {
+      navbar.classList.add('bg-white/95', 'shadow-lg', 'shadow-slate-900/5', 'py-2.5');
+      navbar.classList.remove('bg-white/80', 'py-3.5');
     } else {
-      navbar.classList.remove('bg-white/95', 'backdrop-blur-md', 'shadow-md', 'py-2.5');
-      navbar.classList.add('bg-transparent', 'py-3.5');
+      navbar.classList.remove('bg-white/95', 'shadow-lg', 'shadow-slate-900/5', 'py-2.5');
+      navbar.classList.add('bg-white/80', 'py-3.5');
     }
-  });
+  };
 
-  // Toggle mobile drawer
+  window.addEventListener('scroll', updateNavbar, { passive: true });
+  updateNavbar();
+
   if (mobileMenuBtn && mobileMenu) {
     mobileMenuBtn.addEventListener('click', () => {
       mobileMenu.classList.toggle('hidden');
@@ -56,11 +59,9 @@ function initActiveNavLink() {
     if (!href) return;
     const cleanHref = href.replace(/\/$/, '') || '/';
 
-    // Match root/homepage
     const isHome = (cleanHref === '/' || cleanHref === '/index.html' || cleanHref === 'index.html') &&
                    (rawPath === '/' || rawPath === '/index' || rawPath === '/index.html');
 
-    // Match subpages
     const isAbout = (cleanHref === '/about' || cleanHref === '/tentang' || cleanHref === 'tentang.html' || cleanHref === 'about.html') &&
                     (rawPath === '/about' || rawPath === '/tentang' || rawPath === '/tentang.html' || rawPath === '/about.html');
 
@@ -73,9 +74,7 @@ function initActiveNavLink() {
     const isKontak = (cleanHref === '/kontak' || cleanHref === 'kontak.html') &&
                      (rawPath === '/kontak' || rawPath === '/kontak.html');
 
-    const isCurrent = isHome || isAbout || isLayanan || isPortfolio || isKontak;
-
-    if (isCurrent) {
+    if (isHome || isAbout || isLayanan || isPortfolio || isKontak) {
       link.classList.add('text-brand-purple', 'font-bold');
       if (link.classList.contains('nav-item')) {
         link.classList.add('border-b-2', 'border-brand-purple', 'pb-1');
@@ -94,12 +93,13 @@ function initHeroSlider() {
   const prevBtn = document.getElementById('hero-prev');
   const nextBtn = document.getElementById('hero-next');
   const sliderContainer = document.getElementById('hero-slider-container');
+  const slideCounter = document.getElementById('hero-slide-counter');
 
   if (!slides.length) return;
 
   let currentSlide = 0;
   let slideInterval = null;
-  const slideDuration = 6000;
+  const slideDuration = 6500;
 
   function showSlide(index) {
     slides.forEach((slide, i) => {
@@ -114,25 +114,27 @@ function initHeroSlider() {
 
     dots.forEach((dot, i) => {
       if (i === index) {
-        dot.classList.remove('bg-gray-300', 'w-3');
-        dot.classList.add('bg-gradient-digitalista', 'w-8');
+        dot.classList.remove('bg-slate-300', 'w-3');
+        dot.classList.add('bg-gradient-digitalista', 'w-9');
       } else {
-        dot.classList.add('bg-gray-300', 'w-3');
-        dot.classList.remove('bg-gradient-digitalista', 'w-8');
+        dot.classList.add('bg-slate-300', 'w-3');
+        dot.classList.remove('bg-gradient-digitalista', 'w-9');
       }
     });
+
+    if (slideCounter) {
+      slideCounter.textContent = `0${index + 1} / 0${slides.length}`;
+    }
 
     currentSlide = index;
   }
 
   function nextSlide() {
-    const next = (currentSlide + 1) % slides.length;
-    showSlide(next);
+    showSlide((currentSlide + 1) % slides.length);
   }
 
   function prevSlide() {
-    const prev = (currentSlide - 1 + slides.length) % slides.length;
-    showSlide(prev);
+    showSlide((currentSlide - 1 + slides.length) % slides.length);
   }
 
   function startAutoplay() {
@@ -176,7 +178,6 @@ function initServiceTabs() {
     btn.addEventListener('click', () => {
       const category = btn.getAttribute('data-category');
 
-      // Update button active state
       tabBtns.forEach(b => {
         b.classList.remove('bg-gradient-digitalista', 'text-white', 'shadow-md');
         b.classList.add('bg-white', 'text-slate-700', 'hover:bg-slate-100');
@@ -184,7 +185,6 @@ function initServiceTabs() {
       btn.classList.add('bg-gradient-digitalista', 'text-white', 'shadow-md');
       btn.classList.remove('bg-white', 'text-slate-700', 'hover:bg-slate-100');
 
-      // Filter cards with smooth fade
       serviceCards.forEach(card => {
         const cardCat = card.getAttribute('data-category');
         if (category === 'all' || cardCat === category) {
@@ -196,7 +196,7 @@ function initServiceTabs() {
         } else {
           card.classList.add('opacity-0', 'scale-95');
           card.classList.remove('opacity-100', 'scale-100');
-          setTimeout(() => card.classList.add('hidden'), 200);
+          setTimeout(() => card.classList.add('hidden'), 180);
         }
       });
     });
@@ -204,7 +204,7 @@ function initServiceTabs() {
 }
 
 /* -------------------------------------------------------------
-   4. PORTFOLIO FILTER TABS (PORTFOLIO.HTML)
+   4. PORTFOLIO GALLERY FILTER TABS (PORTFOLIO.HTML)
    ------------------------------------------------------------- */
 function initPortfolioTabs() {
   const tabBtns = document.querySelectorAll('.portfolio-tab-btn');
@@ -234,7 +234,7 @@ function initPortfolioTabs() {
         } else {
           item.classList.add('opacity-0', 'scale-95');
           item.classList.remove('opacity-100', 'scale-100');
-          setTimeout(() => item.classList.add('hidden'), 200);
+          setTimeout(() => item.classList.add('hidden'), 180);
         }
       });
     });
@@ -242,7 +242,45 @@ function initPortfolioTabs() {
 }
 
 /* -------------------------------------------------------------
-   5. LIGHTBOX MODAL
+   5. CLIENT DIRECTORY CATEGORY FILTER TABS (PORTFOLIO.HTML)
+   ------------------------------------------------------------- */
+function initClientTabs() {
+  const tabBtns = document.querySelectorAll('.client-tab-btn');
+  const groups = document.querySelectorAll('.client-group');
+
+  if (!tabBtns.length || !groups.length) return;
+
+  tabBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const sector = btn.getAttribute('data-sector');
+
+      tabBtns.forEach(b => {
+        b.classList.remove('bg-gradient-digitalista', 'text-white', 'shadow-md');
+        b.classList.add('bg-white', 'text-slate-700', 'hover:bg-slate-100');
+      });
+      btn.classList.add('bg-gradient-digitalista', 'text-white', 'shadow-md');
+      btn.classList.remove('bg-white', 'text-slate-700', 'hover:bg-slate-100');
+
+      groups.forEach(group => {
+        const groupSector = group.getAttribute('data-sector');
+        if (sector === 'all' || groupSector === sector) {
+          group.classList.remove('hidden');
+          setTimeout(() => {
+            group.classList.remove('opacity-0');
+            group.classList.add('opacity-100');
+          }, 20);
+        } else {
+          group.classList.add('opacity-0');
+          group.classList.remove('opacity-100');
+          setTimeout(() => group.classList.add('hidden'), 180);
+        }
+      });
+    });
+  });
+}
+
+/* -------------------------------------------------------------
+   6. LIGHTBOX MODAL
    ------------------------------------------------------------- */
 function initLightbox() {
   const modal = document.getElementById('lightbox-modal');
@@ -283,7 +321,7 @@ function initLightbox() {
 }
 
 /* -------------------------------------------------------------
-   6. CONTACT FORM & WHATSAPP GENERATOR
+   7. CONTACT FORM & WHATSAPP GENERATOR
    ------------------------------------------------------------- */
 function initContactForm() {
   const form = document.getElementById('contact-form');
@@ -298,7 +336,7 @@ function initContactForm() {
     const service = document.getElementById('form-service')?.value.trim() || 'Umum';
     const message = document.getElementById('form-message')?.value.trim() || '';
 
-    const text = 
+    const text =
 `Halo Tim PT Digitalista Kreasi Indonesia,
 
 Saya ingin berkonsultasi mengenai layanan:
@@ -336,7 +374,7 @@ Mohon informasi lebih lanjut terkait penawaran dan proposal kerjasamanya. Terima
 }
 
 /* -------------------------------------------------------------
-   7. STATS COUNTER ON SCROLL
+   8. STATS COUNTER ON SCROLL
    ------------------------------------------------------------- */
 function initCounters() {
   const counters = document.querySelectorAll('.counter-number');
@@ -350,7 +388,8 @@ function initCounters() {
         started = true;
         counters.forEach(counter => {
           const target = parseInt(counter.getAttribute('data-target') || '0', 10);
-          const duration = 2000;
+          const suffix = counter.getAttribute('data-suffix') || '+';
+          const duration = 1800;
           const stepTime = 20;
           const steps = duration / stepTime;
           const increment = target / steps;
@@ -359,23 +398,47 @@ function initCounters() {
           const timer = setInterval(() => {
             current += increment;
             if (current >= target) {
-              counter.textContent = target + '+';
+              counter.textContent = target + suffix;
               clearInterval(timer);
             } else {
-              counter.textContent = Math.floor(current) + '+';
+              counter.textContent = Math.floor(current) + suffix;
             }
           }, stepTime);
         });
       }
     });
-  }, { threshold: 0.3 });
+  }, { threshold: 0.25 });
 
   const statsSection = document.getElementById('stats-section');
   if (statsSection) observer.observe(statsSection);
 }
 
 /* -------------------------------------------------------------
-   8. BACK TO TOP BUTTON
+   9. SCROLL REVEAL ENTRANCE ANIMATIONS
+   ------------------------------------------------------------- */
+function initScrollReveal() {
+  const elements = document.querySelectorAll('.reveal');
+  if (!elements.length) return;
+
+  if (!('IntersectionObserver' in window)) {
+    elements.forEach(el => el.classList.add('is-visible'));
+    return;
+  }
+
+  const observer = new IntersectionObserver((entries, obs) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible');
+        obs.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+  elements.forEach(el => observer.observe(el));
+}
+
+/* -------------------------------------------------------------
+   10. BACK TO TOP BUTTON
    ------------------------------------------------------------- */
 function initBackToTop() {
   const bttBtn = document.getElementById('back-to-top');
@@ -389,7 +452,7 @@ function initBackToTop() {
       bttBtn.classList.add('opacity-0', 'pointer-events-none', 'translate-y-4');
       bttBtn.classList.remove('opacity-100', 'pointer-events-auto', 'translate-y-0');
     }
-  });
+  }, { passive: true });
 
   bttBtn.addEventListener('click', () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
