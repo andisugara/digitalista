@@ -7,6 +7,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initServiceTabs();
   initPortfolioTabs();
   initClientTabs();
+  initMediaNetworkTabs();
   initLightbox();
   initContactForm();
   initCounters();
@@ -277,6 +278,66 @@ function initClientTabs() {
       });
     });
   });
+}
+
+/* -------------------------------------------------------------
+   5B. MEDIA NETWORK CATEGORY FILTER & EXPAND (INDEX.HTML)
+   ------------------------------------------------------------- */
+function initMediaNetworkTabs() {
+  const tabBtns = document.querySelectorAll('.media-tab-btn');
+  const cards = document.querySelectorAll('.media-logo-card');
+  const toggleBtn = document.getElementById('media-toggle-btn');
+  const toggleWrap = document.getElementById('media-toggle-wrap');
+
+  if (!tabBtns.length || !cards.length) return;
+
+  let activeCat = 'all';
+  let expanded = false;
+
+  const renderMediaGrid = () => {
+    cards.forEach((card, idx) => {
+      const cat = card.getAttribute('data-media-cat');
+      if (activeCat === 'all') {
+        const shouldShow = expanded || idx < 24;
+        card.classList.toggle('hidden', !shouldShow);
+      } else {
+        card.classList.toggle('hidden', cat !== activeCat);
+      }
+    });
+
+    if (toggleWrap) {
+      toggleWrap.classList.toggle('hidden', activeCat !== 'all');
+    }
+    if (toggleBtn) {
+      toggleBtn.innerHTML = expanded
+        ? '<span>Tampilkan Lebih Ringkas</span><span>&uarr;</span>'
+        : '<span>Tampilkan Seluruh 88 Jaringan Media</span><span>&darr;</span>';
+    }
+  };
+
+  tabBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      activeCat = btn.getAttribute('data-media-cat') || 'all';
+
+      tabBtns.forEach(b => {
+        b.classList.remove('bg-gradient-digitalista', 'text-white', 'shadow-md');
+        b.classList.add('bg-white', 'text-slate-700', 'hover:bg-slate-100', 'border', 'border-slate-200');
+      });
+      btn.classList.add('bg-gradient-digitalista', 'text-white', 'shadow-md');
+      btn.classList.remove('bg-white', 'text-slate-700', 'hover:bg-slate-100', 'border', 'border-slate-200');
+
+      renderMediaGrid();
+    });
+  });
+
+  if (toggleBtn) {
+    toggleBtn.addEventListener('click', () => {
+      expanded = !expanded;
+      renderMediaGrid();
+    });
+  }
+
+  renderMediaGrid();
 }
 
 /* -------------------------------------------------------------

@@ -1,7 +1,7 @@
 {
   "assets/js/main.js": {
-    "mtime": 1796835724.7803364,
-    "ast_hash": "09f8857bae8f2790fc69e4c6afdc5e36",
+    "mtime": 1797068770.7549558,
+    "ast_hash": "ba0d2462b53ebbc5d6a1e1ff9a1036de",
     "semantic_hash": ""
   },
   "package.json": {
@@ -30,8 +30,8 @@
     "semantic_hash": ""
   },
   "about.html": {
-    "mtime": 1796836520.2511392,
-    "ast_hash": "3ac6358693a78a8c0550541d029f32de",
+    "mtime": 1797069537.6287656,
+    "ast_hash": "201dc433e724bcdd48afbda52c58f38e",
     "semantic_hash": ""
   },
   "docker-compose.yml": {
@@ -40,28 +40,28 @@
     "semantic_hash": ""
   },
   "index.html": {
-    "mtime": 1796835888.0215206,
-    "ast_hash": "331ea2333f8950c2865bd8c69e6f7298",
+    "mtime": 1797069537.6280963,
+    "ast_hash": "db9bd534fe3b0c27ee90461bd4dd23c1",
     "semantic_hash": ""
   },
   "kontak.html": {
-    "mtime": 1796836520.2942436,
-    "ast_hash": "2b2fc0fa9b62f6c128958403d2e0dcd8",
+    "mtime": 1797069537.6331532,
+    "ast_hash": "70d2ddbd7f94e8031fed98518139fe37",
     "semantic_hash": ""
   },
   "layanan.html": {
-    "mtime": 1796836520.1974134,
-    "ast_hash": "a55003f5f90879e2e894f32ae83ecc57",
+    "mtime": 1797069537.6306863,
+    "ast_hash": "877080eacffb082929053e69a0c6a58c",
     "semantic_hash": ""
   },
   "portfolio.html": {
-    "mtime": 1796836247.1293437,
-    "ast_hash": "d1c3a81403cce892e71ba0ed34458399",
+    "mtime": 1797069537.6319065,
+    "ast_hash": "89776008f46ff9842b9f62bcf27620e2",
     "semantic_hash": ""
   },
   "tentang.html": {
-    "mtime": 1796836596.6556902,
-    "ast_hash": "3ac6358693a78a8c0550541d029f32de",
+    "mtime": 1797069537.6294649,
+    "ast_hash": "201dc433e724bcdd48afbda52c58f38e",
     "semantic_hash": ""
   },
   "Digitalista-ref-logo/Bonus/Digitalista Indonesia-14.png": {
@@ -292,471 +292,6 @@
   "assets/images/clients/bumn/taspen.svg": {
     "mtime": 1796830777.1599436,
     "ast_hash": "4f27cd5e07fadd109aa9bf5ee5b90533",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_543_119x119.jpg": {
-    "mtime": 1795883522.5261774,
-    "ast_hash": "23503d3acdeec996468e71eb4961e3bb",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_549_119x119.jpg": {
-    "mtime": 1795883522.5263774,
-    "ast_hash": "1d91f4a03e82808fd9fce0c4ff2125c7",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_551_119x119.jpg": {
-    "mtime": 1795883522.526677,
-    "ast_hash": "9c53184a06a773b1104d1341bfb3cfb1",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_553_119x119.jpg": {
-    "mtime": 1795883522.526811,
-    "ast_hash": "ec9c8053fb42cc82cdd9bfbee4823a8c",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_555_119x119.jpg": {
-    "mtime": 1795883522.5270524,
-    "ast_hash": "da9d40d53233bdc28e632b8aa202f6ba",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_557_120x120.jpg": {
-    "mtime": 1795883522.5271962,
-    "ast_hash": "6e089beb5b0b6a9ccb36868247a1b03b",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_559_119x119.jpg": {
-    "mtime": 1795883522.5273361,
-    "ast_hash": "d6f450f78880aae8ecc23af215ccb0c5",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_562_119x119.jpg": {
-    "mtime": 1795883522.5275059,
-    "ast_hash": "fcd9efb9fdd7f473baf82054394dbc7a",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_564_119x119.jpg": {
-    "mtime": 1795883522.5277708,
-    "ast_hash": "2cb9b5ce8d84c17c4645f5ca1f666af7",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_568_133x94.jpg": {
-    "mtime": 1795883522.527902,
-    "ast_hash": "297c003f4b76ac01318f882f5fe4fdfb",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_570_133x94.jpg": {
-    "mtime": 1795883522.5280204,
-    "ast_hash": "d4d0355fe98308f7b05af87b4e56b5c6",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_574_173x75.jpg": {
-    "mtime": 1795883522.5281777,
-    "ast_hash": "d4e2e707d69d81d6b8369d8fda9e8fc3",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_576_173x75.jpg": {
-    "mtime": 1795883522.5283258,
-    "ast_hash": "451c393053996b36c274302265dc3b56",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_580_169x77.jpg": {
-    "mtime": 1795883522.5284848,
-    "ast_hash": "40a59b8d7b6ed4bc322fac847eeb896d",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_582_169x77.jpg": {
-    "mtime": 1795883522.528672,
-    "ast_hash": "e394f231c638d69adac4e23132074d34",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_586_180x120.jpg": {
-    "mtime": 1795883522.5288517,
-    "ast_hash": "a6ff7ad917ea09ce27c655898ceba569",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_588_180x120.jpg": {
-    "mtime": 1795883522.5290055,
-    "ast_hash": "1f78b373612421f08fe69138902d9317",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_592_122x117.jpg": {
-    "mtime": 1795883522.5291662,
-    "ast_hash": "a32482964a6501cda23312819fc2d766",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_594_122x117.jpg": {
-    "mtime": 1795883522.529329,
-    "ast_hash": "c0a061f14feb3e31046eb652dc296f10",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_600_173x61.jpg": {
-    "mtime": 1795883522.529593,
-    "ast_hash": "9c0655d33f1fabd8caca9e4e14258464",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_604_250x141.jpg": {
-    "mtime": 1795883522.5297632,
-    "ast_hash": "13b588e0fc786932f2defc945ffcaf5c",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_606_250x141.jpg": {
-    "mtime": 1795883522.5300145,
-    "ast_hash": "b9d3a4bdab5648972e77e3270f11dee3",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_612_119x119.jpg": {
-    "mtime": 1795883522.5303369,
-    "ast_hash": "b13a4823712494fd0a1dc335886cc14d",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_616_225x69.jpg": {
-    "mtime": 1795883522.5305936,
-    "ast_hash": "0633836d3db81d2626ea1290c1350cbf",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_618_225x69.jpg": {
-    "mtime": 1795883522.5307655,
-    "ast_hash": "549bdb24bdc861ff8a258fc55068650b",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_630_125x119.jpg": {
-    "mtime": 1795883522.5311162,
-    "ast_hash": "dc25ec8d47dfd63acc1273694658aba3",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_634_133x130.jpg": {
-    "mtime": 1795883522.5312557,
-    "ast_hash": "46a6ab613be94ed58c542f29010b5e83",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_636_133x130.jpg": {
-    "mtime": 1795883522.5315557,
-    "ast_hash": "c9989fd15ffccde83e2ccc558f9151c6",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_640_128x125.jpg": {
-    "mtime": 1795883522.5322678,
-    "ast_hash": "c6cfa2314e9cbfc08398d9ccb9052772",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_642_128x125.jpg": {
-    "mtime": 1795883522.5335674,
-    "ast_hash": "11cfa3f717150052d7ef33bb7071aedd",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_646_125x129.jpg": {
-    "mtime": 1795883522.5338774,
-    "ast_hash": "8762d3b9a0d6b34d30258cd681f2e710",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_648_125x129.jpg": {
-    "mtime": 1795883522.53898,
-    "ast_hash": "a31cea41be4664ab2629442d4858271d",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_652_123x116.jpg": {
-    "mtime": 1795883522.5392766,
-    "ast_hash": "1c0f896400be3e332013adf13a6e1b9a",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_654_123x116.jpg": {
-    "mtime": 1795883522.5397434,
-    "ast_hash": "f1e186e5290d766ccdb10d180a4390c9",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_660_103x134.jpg": {
-    "mtime": 1795883522.5400965,
-    "ast_hash": "bf7187d20ea8356770cc21d3b0553edb",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_664_134x130.jpg": {
-    "mtime": 1795883522.540234,
-    "ast_hash": "b820f04167b8721399444d8f0b313f0c",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_666_134x130.jpg": {
-    "mtime": 1795883522.5406477,
-    "ast_hash": "6e4a51a1e714c0cd824bc393adc52e18",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_672_130x133.jpg": {
-    "mtime": 1795883522.5410576,
-    "ast_hash": "05a1a16292dca61a90a70569f3c5299a",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_676_120x130.jpg": {
-    "mtime": 1795883522.5413704,
-    "ast_hash": "954c8390450cc8b815727037792b3b0b",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_678_120x130.jpg": {
-    "mtime": 1795883522.5417812,
-    "ast_hash": "8fba8000342481417cb5e1ba6da5a3df",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_682_125x125.jpg": {
-    "mtime": 1795883522.541944,
-    "ast_hash": "ad77c3b7066bd76cbe17caf10cac1e69",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_684_125x125.jpg": {
-    "mtime": 1795883522.542118,
-    "ast_hash": "b32029572b29c03a4b2f901365cf627c",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_688_105x120.jpg": {
-    "mtime": 1795883522.5422747,
-    "ast_hash": "b9ce118267909a24ce814690c6f1bb0e",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_690_105x120.jpg": {
-    "mtime": 1795883522.5424478,
-    "ast_hash": "d5deda1865957f303f2267d40e819bae",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_694_104x121.jpg": {
-    "mtime": 1795883522.5425825,
-    "ast_hash": "e25db773242e8e314e383db00bc91b3c",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_696_104x121.jpg": {
-    "mtime": 1795883522.5427651,
-    "ast_hash": "4dbe4172d07c71216c64055c1397a7b2",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_711_134x145.jpg": {
-    "mtime": 1795883522.5432968,
-    "ast_hash": "4d8b5a9de2b44826da1b0d2b0dd69fa7",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_715_123x139.jpg": {
-    "mtime": 1795883522.5434535,
-    "ast_hash": "f37b10af523cf5527a99e1f5baada9b3",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_717_123x139.jpg": {
-    "mtime": 1795883522.5436351,
-    "ast_hash": "b59c41aefa78af648168491067d5fb26",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_723_91x131.jpg": {
-    "mtime": 1795883522.5438285,
-    "ast_hash": "24558e6a7f996da2ef7fc6d6d61b0b1d",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_733_101x101.jpg": {
-    "mtime": 1795883522.5450888,
-    "ast_hash": "53d87ec5a5accbf01c4d14de946321a4",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_739_101x101.jpg": {
-    "mtime": 1795883522.5452228,
-    "ast_hash": "ac7e7c434f0c54e5060ba785103aed3a",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_741_90x90.jpg": {
-    "mtime": 1795883522.5453367,
-    "ast_hash": "9685e51767de5754837d8cec1965ba8a",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_743_90x90.jpg": {
-    "mtime": 1795883522.5454571,
-    "ast_hash": "32177a5088007856ffd9402791d54a0f",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_746_101x101.jpg": {
-    "mtime": 1795883522.545565,
-    "ast_hash": "9b862ac3e08430682c3a6e455675526b",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_748_90x90.jpg": {
-    "mtime": 1795883522.5456693,
-    "ast_hash": "67e82d7a8eb32a073cf3b814336e23eb",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_751_101x101.jpg": {
-    "mtime": 1795883522.54579,
-    "ast_hash": "732afd080c793f715de2c2432a404432",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_754_161x52.jpg": {
-    "mtime": 1795883522.5459216,
-    "ast_hash": "656014f28134d88e182be616105c13a6",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_756_161x52.jpg": {
-    "mtime": 1795883522.5460832,
-    "ast_hash": "92a3bbabd31777cd71024b4ff628d1f2",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_760_212x111.jpg": {
-    "mtime": 1795883522.5462186,
-    "ast_hash": "530adb9effd7b853efbf109079c42a9e",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_762_212x111.jpg": {
-    "mtime": 1795883522.5463495,
-    "ast_hash": "a082fe41373110309dcf205c719e2bba",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_766_102x102.jpg": {
-    "mtime": 1795883522.5464833,
-    "ast_hash": "2d79a30405feb2bb5fc379f43f9aa243",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_772_219x64.jpg": {
-    "mtime": 1795883522.5467482,
-    "ast_hash": "e71121e203e9280928c975ce2b6cefa7",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_774_219x64.jpg": {
-    "mtime": 1795883522.5469263,
-    "ast_hash": "0bf2372a22aae621e4c4370181edd770",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_777_101x101.jpg": {
-    "mtime": 1795883522.5470603,
-    "ast_hash": "e3962870d7105179dce45d0fc6dc587f",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_780_92x92.jpg": {
-    "mtime": 1795883522.5471869,
-    "ast_hash": "8d7cd2283d45a7b5f947770fb5ffc90a",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_783_101x101.jpg": {
-    "mtime": 1795883522.547322,
-    "ast_hash": "01a43c77905531c2c5182e56a591d941",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_785_89x89.jpg": {
-    "mtime": 1795883522.547471,
-    "ast_hash": "00acbdee523bf3184ceffd940fcd2869",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_787_101x101.jpg": {
-    "mtime": 1795883522.5476048,
-    "ast_hash": "ab5118f16f406764d297eb2e0ed79021",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_789_101x101.jpg": {
-    "mtime": 1795883522.5477505,
-    "ast_hash": "fe8aa8f16481bb4856f2ffccc2b79065",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_792_162x70.jpg": {
-    "mtime": 1795883522.5485384,
-    "ast_hash": "b08c8352c929bc7d86574a9b80b9465e",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_794_162x70.jpg": {
-    "mtime": 1795883522.548723,
-    "ast_hash": "34944971de5d5c59e55dfe8d5d15ea39",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_796_90x90.jpg": {
-    "mtime": 1795883522.5489013,
-    "ast_hash": "6306c16bd006679d85debb93509e065e",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_805_102x103.jpg": {
-    "mtime": 1795883522.5491078,
-    "ast_hash": "cd1a4e1511815ace0e80be1bcdfc7383",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_808_202x116.jpg": {
-    "mtime": 1795883522.5493941,
-    "ast_hash": "214a40e7da8d6c52d480a3070a1b2104",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_810_202x116.jpg": {
-    "mtime": 1795883522.5496602,
-    "ast_hash": "f30c6b4a02a0e04e812aa3df07bfa8c0",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_820_147x147.jpg": {
-    "mtime": 1795883522.5499864,
-    "ast_hash": "f3f7594a8648cd177dd1d06f6f7a0b5a",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_822_147x147.jpg": {
-    "mtime": 1795883522.5502937,
-    "ast_hash": "162bfdd61979bede399e2d93b78c8f17",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_826_142x62.jpg": {
-    "mtime": 1795883522.550443,
-    "ast_hash": "b07b729bb326a78d68c5601106166c32",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_828_142x62.jpg": {
-    "mtime": 1795883522.5505807,
-    "ast_hash": "b7593706a4e48b0c16256dd7528aa954",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_832_150x84.jpg": {
-    "mtime": 1795883522.5508294,
-    "ast_hash": "eac713a7e3ecda92554e7ea5718a86e5",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_834_150x84.jpg": {
-    "mtime": 1795883522.5509956,
-    "ast_hash": "f2268a35e33792574bfd8aacb3186d7f",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_840_164x67.jpg": {
-    "mtime": 1795883522.5512187,
-    "ast_hash": "bb2146c3fc6a6e09292fde824b741421",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_844_205x69.jpg": {
-    "mtime": 1795883522.5514076,
-    "ast_hash": "3fb29acfc8fc2fd31e6b7ae25d9777d7",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_846_205x69.jpg": {
-    "mtime": 1795883522.5515852,
-    "ast_hash": "4264e1da11abb749cf1967cd76277dd3",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_849_122x122.jpg": {
-    "mtime": 1795883522.5517373,
-    "ast_hash": "1ad14a4b2ef83ab2e3870b82d2a69051",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_851_102x102.jpg": {
-    "mtime": 1795883522.551874,
-    "ast_hash": "f7a9b9411c9852f59f3be01a8d208097",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_853_103x102.jpg": {
-    "mtime": 1795883522.552001,
-    "ast_hash": "74894d05f7656a4485de236022af5e32",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_856_90x90.jpg": {
-    "mtime": 1795883522.5521362,
-    "ast_hash": "897f5e0183a4e3a68396addc19d8e853",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_860_111x111.jpg": {
-    "mtime": 1795883522.5522454,
-    "ast_hash": "5d9c1327f42714bf538037dcf42f9b7c",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_862_111x111.jpg": {
-    "mtime": 1795883522.5524006,
-    "ast_hash": "4505246a70f3f70e37ee66a761a9f788",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_866_108x108.jpg": {
-    "mtime": 1795883522.552561,
-    "ast_hash": "8e3c608e456c53d5e4774dcfd082b4d9",
-    "semantic_hash": ""
-  },
-  "assets/images/clients/client_868_108x108.jpg": {
-    "mtime": 1795883522.5526967,
-    "ast_hash": "e198aabb2a05702b9fca8bbf50f9cf22",
     "semantic_hash": ""
   },
   "assets/images/clients/lembagapendidikan/sekolahtinggiilmuekonomi.png": {
@@ -1467,6 +1002,631 @@
   "assets/logo/logo-wide.svg": {
     "mtime": 1796112548.0672388,
     "ast_hash": "093aeae7b7ab1910a23de0ca2566ee5f",
+    "semantic_hash": ""
+  },
+  "assets/images/clients/Logo Klien/Kuliner/[TASPWN] Media Placement.pdf": {
+    "mtime": 1796927014.0,
+    "ast_hash": "c31fbf80f794472945ff21c1e5a4810b",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/Ekonomi & Bisnis/Logo Bisnis.com Hitam-Oranye.png": {
+    "mtime": 1796125828.0,
+    "ast_hash": "36a798f3957300081b00fd594066aca1",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/Ekonomi & Bisnis/Logo BusinessAsia Indonesia Minimalis.png": {
+    "mtime": 1796125902.0,
+    "ast_hash": "cb81d69fce5dfc086cbbb514770b45df",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/Ekonomi & Bisnis/Logo Cobisnis Oranye on Putih.png": {
+    "mtime": 1796126058.0,
+    "ast_hash": "8d3e1d9c6fe5d31a05f747f6a4f70fe3",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/Ekonomi & Bisnis/Logo Emiten News.com Minimalis.png": {
+    "mtime": 1796126362.0,
+    "ast_hash": "5241b7db4d967583aa145a11adacb3e7",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/Ekonomi & Bisnis/Logo IDX Channel dengan Globe Merah.png": {
+    "mtime": 1796128218.0,
+    "ast_hash": "718373a3675208b14a207f804e83b32d",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/Ekonomi & Bisnis/Logo Infomoneter8 Minimalis.png": {
+    "mtime": 1796128498.0,
+    "ast_hash": "d64da6c9f9b46b7bd2dfc3564109238c",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/Ekonomi & Bisnis/Logo Kontan.co.id Berwarna-warni.png": {
+    "mtime": 1796128606.0,
+    "ast_hash": "2a10ec172d9e4d292eb36bc0e10933cb",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/Ekonomi & Bisnis/Logo MIX Ungu Modern.png": {
+    "mtime": 1796130582.0,
+    "ast_hash": "655adab1912fd9609938af8ffbd099c5",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/Ekonomi & Bisnis/Logo Majalah Ekonomi Neraca.png": {
+    "mtime": 1796128680.0,
+    "ast_hash": "ece06e32b60988d1c1adda08df9b22db",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/Ekonomi & Bisnis/Logo Minimalis Marketeers Tanpa Tagline.png": {
+    "mtime": 1796128822.0,
+    "ast_hash": "349dd378d80d0e3cae1b85d04ce69202",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/Ekonomi & Bisnis/Logo SWA Merah Oranye Geometris.png": {
+    "mtime": 1796130668.0,
+    "ast_hash": "4097b759b75bdca7300fb43cbefab6fd",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/Ekonomi & Bisnis/Logo Serif Biru INVESTOR.ID.png": {
+    "mtime": 1796128314.0,
+    "ast_hash": "56e1c51683f0d7d51c0c3b77ab782b3b",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/Ekonomi & Bisnis/Logo market+ dengan Slogan Life On The Go.png": {
+    "mtime": 1796130158.0,
+    "ast_hash": "17340220d99477382d506ca614a81d78",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/News Media/499GKKMABE82HAW7P3K7GL8DXDY5RRM2BB6KVEVC-66c55dd3.png": {
+    "mtime": 1796147132.0,
+    "ast_hash": "e16e55e0fee53b71c4ba82ffc10deca5",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/News Media/Bold Red GANLOP.COM Wordmark.png": {
+    "mtime": 1796146732.0,
+    "ast_hash": "b38ca42515be6b707790d93af1dde3c7",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/News Media/Elshinta.com Red and Purple Wordmark.png": {
+    "mtime": 1796146592.0,
+    "ast_hash": "f296e7210ccad5abd1212a3b21ca8ac2",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/News Media/Gemini_Generated_Image_2lg0uf2lg0uf2lg0.jpg": {
+    "mtime": 1796148366.0,
+    "ast_hash": "1bcddea42c35eb37b298c3cb4c7c00b2",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/News Media/Gemini_Generated_Image_3c5jcb3c5jcb3c5j.jpg": {
+    "mtime": 1796148004.0,
+    "ast_hash": "659cc6750b0a6ae27c17a3c1d062286d",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/News Media/Gemini_Generated_Image_4vq6tt4vq6tt4vq6.jpg": {
+    "mtime": 1796149006.0,
+    "ast_hash": "1bfb5e3c7aba821b7f7a6717ec79f58b",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/News Media/Gemini_Generated_Image_8o7vaf8o7vaf8o7v.jpg": {
+    "mtime": 1796149106.0,
+    "ast_hash": "77f2d997ed13afc7d6992a42f8287714",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/News Media/Gemini_Generated_Image_a22w6ua22w6ua22w.jpg": {
+    "mtime": 1796148556.0,
+    "ast_hash": "c5e8383cff2012d02dc1d9ec80c5abcf",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/News Media/Gemini_Generated_Image_ajo3wajo3wajo3wa.jpg": {
+    "mtime": 1796148842.0,
+    "ast_hash": "946c2145f48750be970e02e90f22981a",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/News Media/Gemini_Generated_Image_bwumrlbwumrlbwum.jpg": {
+    "mtime": 1796148774.0,
+    "ast_hash": "8173be7445795306e8f6a8126f5fd50e",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/News Media/Gemini_Generated_Image_cxnf1zcxnf1zcxnf.jpg": {
+    "mtime": 1796149206.0,
+    "ast_hash": "7b42cb43837f12c3f467c632bd0daaed",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/News Media/Gemini_Generated_Image_hsvygfhsvygfhsvy.jpg": {
+    "mtime": 1796148906.0,
+    "ast_hash": "95c8dab0cbdadec37808c93c73ee4d2c",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/News Media/Gemini_Generated_Image_k9aqpmk9aqpmk9aq.jpg": {
+    "mtime": 1796148422.0,
+    "ast_hash": "facb4f8e458a15418fc5ef0529a1ea6b",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/News Media/Gemini_Generated_Image_lqqmb2lqqmb2lqqm.jpg": {
+    "mtime": 1796148124.0,
+    "ast_hash": "72c4df0f0f91d61d87dd18a8762c8532",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/News Media/Gemini_Generated_Image_o0wl6jo0wl6jo0wl.jpg": {
+    "mtime": 1796148702.0,
+    "ast_hash": "04e62fb5a1613b2f9a49dcf7472212da",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/News Media/Gemini_Generated_Image_qdh7rkqdh7rkqdh7.jpg": {
+    "mtime": 1796148266.0,
+    "ast_hash": "c1f39cc8acab80960657d6d371c6c4ae",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/News Media/Gemini_Generated_Image_udwynqudwynqudwy.jpg": {
+    "mtime": 1796148498.0,
+    "ast_hash": "ff3dea366d534e72461ea6d40afa946d",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/News Media/Gemini_Generated_Image_vxfsqvvxfsqvvxfs.jpg": {
+    "mtime": 1796148606.0,
+    "ast_hash": "713f4cf6a8cb0c31406d386f81f14f34",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/News Media/Gemini_Generated_Image_wexqbnwexqbnwexq.jpg": {
+    "mtime": 1796148928.0,
+    "ast_hash": "7ceb4ef2fea72abf069057c6afb33c4a",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/News Media/INews.png": {
+    "mtime": 1796147156.0,
+    "ast_hash": "353a6a0161f8c09c672481f54861dabd",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/News Media/KP7zK5JQaynjn3htuxeRR8PanVUrBTe77fhNNO6y.png": {
+    "mtime": 1796147070.0,
+    "ast_hash": "fc9833b92d9599378bf74d7451369918",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/News Media/LOGO-INDOPOS-1.png": {
+    "mtime": 1796147192.0,
+    "ast_hash": "2207f6b53d5230e713e786ab11d90a7d",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/News Media/Liputan_6_News.png": {
+    "mtime": 1796147350.0,
+    "ast_hash": "f49b06e8bd0976d2c7543543b87d6546",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/News Media/Logo Akurat.co Oranye Ungu.png": {
+    "mtime": 1796130966.0,
+    "ast_hash": "7a453b4cd6cff1c43fda41d0a28f8c79",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/News Media/Logo Industri Modern Industrycoid.png": {
+    "mtime": 1796123790.0,
+    "ast_hash": "059b5d5473efe7bb7df6d7d65395776d",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/News Media/MNC_Trijaya.png": {
+    "mtime": 1796147582.0,
+    "ast_hash": "5c6fc79577c28bb56761c83dc6d70ee6",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/News Media/Medcom_(2019).png": {
+    "mtime": 1796147494.0,
+    "ast_hash": "ad04fb6fb202026ffcc176bae355970d",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/News Media/Media_Indonesia_(2017).png": {
+    "mtime": 1796147390.0,
+    "ast_hash": "ddce072463948df0f2b6c856165bc2f3",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/News Media/WhatsApp Image 2026-12-01 at 16.55.30.jpeg": {
+    "mtime": 1796064944.0,
+    "ast_hash": "6090d9e7d4e71c15df7d5ae762c85cf7",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/News Media/beritasatu-tv-logo-png_seeklogo-610554.png": {
+    "mtime": 1796144520.0,
+    "ast_hash": "8fe453a1ad81d8758483b9f14bf87dcb",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/News Media/images (1).png": {
+    "mtime": 1796138452.0,
+    "ast_hash": "e4e82eed8293401fbaf779575b2c5a73",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/News Media/images (2).png": {
+    "mtime": 1796147468.0,
+    "ast_hash": "51c7671fcd7ba8b68897ab70a0c49d43",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/News Media/images (3).png": {
+    "mtime": 1796147618.0,
+    "ast_hash": "73f5983c58c9ddbf2a40551d6939a82e",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/News Media/images.jpg": {
+    "mtime": 1796146436.0,
+    "ast_hash": "8b3ebb6bb2cccf24bef847b8c44c7569",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/News Media/images.png": {
+    "mtime": 1796147258.0,
+    "ast_hash": "14cd1af2a89318bf8773c858a0ddc5e0",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/News Media/koran-jakarta.png": {
+    "mtime": 1796147282.0,
+    "ast_hash": "57689679ff5eccc1000256b43a681f6c",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/News Media/logo-pikiran-rakyat-png-6.png": {
+    "mtime": 1796147766.0,
+    "ast_hash": "050186d2f68896e1a559edcdcde95c4e",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/News Media/logojpnncom.png": {
+    "mtime": 1796147234.0,
+    "ast_hash": "7063e4c43b3e6dd66776f60389c8b90a",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/News Media/merdeka-01-min.png": {
+    "mtime": 1796147552.0,
+    "ast_hash": "e0f4213a594a546a44940ddfda51e5be",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/Parenting & Lifestyle/Gemini_Generated_Image_3le2bj3le2bj3le2.jpg": {
+    "mtime": 1796150366.0,
+    "ast_hash": "a85641759aa07f0d90df73e159ce3bb0",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/Parenting & Lifestyle/Gemini_Generated_Image_4pu4te4pu4te4pu4.jpg": {
+    "mtime": 1796150420.0,
+    "ast_hash": "d25216cbffeb04910a0bf23a3a01b5bf",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/Parenting & Lifestyle/Gemini_Generated_Image_ae263mae263mae26.jpg": {
+    "mtime": 1796149900.0,
+    "ast_hash": "9126f482a275781a5a0d8af77d6d6c38",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/Parenting & Lifestyle/Gemini_Generated_Image_bcs5sebcs5sebcs5.jpg": {
+    "mtime": 1796149730.0,
+    "ast_hash": "8b459bf99d0df831bf9d8be7bd50d4ff",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/Parenting & Lifestyle/Gemini_Generated_Image_o7d2dfo7d2dfo7d2.jpg": {
+    "mtime": 1796150260.0,
+    "ast_hash": "ead3a8c06781e7f379eb0c8e41a8de58",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/Parenting & Lifestyle/Gemini_Generated_Image_otmbonotmbonotmb.jpg": {
+    "mtime": 1796149956.0,
+    "ast_hash": "1faafa82a6409003423bf53224fc4ce3",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/Parenting & Lifestyle/Gemini_Generated_Image_raqkbjraqkbjraqk (1).jpg": {
+    "mtime": 1796149638.0,
+    "ast_hash": "4b7ae3853f771e894e4ab4678886de60",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/Parenting & Lifestyle/Gemini_Generated_Image_tkczo0tkczo0tkcz.jpg": {
+    "mtime": 1796150160.0,
+    "ast_hash": "d0c9629051901781522981aabd6cbe74",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/Parenting & Lifestyle/Gemini_Generated_Image_u6ygpbu6ygpbu6yg.jpg": {
+    "mtime": 1796150056.0,
+    "ast_hash": "2499b46c6d83ca81b71751502896d121",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/Parenting & Lifestyle/Gemini_Generated_Image_udu76hudu76hudu7.jpg": {
+    "mtime": 1796150316.0,
+    "ast_hash": "4989b66efd78ac580dfc0745c6f2109d",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/Parenting & Lifestyle/Gemini_Generated_Image_v5ied3v5ied3v5ie.jpg": {
+    "mtime": 1796150112.0,
+    "ast_hash": "48368521b7aea6b5a477af0afdd1c855",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/Parenting & Lifestyle/Gemini_Generated_Image_wlh96wwlh96wwlh9.jpg": {
+    "mtime": 1796150472.0,
+    "ast_hash": "ea4734a9539f9cf0148598a78ea9228d",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/Parenting & Lifestyle/Gemini_Generated_Image_zcv4jlzcv4jlzcv4.jpg": {
+    "mtime": 1796150006.0,
+    "ast_hash": "bbf869bced0e1484f88c1d2894b4ecad",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/Premium Media Bahasa Inggris/Logo Berita Independen Jakarta.png": {
+    "mtime": 1796124788.0,
+    "ast_hash": "b8ee9fcd30754157c99fd611b60ed451",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/Premium Media Bahasa Inggris/Logo Global PR Link Minimalis.png": {
+    "mtime": 1796123696.0,
+    "ast_hash": "2cfd9fcc576108d5c44fae6aa5c7fdff",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/Premium Media Bahasa Inggris/Logo Industri Modern Industrycoid.png": {
+    "mtime": 1796123790.0,
+    "ast_hash": "059b5d5473efe7bb7df6d7d65395776d",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/Premium Media Bahasa Inggris/Logo Minimalis Jakarta Daily.png": {
+    "mtime": 1796125650.0,
+    "ast_hash": "b1b299b22912bb9409db7d393bd81fa5",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/Premium Media Bahasa Inggris/Logo NNC Netralnews.com CERMIN BANGSA.png": {
+    "mtime": 1796124588.0,
+    "ast_hash": "84f1c1ade0f5bd334b607787b9b538b7",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/Premium Media Bahasa Inggris/Logo Voi dengan Peta Indonesia.png": {
+    "mtime": 1796125092.0,
+    "ast_hash": "2fe34467e3f775c3fddeadf18d35a5a1",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/Premium Media Bahasa Inggris/Logo-times-indonesia.png": {
+    "mtime": 1796124684.0,
+    "ast_hash": "5e3e3b52903f2deca2aa40ec3a50397f",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/Premium Media Bahasa Inggris/WE.png": {
+    "mtime": 1796125160.0,
+    "ast_hash": "a9ec697580657de2e6897b5c71fd42fa",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/Premium Media Bahasa Inggris/WhatsApp Image 2026-12-01 at 16.51.40 (1).jpeg": {
+    "mtime": 1796064790.0,
+    "ast_hash": "86135c5c45ff45c8100e9955b9e66194",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/Premium Media Bahasa Inggris/WhatsApp Image 2026-12-01 at 16.51.40 (2).jpeg": {
+    "mtime": 1796064794.0,
+    "ast_hash": "6a41d7c8cc102641c94197fd9c3e7d28",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/Premium Media Bahasa Inggris/WhatsApp Image 2026-12-01 at 16.55.30.jpeg": {
+    "mtime": 1796064944.0,
+    "ast_hash": "6090d9e7d4e71c15df7d5ae762c85cf7",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/Premium Media Bahasa Inggris/WhatsApp Image 2026-12-01 at 16.55.31.jpeg": {
+    "mtime": 1796064948.0,
+    "ast_hash": "e3124655378444533de4f8ba62272cdb",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/Premium Media Bahasa Inggris/WhatsApp Image 2026-12-01 at 16.55.32 (2).jpeg": {
+    "mtime": 1796064962.0,
+    "ast_hash": "c18f584bbd2c4b4a50fdc128aeb2ce32",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/Premium Media Bahasa Inggris/fff1f611-2980-4588-8409-9a493d0ef4ae.png": {
+    "mtime": 1796125436.0,
+    "ast_hash": "757b0f38462569babeb0396b382b1f14",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/Premium Media Bahasa Inggris/ie-vector-logo.png": {
+    "mtime": 1796123498.0,
+    "ast_hash": "edba07f98ad3fed4de914a5a503ef09c",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/Premium Media Partner/1233506_720.jpg": {
+    "mtime": 1796063340.0,
+    "ast_hash": "c0961d5e70d27d8cf6b27bf3b98a666e",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/Premium Media Partner/IDN-Times-Logo.jpg": {
+    "mtime": 1796063566.0,
+    "ast_hash": "2ce0b095dcf0ecd001883fb1339c6b69",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/Premium Media Partner/Logo CNN Indonesia Merah di Latar Putih.png": {
+    "mtime": 1796062594.0,
+    "ast_hash": "36a6c8d08343911bc03ba5da972f849b",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/Premium Media Partner/Logo_Kompasdotcom.png": {
+    "mtime": 1796061688.0,
+    "ast_hash": "77f764bb923a440aace442c0e965868e",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/Premium Media Partner/Logodetikcom.png": {
+    "mtime": 1796061508.0,
+    "ast_hash": "5822f411264743b952c6e7fafa51361e",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/Premium Media Partner/Website_CMS_logo_template_GNI_9.original.png": {
+    "mtime": 1796063452.0,
+    "ast_hash": "92ce6a7bc488b9a66c4b6c1bf07fd440",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/Premium Media Partner/WhatsApp Image 2026-12-01 at 16.51.40.jpeg": {
+    "mtime": 1796064784.0,
+    "ast_hash": "289d94571bfea80e948f35eb592a6261",
+    "semantic_hash": ""
+  },
+  "assets/images/Logo Media/Premium Media Partner/cnbc.png": {
+    "mtime": 1796061940.0,
+    "ast_hash": "2b2d9a700696e46791835f20655c3320",
+    "semantic_hash": ""
+  },
+  "assets/images/clients/Logo Klien/Aplikasi/1681077804735-COROS_Wearables_Logo.png": {
+    "mtime": 1796582556.0,
+    "ast_hash": "5bdb27ccc2ddb96133fcdbe926cb6ab9",
+    "semantic_hash": ""
+  },
+  "assets/images/clients/Logo Klien/Aplikasi/Logo Mecapan Turkuois dengan Swoosh Dinamis.png": {
+    "mtime": 1796582360.0,
+    "ast_hash": "30e992489a864ebc2b756e75dff78cff",
+    "semantic_hash": ""
+  },
+  "assets/images/clients/Logo Klien/Aplikasi/Logo majoo Gradien Mint-Turkuois.png": {
+    "mtime": 1796582266.0,
+    "ast_hash": "4a339a69a78b4fb2717e2f733bca5958",
+    "semantic_hash": ""
+  },
+  "assets/images/clients/Logo Klien/Aplikasi/cropped-cropped-Logo-Horizontal-Light-Blue.png": {
+    "mtime": 1796582400.0,
+    "ast_hash": "dad42896d5d2169842fc7e34302d289c",
+    "semantic_hash": ""
+  },
+  "assets/images/clients/Logo Klien/Aplikasi/e3f5c4c8-3465-4f6a-9545-7382a91a9555.png": {
+    "mtime": 1796582504.0,
+    "ast_hash": "818e2636a0732a444bee7fae7160dba7",
+    "semantic_hash": ""
+  },
+  "assets/images/clients/Logo Klien/Aplikasi/images.png": {
+    "mtime": 1796581992.0,
+    "ast_hash": "8e9d73ea7da8ed35ac4b16398f88d0ad",
+    "semantic_hash": ""
+  },
+  "assets/images/clients/Logo Klien/Aplikasi/logo-nav.png": {
+    "mtime": 1796582436.0,
+    "ast_hash": "0770c85b23fa88b305c842d789879bd8",
+    "semantic_hash": ""
+  },
+  "assets/images/clients/Logo Klien/Aplikasi/logo-remington-002-500px.png": {
+    "mtime": 1796582578.0,
+    "ast_hash": "26bd5ede1d113e364d375c6576b5b80e",
+    "semantic_hash": ""
+  },
+  "assets/images/clients/Logo Klien/Hotel/c2e3a6b3-238c-4821-a0ac-944c56b0d586.png": {
+    "mtime": 1796582686.0,
+    "ast_hash": "98e1e42ac6a5f278b43f422b23663180",
+    "semantic_hash": ""
+  },
+  "assets/images/clients/Logo Klien/Klinik/ace40846-4953-4bbd-8951-d6d3b8cdf0c4.png": {
+    "mtime": 1796582872.0,
+    "ast_hash": "1449d7bc797419f70668e17cfea781be",
+    "semantic_hash": ""
+  },
+  "assets/images/clients/Logo Klien/Klinik/ebf9f20c-5c49-4a06-a3f4-ce2c10a9f90c.png": {
+    "mtime": 1796583036.0,
+    "ast_hash": "252501a4afbe2a6661b91115f439ef50",
+    "semantic_hash": ""
+  },
+  "assets/images/clients/Logo Klien/Klinik/f3cdc927-d722-432d-b23a-abfd4bef404b.png": {
+    "mtime": 1796582766.0,
+    "ast_hash": "22bd05112e9f4598d2802202cece345b",
+    "semantic_hash": ""
+  },
+  "assets/images/clients/Logo Klien/Kuliner/43b9c319-58c3-40f7-ae51-8a2908eac04c.png": {
+    "mtime": 1796583662.0,
+    "ast_hash": "4162f4fb292bd9a93a84ba6b8db712aa",
+    "semantic_hash": ""
+  },
+  "assets/images/clients/Logo Klien/Kuliner/7ca37341-d365-4161-b6fe-5d467961444c.png": {
+    "mtime": 1796583588.0,
+    "ast_hash": "a3e6bf7d5fc2decdc78f1741b025c908",
+    "semantic_hash": ""
+  },
+  "assets/images/clients/Logo Klien/Kuliner/Nayati_Logo.png": {
+    "mtime": 1796583532.0,
+    "ast_hash": "7a36035fb3dd673d22aee7cdb5b0c24f",
+    "semantic_hash": ""
+  },
+  "assets/images/clients/Logo Klien/Kuliner/id-11134207-81ztq-mtyvkluatsle18.jpg": {
+    "mtime": 1796583698.0,
+    "ast_hash": "a04f6f3fbdf768dc1e455eb54e864618",
+    "semantic_hash": ""
+  },
+  "assets/images/clients/Logo Klien/Property/Logo Emas Shaistanaya City.png": {
+    "mtime": 1796583776.0,
+    "ast_hash": "30d82dd910502948e80f1ffc6204c5c2",
+    "semantic_hash": ""
+  },
+  "assets/images/clients/Logo Klien/Swasta/LOGO-TERBARU.png": {
+    "mtime": 1796581190.0,
+    "ast_hash": "ce649521e35087ac7b681f7e6f2fee24",
+    "semantic_hash": ""
+  },
+  "assets/images/clients/Logo Klien/Swasta/Logo STELLAR Berkilau Bertema Kosmik.png": {
+    "mtime": 1796581452.0,
+    "ast_hash": "75c6c4d28a8d45f7ba078a5729925b5c",
+    "semantic_hash": ""
+  },
+  "assets/images/clients/Logo Klien/Swasta/Semesta Kreatif Neon Kosmik.png": {
+    "mtime": 1796581304.0,
+    "ast_hash": "d9a0e244ade5e9c381bc36567a5b4f7f",
+    "semantic_hash": ""
+  },
+  "assets/images/clients/Logo Klien/Swasta/goda_logo_square_big_1771982107.png": {
+    "mtime": 1796581530.0,
+    "ast_hash": "83108d948a14f13c40f35be8d420321d",
+    "semantic_hash": ""
+  },
+  "assets/images/clients/Logo Klien/Swasta/logo.4ffaa050.png": {
+    "mtime": 1796581502.0,
+    "ast_hash": "4ffaa0506443377b36a6b24ca90c57d0",
+    "semantic_hash": ""
+  },
+  "assets/images/clients/Logo Klien/Swasta/logo1.png": {
+    "mtime": 1796581150.0,
+    "ast_hash": "667f82df7757d1749a9923d18cbc4c87",
+    "semantic_hash": ""
+  },
+  "assets/images/clients/Logo Klien/Swasta/logo_servvo_1716781366.png": {
+    "mtime": 1796581576.0,
+    "ast_hash": "3e1ee3421911e32eae0a693da9a4d936",
+    "semantic_hash": ""
+  },
+  "assets/images/clients/Logo Klien/Universitas/LOGO-UNWIKU-WARNA-BARU.png": {
+    "mtime": 1796583488.0,
+    "ast_hash": "cb25e866fff2c313921b9ecced05f69a",
+    "semantic_hash": ""
+  },
+  "assets/images/clients/Logo Klien/Universitas/Lambang_Universitas_Negeri_Malang.jpg": {
+    "mtime": 1796583082.0,
+    "ast_hash": "44a5ad3e5aa60f92426673e310c0a0ea",
+    "semantic_hash": ""
+  },
+  "assets/images/clients/Logo Klien/Universitas/Lencana Universitas Jenderal Soedirman.png": {
+    "mtime": 1796583454.0,
+    "ast_hash": "33bdba056d99548da653da4f8d8f0fc9",
+    "semantic_hash": ""
+  },
+  "assets/images/clients/Logo Klien/Universitas/db2681be-ccfd-4d79-a778-b130f85fb7cc.png": {
+    "mtime": 1796583336.0,
+    "ast_hash": "84447514fc514823ae728b2a9b6725fa",
+    "semantic_hash": ""
+  },
+  "assets/images/clients/Logo Klien/Universitas/e11e707b-36cc-41a4-9625-cde1e83abb3c.png": {
+    "mtime": 1796583266.0,
+    "ast_hash": "bbb0963d1fef4620c74653f32a5a2271",
+    "semantic_hash": ""
+  },
+  "assets/images/clients/Logo Klien/Universitas/ec6611a86fd24be71060b5ffacdfa3d0.png": {
+    "mtime": 1796583374.0,
+    "ast_hash": "fb380eef6c2b378862c85a67da937a6c",
+    "semantic_hash": ""
+  },
+  "assets/images/clients/Logo Klien/Universitas/images.jpg": {
+    "mtime": 1796583102.0,
+    "ast_hash": "4e85d48b138dc127ff458672e9657bee",
+    "semantic_hash": ""
+  },
+  "assets/images/clients/Logo Klien/Universitas/logo.png": {
+    "mtime": 1796583504.0,
+    "ast_hash": "aaf5b27f7de07c05ba2a10f8aeb0e862",
+    "semantic_hash": ""
+  },
+  "assets/images/clients/Logo Klien/Universitas/telkom-university-logo-png_seeklogo-408307.png": {
+    "mtime": 1796583352.0,
+    "ast_hash": "7b5e00a95c69147c4b9f2b437776813b",
+    "semantic_hash": ""
+  },
+  "assets/images/hero/hands-holding-smartphone-social-media-concept.jpg": {
+    "mtime": 1797068406.3523707,
+    "ast_hash": "363dca2215c2ff1a6f3330303948f5fb",
+    "semantic_hash": ""
+  },
+  "assets/images/hero/press-release-news-dummy.svg": {
+    "mtime": 1797069220.4365766,
+    "ast_hash": "2677f50d44b3a3dea4f9b4f600d24daa",
+    "semantic_hash": ""
+  },
+  "assets/images/hero/press-release-news-mobile-dummy.svg": {
+    "mtime": 1797069220.4779382,
+    "ast_hash": "015ae81699d58b41ee61c025955cdb42",
     "semantic_hash": ""
   }
 }

@@ -1,16 +1,16 @@
-# Graph Report - digitalista  (2026-12-10)
+# Graph Report - digitalista  (2026-12-12)
 
 ## Corpus Check
-- 6 files · ~924,080 words
+- 6 files · ~3,500,528 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 36 nodes · 30 edges · 7 communities (5 shown, 2 thin omitted)
+- 37 nodes · 31 edges · 7 communities (5 shown, 2 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `59d2f625`
+- Built from commit: `cb1d3877`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -62,6 +62,6 @@ Nodes (3): devDependencies, tailwindcss, tailwindcss
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `devDependencies` connect `devDependencies` to `package.json`?**
-  _High betweenness centrality (0.024) - this node is a cross-community bridge._
+  _High betweenness centrality (0.022) - this node is a cross-community bridge._
 - **What connects `name`, `version`, `description` to the rest of the system?**
   _14 weakly-connected nodes found - possible documentation gaps or missing edges._
