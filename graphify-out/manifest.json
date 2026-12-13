@@ -1,7 +1,7 @@
 {
   "assets/js/main.js": {
-    "mtime": 1797068770.7549558,
-    "ast_hash": "ba0d2462b53ebbc5d6a1e1ff9a1036de",
+    "mtime": 1797160835.2534013,
+    "ast_hash": "d62c11087d177445226b4c7e8043a8e6",
     "semantic_hash": ""
   },
   "package.json": {
@@ -10,8 +10,8 @@
     "semantic_hash": ""
   },
   "tailwind.config.js": {
-    "mtime": 1796835724.7307231,
-    "ast_hash": "442b9db2bcb4fab7303cd0e5f7b225a7",
+    "mtime": 1797160809.871913,
+    "ast_hash": "c24414402c2aaed97d21891177a983a3",
     "semantic_hash": ""
   },
   ".agents/rules/graphify.md": {
@@ -30,8 +30,8 @@
     "semantic_hash": ""
   },
   "about.html": {
-    "mtime": 1797069537.6287656,
-    "ast_hash": "201dc433e724bcdd48afbda52c58f38e",
+    "mtime": 1797158971.2586353,
+    "ast_hash": "d2737f848dc7d290c268611cd424d73e",
     "semantic_hash": ""
   },
   "docker-compose.yml": {
@@ -40,28 +40,28 @@
     "semantic_hash": ""
   },
   "index.html": {
-    "mtime": 1797069537.6280963,
-    "ast_hash": "db9bd534fe3b0c27ee90461bd4dd23c1",
+    "mtime": 1797158971.2739441,
+    "ast_hash": "2a2307fb25f10d1820141e74f314f1b5",
     "semantic_hash": ""
   },
   "kontak.html": {
-    "mtime": 1797069537.6331532,
-    "ast_hash": "70d2ddbd7f94e8031fed98518139fe37",
+    "mtime": 1797158971.146255,
+    "ast_hash": "b21f77caebfe4a1da64f6e20f4cc9dcb",
     "semantic_hash": ""
   },
   "layanan.html": {
-    "mtime": 1797069537.6306863,
-    "ast_hash": "877080eacffb082929053e69a0c6a58c",
+    "mtime": 1797158971.2585511,
+    "ast_hash": "d63f9810522b1382e5a14c9fab305c6e",
     "semantic_hash": ""
   },
   "portfolio.html": {
-    "mtime": 1797069537.6319065,
-    "ast_hash": "89776008f46ff9842b9f62bcf27620e2",
+    "mtime": 1797161081.879198,
+    "ast_hash": "6bb46c63f55dd6a15885b46016fb7db9",
     "semantic_hash": ""
   },
   "tentang.html": {
-    "mtime": 1797069537.6294649,
-    "ast_hash": "201dc433e724bcdd48afbda52c58f38e",
+    "mtime": 1797158971.1675527,
+    "ast_hash": "d2737f848dc7d290c268611cd424d73e",
     "semantic_hash": ""
   },
   "Digitalista-ref-logo/Bonus/Digitalista Indonesia-14.png": {
@@ -1627,6 +1627,666 @@
   "assets/images/hero/press-release-news-mobile-dummy.svg": {
     "mtime": 1797069220.4779382,
     "ast_hash": "015ae81699d58b41ee61c025955cdb42",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/PORTFOLIO PT DIGITALISTA KREASI INDONESIA_page-0001.jpg": {
+    "mtime": 1797159306.820327,
+    "ast_hash": "c727d549267d85490d6a197efe8821b4",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/PORTFOLIO PT DIGITALISTA KREASI INDONESIA_page-0002.jpg": {
+    "mtime": 1797159306.8231406,
+    "ast_hash": "c1b724aec99773d2b4d97734fe729ac3",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/PORTFOLIO PT DIGITALISTA KREASI INDONESIA_page-0003.jpg": {
+    "mtime": 1797159306.8254948,
+    "ast_hash": "6b258afef1ac46aa37f0fc8dc0127d2f",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/PORTFOLIO PT DIGITALISTA KREASI INDONESIA_page-0004.jpg": {
+    "mtime": 1797159306.829433,
+    "ast_hash": "a781d10b3d00dcb9aeaf4061fc4430c6",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/PORTFOLIO PT DIGITALISTA KREASI INDONESIA_page-0005.jpg": {
+    "mtime": 1797159306.8320844,
+    "ast_hash": "3f31a852048c845b395cf7606732c6a4",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/PORTFOLIO PT DIGITALISTA KREASI INDONESIA_page-0006.jpg": {
+    "mtime": 1797159306.8358552,
+    "ast_hash": "5778ed10d411c36b44a3b8630a3f23f5",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/PORTFOLIO PT DIGITALISTA KREASI INDONESIA_page-0007.jpg": {
+    "mtime": 1797159306.8395119,
+    "ast_hash": "c3bbd7da0fdf1172aafccddc3793c327",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/PORTFOLIO PT DIGITALISTA KREASI INDONESIA_page-0008.jpg": {
+    "mtime": 1797159306.8429224,
+    "ast_hash": "7d9aece6767376d76a8cc8d462cccd8b",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/PORTFOLIO PT DIGITALISTA KREASI INDONESIA_page-0009.jpg": {
+    "mtime": 1797159306.8478203,
+    "ast_hash": "aa194f01368a91c4c98142ccd80d22d9",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/PORTFOLIO PT DIGITALISTA KREASI INDONESIA_page-0010.jpg": {
+    "mtime": 1797159306.8516736,
+    "ast_hash": "5d4c305823078a35809d36a293c11043",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/PORTFOLIO PT DIGITALISTA KREASI INDONESIA_page-0011.jpg": {
+    "mtime": 1797159306.8544579,
+    "ast_hash": "3eee990add95aa19a55e9033c34407b1",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/PORTFOLIO PT DIGITALISTA KREASI INDONESIA_page-0012.jpg": {
+    "mtime": 1797159306.8600173,
+    "ast_hash": "0b1b06acfd90e3eef44883f9e63455f3",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/PORTFOLIO PT DIGITALISTA KREASI INDONESIA_page-0013.jpg": {
+    "mtime": 1797159306.8623023,
+    "ast_hash": "140ed7b3d8ad4173a0f026ebe24ea747",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/PORTFOLIO PT DIGITALISTA KREASI INDONESIA_page-0014.jpg": {
+    "mtime": 1797159306.8678935,
+    "ast_hash": "7ac7148cf2d1271aff6e71b4092f9320",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/PORTFOLIO PT DIGITALISTA KREASI INDONESIA_page-0015.jpg": {
+    "mtime": 1797159306.8716683,
+    "ast_hash": "f5349702e034edb9f97ca83a90da80e0",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/PORTFOLIO PT DIGITALISTA KREASI INDONESIA_page-0016.jpg": {
+    "mtime": 1797159306.8739586,
+    "ast_hash": "a5d60b18ed4e758ba8d1a7fa9ef09f32",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/PORTFOLIO PT DIGITALISTA KREASI INDONESIA_page-0017.jpg": {
+    "mtime": 1797159306.87825,
+    "ast_hash": "fd5874197b95910a7315c8c542159e34",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/PORTFOLIO PT DIGITALISTA KREASI INDONESIA_page-0018.jpg": {
+    "mtime": 1797159306.880507,
+    "ast_hash": "d10b1e19c202a0c28c9753aff366980c",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/PORTFOLIO PT DIGITALISTA KREASI INDONESIA_page-0019.jpg": {
+    "mtime": 1797159306.8839376,
+    "ast_hash": "0852d4abe7f6be7167013702cfd425e7",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/PORTFOLIO PT DIGITALISTA KREASI INDONESIA_page-0020.jpg": {
+    "mtime": 1797159306.8888116,
+    "ast_hash": "3592d066b7e88955e7bcb3508e53fb36",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/PORTFOLIO PT DIGITALISTA KREASI INDONESIA_page-0021.jpg": {
+    "mtime": 1797159306.8916326,
+    "ast_hash": "78eedde1b1379333ed930125fe8cde72",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/PORTFOLIO PT DIGITALISTA KREASI INDONESIA_page-0022.jpg": {
+    "mtime": 1797159306.8968294,
+    "ast_hash": "d6762b2ad44840ea3764ca9476d7490a",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/PORTFOLIO PT DIGITALISTA KREASI INDONESIA_page-0023.jpg": {
+    "mtime": 1797159306.899759,
+    "ast_hash": "e9f062f1781a4f8f71d6cad4a9d23f80",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/PORTFOLIO PT DIGITALISTA KREASI INDONESIA_page-0024.jpg": {
+    "mtime": 1797159306.9035244,
+    "ast_hash": "e7fa944f8d8fe6af6c3e34d2907b4e17",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/PORTFOLIO PT DIGITALISTA KREASI INDONESIA_page-0025.jpg": {
+    "mtime": 1797159306.906986,
+    "ast_hash": "dca9e16d3de24924ebad57ef71e0fea4",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/PORTFOLIO PT DIGITALISTA KREASI INDONESIA_page-0026.jpg": {
+    "mtime": 1797159306.9103968,
+    "ast_hash": "fb72b41789695662fb204c127a24d7b7",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/PORTFOLIO PT DIGITALISTA KREASI INDONESIA_page-0027.jpg": {
+    "mtime": 1797159306.9154449,
+    "ast_hash": "615dc920d0bb685cd85b90bd33106449",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/PORTFOLIO PT DIGITALISTA KREASI INDONESIA_page-0028.jpg": {
+    "mtime": 1797159306.9176402,
+    "ast_hash": "a89e0bb8317d71c58c034c15cfb52a9d",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/PORTFOLIO PT DIGITALISTA KREASI INDONESIA_page-0029.jpg": {
+    "mtime": 1797159306.9200428,
+    "ast_hash": "5fc864a44a01beb4b53b0b3a40dd4674",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/PORTFOLIO PT DIGITALISTA KREASI INDONESIA_page-0030.jpg": {
+    "mtime": 1797159306.9240315,
+    "ast_hash": "b6cee9f6852a033c76710c126a5368dd",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/PORTFOLIO PT DIGITALISTA KREASI INDONESIA_page-0031.jpg": {
+    "mtime": 1797159306.9291005,
+    "ast_hash": "8819168a766867988b7c1ddc8e117abd",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/PORTFOLIO PT DIGITALISTA KREASI INDONESIA_page-0032.jpg": {
+    "mtime": 1797159306.9318845,
+    "ast_hash": "be7c7506491cfa7f582dff26dce07904",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/PORTFOLIO PT DIGITALISTA KREASI INDONESIA_page-0033.jpg": {
+    "mtime": 1797159306.93502,
+    "ast_hash": "b155a4044bbdeacaa7cc2b8bd761189e",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/PORTFOLIO PT DIGITALISTA KREASI INDONESIA_page-0034.jpg": {
+    "mtime": 1797159306.9405675,
+    "ast_hash": "db7f9e79c15c5d18c905ad8989b6b4bf",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/PORTFOLIO PT DIGITALISTA KREASI INDONESIA_page-0035.jpg": {
+    "mtime": 1797159306.943168,
+    "ast_hash": "d8f2b1a361a6e573e62967ea78e50fc4",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/PORTFOLIO PT DIGITALISTA KREASI INDONESIA_page-0036.jpg": {
+    "mtime": 1797159306.9472601,
+    "ast_hash": "7897a4826fc7bff2c505826aaad0f6aa",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/PORTFOLIO PT DIGITALISTA KREASI INDONESIA_page-0037.jpg": {
+    "mtime": 1797159306.9499414,
+    "ast_hash": "98188a6789fbd9efb3cb2743b1d84363",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/PORTFOLIO PT DIGITALISTA KREASI INDONESIA_page-0038.jpg": {
+    "mtime": 1797159306.9538941,
+    "ast_hash": "bfa38e76d04db7cf3d371d486f825059",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/PORTFOLIO PT DIGITALISTA KREASI INDONESIA_page-0039.jpg": {
+    "mtime": 1797159306.9569612,
+    "ast_hash": "8323834de27bfd5ade31f7cf28366e41",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/PORTFOLIO PT DIGITALISTA KREASI INDONESIA_page-0040.jpg": {
+    "mtime": 1797159306.962995,
+    "ast_hash": "aa9886cd54276889eb583469851fb95a",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/PORTFOLIO PT DIGITALISTA KREASI INDONESIA_page-0041.jpg": {
+    "mtime": 1797159306.9657645,
+    "ast_hash": "82dd55c6946ba21013aaf20307026573",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/PORTFOLIO PT DIGITALISTA KREASI INDONESIA_page-0042.jpg": {
+    "mtime": 1797159306.9686637,
+    "ast_hash": "d88ad0696c02751cd9149f88e27cecb0",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/PORTFOLIO PT DIGITALISTA KREASI INDONESIA_page-0043.jpg": {
+    "mtime": 1797159306.9741902,
+    "ast_hash": "16114728c8a11bb79c4e16bf8d4c7fb2",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/PORTFOLIO PT DIGITALISTA KREASI INDONESIA_page-0044.jpg": {
+    "mtime": 1797159306.9770637,
+    "ast_hash": "754bcc2d4931b5ced458449f67dbcc76",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/thumbs/thumb-01.jpg": {
+    "mtime": 1797160659.9604983,
+    "ast_hash": "e1f408ba7e8903631c87ae4435c5463b",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/thumbs/thumb-02.jpg": {
+    "mtime": 1797160659.960373,
+    "ast_hash": "b5d73b991b70617e0e9f2667369eb4c6",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/thumbs/thumb-03.jpg": {
+    "mtime": 1797160659.9616454,
+    "ast_hash": "27d285e7b1a022cdca1b3d8099a9251c",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/thumbs/thumb-04.jpg": {
+    "mtime": 1797160659.9608874,
+    "ast_hash": "38a624990a8ea66d1ffbbe6855f66e5f",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/thumbs/thumb-05.jpg": {
+    "mtime": 1797160659.9597578,
+    "ast_hash": "c2b3b3f973a713236a3618d7d77da235",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/thumbs/thumb-06.jpg": {
+    "mtime": 1797160659.9626489,
+    "ast_hash": "1c5bcd28dd34b6ddbee9194b90755f91",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/thumbs/thumb-07.jpg": {
+    "mtime": 1797160659.9620848,
+    "ast_hash": "0ffc9c1b827195ccc221a2d1a0112d97",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/thumbs/thumb-08.jpg": {
+    "mtime": 1797160659.9608603,
+    "ast_hash": "51a786a161150d163973b59d165baf29",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/thumbs/thumb-09.jpg": {
+    "mtime": 1797160660.4079802,
+    "ast_hash": "88a487a42f56e2c99e4c38268313a4b0",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/thumbs/thumb-10.jpg": {
+    "mtime": 1797160660.4083679,
+    "ast_hash": "4428fe07ce91f1daff806199d0926f2f",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/thumbs/thumb-11.jpg": {
+    "mtime": 1797160660.411932,
+    "ast_hash": "e11e3a18adaac9310a263f8924d1ba1c",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/thumbs/thumb-12.jpg": {
+    "mtime": 1797160660.4117715,
+    "ast_hash": "e980a42b914d10235e96d22b9429b27f",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/thumbs/thumb-13.jpg": {
+    "mtime": 1797160660.4089067,
+    "ast_hash": "6dfab9dee03a6b35308261aeb13ea5f9",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/thumbs/thumb-14.jpg": {
+    "mtime": 1797160660.4102423,
+    "ast_hash": "a14ddb7221bc965c5853c06624264536",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/thumbs/thumb-15.jpg": {
+    "mtime": 1797160660.4111164,
+    "ast_hash": "793fad5d24db436433c15895434c5ea4",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/thumbs/thumb-16.jpg": {
+    "mtime": 1797160660.4074628,
+    "ast_hash": "e6a46695414c5f57d03e9ffba91b2cdd",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/thumbs/thumb-17.jpg": {
+    "mtime": 1797160660.882007,
+    "ast_hash": "44d71f1122d20d937e1680710aa40b1d",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/thumbs/thumb-18.jpg": {
+    "mtime": 1797160660.8815167,
+    "ast_hash": "87dd5ae4c66860998c4c98f9d4b5cbd5",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/thumbs/thumb-19.jpg": {
+    "mtime": 1797160660.8805616,
+    "ast_hash": "b808ec9819f6c15925712ca2ed5221bb",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/thumbs/thumb-20.jpg": {
+    "mtime": 1797160660.881418,
+    "ast_hash": "6f1c6bac85e9e03892a17e79cee97406",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/thumbs/thumb-21.jpg": {
+    "mtime": 1797160660.8798046,
+    "ast_hash": "2e68bcbdc847b79410323e59d4437026",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/thumbs/thumb-22.jpg": {
+    "mtime": 1797160660.8812277,
+    "ast_hash": "a1e697f03b3355d8448c3ae265c7df99",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/thumbs/thumb-23.jpg": {
+    "mtime": 1797160660.8896608,
+    "ast_hash": "f6cbda5cc23da06156eab06fc158f472",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/thumbs/thumb-24.jpg": {
+    "mtime": 1797160660.882371,
+    "ast_hash": "762e1823ffb718e265bbfd57e5eba153",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/thumbs/thumb-25.jpg": {
+    "mtime": 1797160661.346584,
+    "ast_hash": "7fe6b9f4fde355ef6364bfb27b2757f8",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/thumbs/thumb-26.jpg": {
+    "mtime": 1797160661.3462253,
+    "ast_hash": "a687bfd2871aeb70d3c0726edb9dfb2a",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/thumbs/thumb-27.jpg": {
+    "mtime": 1797160661.3465798,
+    "ast_hash": "3f65a2d52750e58c8ab5d52e8e45c90a",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/thumbs/thumb-28.jpg": {
+    "mtime": 1797160661.3459659,
+    "ast_hash": "bc835f041002a445871f105a5efdc1d5",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/thumbs/thumb-29.jpg": {
+    "mtime": 1797160661.3480775,
+    "ast_hash": "7879fe86c8bf060da488886e6da64cd8",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/thumbs/thumb-30.jpg": {
+    "mtime": 1797160661.3475697,
+    "ast_hash": "9a8db4795b279b38f89b45ccba156e33",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/thumbs/thumb-31.jpg": {
+    "mtime": 1797160661.34712,
+    "ast_hash": "74985c28bef7a3d0e2d32d8bd95d9dc8",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/thumbs/thumb-32.jpg": {
+    "mtime": 1797160661.3473513,
+    "ast_hash": "035a8da97e2100183b62f45fe32d43ac",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/thumbs/thumb-33.jpg": {
+    "mtime": 1797160661.7835917,
+    "ast_hash": "3a5441a16ec47ac820acdec991c1737c",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/thumbs/thumb-34.jpg": {
+    "mtime": 1797160661.7858987,
+    "ast_hash": "691f6f771489e045adf221fb62df3b47",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/thumbs/thumb-35.jpg": {
+    "mtime": 1797160661.7846293,
+    "ast_hash": "2c419729c61813d016b12186b3ddf254",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/thumbs/thumb-36.jpg": {
+    "mtime": 1797160661.7853978,
+    "ast_hash": "f96e891009806e5d25c01c4797029953",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/thumbs/thumb-37.jpg": {
+    "mtime": 1797160661.7861264,
+    "ast_hash": "8f0ad074c517bb9e78156f552578eec6",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/thumbs/thumb-38.jpg": {
+    "mtime": 1797160661.7851903,
+    "ast_hash": "81078d248122868d9ad7af5a16a0d952",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/thumbs/thumb-39.jpg": {
+    "mtime": 1797160661.7838063,
+    "ast_hash": "f0e950811e8eeb8c332c850142cabf8c",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/thumbs/thumb-40.jpg": {
+    "mtime": 1797160661.783197,
+    "ast_hash": "3c34c92877f8589cd7c1bc7f9c5850b5",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/thumbs/thumb-41.jpg": {
+    "mtime": 1797160662.029442,
+    "ast_hash": "8e19ea7d7224ff916a3b0b776ebc528e",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/thumbs/thumb-42.jpg": {
+    "mtime": 1797160662.0292716,
+    "ast_hash": "fc06a5db5a37180bc83f3485f429a146",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/thumbs/thumb-43.jpg": {
+    "mtime": 1797160662.0291004,
+    "ast_hash": "ce91d58511e23a6293cdb4a863fdbd12",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/thumbs/thumb-44.jpg": {
+    "mtime": 1797160662.0291042,
+    "ast_hash": "350c3e2fb8b43c9f958a3e85de6874c9",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/web/slide-01.jpg": {
+    "mtime": 1797160659.7752924,
+    "ast_hash": "097909f7718701874f5ef4360a2520ce",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/web/slide-02.jpg": {
+    "mtime": 1797160659.773721,
+    "ast_hash": "193714e7dc24bc780a465f449d37ade1",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/web/slide-03.jpg": {
+    "mtime": 1797160659.785191,
+    "ast_hash": "6ef5b046f12d3edf8f2af9f16d39daf4",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/web/slide-04.jpg": {
+    "mtime": 1797160659.7788794,
+    "ast_hash": "2201bc59c73334df9bff90aa125d67a3",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/web/slide-05.jpg": {
+    "mtime": 1797160659.7768152,
+    "ast_hash": "0eb0a677129a25f1ee32c0c22234b7b9",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/web/slide-06.jpg": {
+    "mtime": 1797160659.777882,
+    "ast_hash": "79b645d2e01176eb0122e8598c7dd05b",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/web/slide-07.jpg": {
+    "mtime": 1797160659.7813087,
+    "ast_hash": "18928ecb912d33e10d00e170c6bb14e8",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/web/slide-08.jpg": {
+    "mtime": 1797160659.7800012,
+    "ast_hash": "0cd2e82f6004129c3ef92f6daa63cf74",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/web/slide-09.jpg": {
+    "mtime": 1797160660.215553,
+    "ast_hash": "e3e1afd9b5d86b18a285400fd88ad33f",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/web/slide-10.jpg": {
+    "mtime": 1797160660.2099485,
+    "ast_hash": "f463596c37287532ac9c4bfc9d7bb047",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/web/slide-11.jpg": {
+    "mtime": 1797160660.2161458,
+    "ast_hash": "d628b19afd022b913875b993c7e5630a",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/web/slide-12.jpg": {
+    "mtime": 1797160660.2282732,
+    "ast_hash": "856f8d6f09d6ee253578270fd8db591e",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/web/slide-13.jpg": {
+    "mtime": 1797160660.2054956,
+    "ast_hash": "7b7fd6ff4743eff30788260f5248b417",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/web/slide-14.jpg": {
+    "mtime": 1797160660.2139812,
+    "ast_hash": "bef2064942746a97b3d8e330808babdc",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/web/slide-15.jpg": {
+    "mtime": 1797160660.2300403,
+    "ast_hash": "f0848b0443bae46a2934ceb04974502d",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/web/slide-16.jpg": {
+    "mtime": 1797160660.2115417,
+    "ast_hash": "6e1fd7ca2210a7d744b5a0eff61771ef",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/web/slide-17.jpg": {
+    "mtime": 1797160660.702495,
+    "ast_hash": "d5d49488658f9e5aa2925ec858f3117d",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/web/slide-18.jpg": {
+    "mtime": 1797160660.6998754,
+    "ast_hash": "f850f2d7cb1e4aea27b4e9b1ae03a3f2",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/web/slide-19.jpg": {
+    "mtime": 1797160660.6971176,
+    "ast_hash": "aae77680f93b43bda148a0208586f600",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/web/slide-20.jpg": {
+    "mtime": 1797160660.6877928,
+    "ast_hash": "8d0b00c2aca7f87bdf2affedf361d8ec",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/web/slide-21.jpg": {
+    "mtime": 1797160660.702743,
+    "ast_hash": "d24431baaf039b129094e023254c09aa",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/web/slide-22.jpg": {
+    "mtime": 1797160660.69677,
+    "ast_hash": "886dcb1e1551383af7f6054d638fab32",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/web/slide-23.jpg": {
+    "mtime": 1797160660.6874318,
+    "ast_hash": "72261b1ebc9a22ebd335cbf4a877521b",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/web/slide-24.jpg": {
+    "mtime": 1797160660.679247,
+    "ast_hash": "b5cf335a0e4f420620bc96de70b51fa7",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/web/slide-25.jpg": {
+    "mtime": 1797160661.15982,
+    "ast_hash": "12d6a05d56d979db2349c7cd6d47fb0c",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/web/slide-26.jpg": {
+    "mtime": 1797160661.1549704,
+    "ast_hash": "030ece3794069fc7aded2c24bab52949",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/web/slide-27.jpg": {
+    "mtime": 1797160661.1717722,
+    "ast_hash": "773c64fbb8330a0b4df6c18f509f6443",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/web/slide-28.jpg": {
+    "mtime": 1797160661.1692152,
+    "ast_hash": "6b9b08c98cf4c45caa70299eb0c12408",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/web/slide-29.jpg": {
+    "mtime": 1797160661.160652,
+    "ast_hash": "ba663fbb9edd98f9c24c3f1aae958a89",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/web/slide-30.jpg": {
+    "mtime": 1797160661.1793022,
+    "ast_hash": "7d9884b183041be09d3d9d2474fe9079",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/web/slide-31.jpg": {
+    "mtime": 1797160661.1633127,
+    "ast_hash": "55854f77e5b379a9b000b14b79674b03",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/web/slide-32.jpg": {
+    "mtime": 1797160661.177429,
+    "ast_hash": "d569c58284c23527d03ca79325eddf73",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/web/slide-33.jpg": {
+    "mtime": 1797160661.612619,
+    "ast_hash": "641478ac592c6ef9886d1a481e3c137e",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/web/slide-34.jpg": {
+    "mtime": 1797160661.61705,
+    "ast_hash": "5c254e7a8b2ed80783d78efcbdc6abe9",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/web/slide-35.jpg": {
+    "mtime": 1797160661.610153,
+    "ast_hash": "d8d6532bd6331fb9b0f066f1d17fbe26",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/web/slide-36.jpg": {
+    "mtime": 1797160661.6266353,
+    "ast_hash": "4c2dc515c84d9d54a89f753e710b3647",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/web/slide-37.jpg": {
+    "mtime": 1797160661.5961154,
+    "ast_hash": "fda7c957530bfaec2c383f6f533abb28",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/web/slide-38.jpg": {
+    "mtime": 1797160661.6176972,
+    "ast_hash": "f05aad18a7a7dc97b30c25f297091c15",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/web/slide-39.jpg": {
+    "mtime": 1797160661.6190917,
+    "ast_hash": "47ed1914c9a579164c18e0628540523a",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/web/slide-40.jpg": {
+    "mtime": 1797160661.6201568,
+    "ast_hash": "fcb4766df73559102355efa1ef56454e",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/web/slide-41.jpg": {
+    "mtime": 1797160661.9263837,
+    "ast_hash": "27153014f3430f2f5c15556e0d18f133",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/web/slide-42.jpg": {
+    "mtime": 1797160661.925702,
+    "ast_hash": "3c03442cd6e9ef5b29ef1e563df52d7b",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/web/slide-43.jpg": {
+    "mtime": 1797160661.926773,
+    "ast_hash": "7f559260439f62b1991400b41fa949a5",
+    "semantic_hash": ""
+  },
+  "assets/images/portfolio/web/slide-44.jpg": {
+    "mtime": 1797160661.9259462,
+    "ast_hash": "29397480e2851e34c4219d03dd2d10bb",
     "semantic_hash": ""
   }
 }

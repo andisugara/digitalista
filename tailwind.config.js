@@ -38,7 +38,15 @@ module.exports = {
     'bg-white',
     'text-slate-700',
     'hover:bg-slate-100',
-    'is-visible'
+    'is-visible',
+    'opacity-40',
+    'opacity-55',
+    'ring-1',
+    'ring-2',
+    'ring-brand-pink',
+    'ring-white/15',
+    'border',
+    'border-slate-200'
   ],
   theme: {
     extend: {

@@ -287,3 +287,22 @@ details.faq-item[open] .faq-chevron {
 ::-webkit-scrollbar-thumb:hover {
   background: #94a3b8;
 }
+
+/* Dark sleek scrollbar for Portfolio Deck Thumbnail Strip */
+#deck-thumbs::-webkit-scrollbar {
+  height: 6px;
+}
+
+#deck-thumbs::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 9999px;
+}
+
+#deck-thumbs::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.22);
+  border-radius: 9999px;
+}
+
+#deck-thumbs::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 77, 128, 0.65);
+}

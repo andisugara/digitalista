@@ -6,6 +6,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initHeroSlider();
   initServiceTabs();
   initPortfolioTabs();
+  initPortfolioDeck();
   initClientTabs();
   initMediaNetworkTabs();
   initLightbox();
@@ -240,6 +241,225 @@ function initPortfolioTabs() {
       });
     });
   });
+}
+
+/* -------------------------------------------------------------
+   4B. PORTFOLIO 44-SLIDE PRESENTATION DECK VIEWER (PORTFOLIO.HTML)
+   ------------------------------------------------------------- */
+function initPortfolioDeck() {
+  const stage = document.getElementById('deck-stage');
+  const mainImg = document.getElementById('deck-main-img');
+  if (!stage || !mainImg) return;
+
+  const totalSlides = 44;
+  const counterEl = document.getElementById('deck-counter');
+  const chapterBadgeEl = document.getElementById('deck-chapter-badge');
+  const progressBar = document.getElementById('deck-progress-bar');
+  const jumpSelect = document.getElementById('deck-jump-select');
+  const prevBtn = document.getElementById('deck-prev');
+  const nextBtn = document.getElementById('deck-next');
+  const prevBarBtn = document.getElementById('deck-prev-bar');
+  const nextBarBtn = document.getElementById('deck-next-bar');
+  const zoomBtn = document.getElementById('deck-zoom-btn');
+  const chapterBtns = document.querySelectorAll('.deck-chapter-btn');
+  const thumbBtns = document.querySelectorAll('.deck-thumb');
+
+  const lbModal = document.getElementById('lightbox-modal');
+  const lbImg = document.getElementById('lightbox-img');
+  const lbCaption = document.getElementById('lightbox-caption');
+  const lbPrev = document.getElementById('lightbox-prev');
+  const lbNext = document.getElementById('lightbox-next');
+
+  let currentIndex = 0;
+  let deckLightboxOpen = false;
+  const preloaded = new Set();
+
+  const pad2 = (n) => String(n).padStart(2, '0');
+  const slideSrc = (idx) => `assets/images/portfolio/web/slide-${pad2(idx + 1)}.jpg`;
+
+  const getChapterLabel = (idx) => {
+    const page = idx + 1;
+    if (page === 1) return 'Cover';
+    if (page <= 23) return 'Pemerintah Pusat';
+    if (page <= 39) return 'Pemerintah Daerah';
+    if (page <= 43) return 'Swasta & Brand';
+    return 'BUMN';
+  };
+
+  const preloadSlide = (idx) => {
+    if (idx < 0 || idx >= totalSlides || preloaded.has(idx)) return;
+    preloaded.add(idx);
+    const img = new Image();
+    img.src = slideSrc(idx);
+  };
+
+  const syncLightbox = () => {
+    if (!deckLightboxOpen || !lbImg) return;
+    lbImg.src = slideSrc(currentIndex);
+    if (lbCaption) {
+      lbCaption.textContent = `Portfolio PT Digitalista Kreasi Indonesia — Slide ${pad2(currentIndex + 1)} / ${totalSlides} (${getChapterLabel(currentIndex)})`;
+    }
+  };
+
+  const goToSlide = (idx, scrollThumb = true) => {
+    const target = ((idx % totalSlides) + totalSlides) % totalSlides;
+    currentIndex = target;
+
+    const src = slideSrc(target);
+    const label = getChapterLabel(target);
+
+    mainImg.classList.add('opacity-40');
+    const loader = new Image();
+    loader.onload = () => {
+      mainImg.src = src;
+      mainImg.alt = `Portfolio PT Digitalista Kreasi Indonesia — Slide ${pad2(target + 1)} (${label})`;
+      mainImg.classList.remove('opacity-40');
+    };
+    loader.onerror = () => {
+      mainImg.src = src;
+      mainImg.classList.remove('opacity-40');
+    };
+    loader.src = src;
+
+    if (counterEl) counterEl.textContent = `Slide ${pad2(target + 1)} / ${totalSlides}`;
+    if (chapterBadgeEl) chapterBadgeEl.textContent = label;
+    if (progressBar) progressBar.style.width = `${((target + 1) / totalSlides) * 100}%`;
+    if (jumpSelect) jumpSelect.value = String(target);
+
+    // Sync active Chapter Tab
+    chapterBtns.forEach(btn => {
+      const start = parseInt(btn.getAttribute('data-chapter-start') || '0', 10);
+      const end = parseInt(btn.getAttribute('data-chapter-end') || '0', 10);
+      const isActive = target >= start && target <= end;
+      if (isActive) {
+        btn.classList.add('bg-gradient-digitalista', 'text-white', 'shadow-md');
+        btn.classList.remove('bg-white', 'text-slate-700', 'hover:bg-slate-100', 'border', 'border-slate-200');
+      } else {
+        btn.classList.remove('bg-gradient-digitalista', 'text-white', 'shadow-md');
+        btn.classList.add('bg-white', 'text-slate-700', 'hover:bg-slate-100', 'border', 'border-slate-200');
+      }
+    });
+
+    // Sync active Thumbnail & center it inside the horizontal filmstrip
+    thumbBtns.forEach((btn, i) => {
+      if (i === target) {
+        btn.classList.add('ring-2', 'ring-brand-pink', 'opacity-100');
+        btn.classList.remove('ring-1', 'ring-white/15', 'opacity-55');
+        if (scrollThumb) {
+          const thumbsWrap = document.getElementById('deck-thumbs');
+          if (thumbsWrap) {
+            const left = btn.offsetLeft - (thumbsWrap.clientWidth / 2) + (btn.clientWidth / 2);
+            thumbsWrap.scrollTo({ left: Math.max(0, left), behavior: 'smooth' });
+          }
+        }
+      } else {
+        btn.classList.remove('ring-2', 'ring-brand-pink', 'opacity-100');
+        btn.classList.add('ring-1', 'ring-white/15', 'opacity-55');
+      }
+    });
+
+    // Preload adjacent slides for instant next/prev flips
+    preloadSlide(target + 1);
+    preloadSlide(target + 2);
+    preloadSlide(target - 1);
+
+    syncLightbox();
+  };
+
+  const openDeckLightbox = () => {
+    if (!lbModal || !lbImg) return;
+    deckLightboxOpen = true;
+    if (lbPrev) lbPrev.classList.remove('hidden');
+    if (lbNext) lbNext.classList.remove('hidden');
+    syncLightbox();
+    lbModal.classList.remove('hidden');
+    setTimeout(() => lbModal.classList.remove('opacity-0'), 20);
+  };
+
+  const closeDeckLightbox = () => {
+    deckLightboxOpen = false;
+    if (lbPrev) lbPrev.classList.add('hidden');
+    if (lbNext) lbNext.classList.add('hidden');
+  };
+
+  // Button listeners
+  if (prevBtn) prevBtn.addEventListener('click', (e) => { e.stopPropagation(); goToSlide(currentIndex - 1); });
+  if (nextBtn) nextBtn.addEventListener('click', (e) => { e.stopPropagation(); goToSlide(currentIndex + 1); });
+  if (prevBarBtn) prevBarBtn.addEventListener('click', () => goToSlide(currentIndex - 1));
+  if (nextBarBtn) nextBarBtn.addEventListener('click', () => goToSlide(currentIndex + 1));
+  if (zoomBtn) zoomBtn.addEventListener('click', openDeckLightbox);
+  mainImg.addEventListener('click', openDeckLightbox);
+
+  if (lbPrev) lbPrev.addEventListener('click', (e) => { e.stopPropagation(); goToSlide(currentIndex - 1, false); });
+  if (lbNext) lbNext.addEventListener('click', (e) => { e.stopPropagation(); goToSlide(currentIndex + 1, false); });
+
+  const lbClose = document.getElementById('lightbox-close');
+  if (lbClose) lbClose.addEventListener('click', closeDeckLightbox);
+  if (lbModal) {
+    lbModal.addEventListener('click', (e) => {
+      if (e.target === lbModal || e.target.id === 'lightbox-backdrop') closeDeckLightbox();
+    });
+  }
+
+  chapterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const start = parseInt(btn.getAttribute('data-chapter-start') || '0', 10);
+      goToSlide(start);
+    });
+  });
+
+  thumbBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const idx = parseInt(btn.getAttribute('data-slide-index') || '0', 10);
+      goToSlide(idx);
+    });
+  });
+
+  if (jumpSelect) {
+    jumpSelect.addEventListener('change', (e) => {
+      goToSlide(parseInt(e.target.value, 10) || 0);
+    });
+  }
+
+  // Keyboard navigation (ArrowLeft / ArrowRight / Escape)
+  document.addEventListener('keydown', (e) => {
+    const tag = (document.activeElement?.tagName || '').toLowerCase();
+    if (tag === 'input' || tag === 'textarea' || tag === 'select') return;
+    if (e.key === 'ArrowRight') {
+      goToSlide(currentIndex + 1, !deckLightboxOpen);
+    } else if (e.key === 'ArrowLeft') {
+      goToSlide(currentIndex - 1, !deckLightboxOpen);
+    } else if (e.key === 'Escape' && deckLightboxOpen) {
+      closeDeckLightbox();
+    }
+  });
+
+  // Mobile Touch Swipe on stage & lightbox
+  const attachSwipe = (el) => {
+    if (!el) return;
+    let startX = 0;
+    let startY = 0;
+    el.addEventListener('touchstart', (e) => {
+      startX = e.changedTouches[0].clientX;
+      startY = e.changedTouches[0].clientY;
+    }, { passive: true });
+    el.addEventListener('touchend', (e) => {
+      const dx = e.changedTouches[0].clientX - startX;
+      const dy = e.changedTouches[0].clientY - startY;
+      if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy)) {
+        if (dx < 0) goToSlide(currentIndex + 1, !deckLightboxOpen);
+        else goToSlide(currentIndex - 1, !deckLightboxOpen);
+      }
+    }, { passive: true });
+  };
+
+  attachSwipe(stage);
+  attachSwipe(lbModal);
+
+  // Initial state & preload slide 2-3
+  preloaded.add(0);
+  preloadSlide(1);
+  preloadSlide(2);
 }
 
 /* -------------------------------------------------------------
