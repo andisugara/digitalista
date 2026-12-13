@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 600" width="450" height="600" role="img" aria-label="Contoh Tampilan Berita Tablet Press Release">
+  <defs>
+    <linearGradient id="tBrand" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF4D80"/>
+      <stop offset="52%" stop-color="#6C47FF"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="tPhoto" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="55%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Tablet Page Background -->
+  <rect width="450" height="600" fill="#FFFFFF"/>
+
+  <!-- Top Utility Bar -->
+  <rect width="450" height="26" fill="#0F172A"/>
+  <circle cx="22" cy="13" r="3.5" fill="#EF4444"/>
+  <text x="32" y="17" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#CBD5E1">
+    <tspan font-weight="700" fill="#FFFFFF">TERKINI  |  </tspan>Publikasi Press Release Media Nasional
+  </text>
+
+  <!-- Masthead -->
+  <rect y="26" width="450" height="44" fill="#FFFFFF"/>
+  <line x1="0" y1="70" x2="450" y2="70" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="20" y="38" width="20" height="20" rx="5" fill="#DC2626"/>
+  <text x="30" y="52" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">N</text>
+  <text x="48" y="53" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0F172A">NEWS<tspan fill="#DC2626">ID</tspan><tspan font-size="10" font-weight="400" fill="#64748B">.co.id</tspan></text>
+  <text x="200" y="52" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#475569">
+    <tspan fill="#DC2626">NASIONAL</tspan><tspan dx="14">BISNIS</tspan><tspan dx="14">TEKNO</tspan><tspan dx="14">LIFESTYLE</tspan>
+  </text>
+
+  <!-- Category Pill & Breadcrumb -->
+  <rect x="20" y="86" width="96" height="20" rx="10" fill="#FEF2F2" stroke="#FECACA"/>
+  <text x="68" y="99" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="700" fill="#DC2626" text-anchor="middle">SIARAN PERS</text>
+  <text x="126" y="99" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#64748B">Beranda / Ekonomi &amp; Bisnis</text>
+
+  <!-- Headline -->
+  <text x="20" y="130" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#0F172A">Strategi Publikasi Media Nasional</text>
+  <text x="20" y="154" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#0F172A">Bangun Reputasi &amp; Kredibilitas Brand</text>
+
+  <!-- Meta Byline -->
+  <text x="20" y="176" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#94A3B8">
+    <tspan font-weight="700" fill="#334155">Redaksi Ekonomi</tspan>  •  Jakarta  •  Terverifikasi Dewan Pers
+  </text>
+
+  <!-- Featured Article Graphic -->
+  <rect x="20" y="192" width="410" height="170" rx="12" fill="url(#tPhoto)"/>
+  <circle cx="370" cy="222" r="76" fill="#FF4D80" fill-opacity="0.24"/>
+  <circle cx="80" cy="340" r="68" fill="#38BDF8" fill-opacity="0.22"/>
+
+  <rect x="38" y="212" width="92" height="18" rx="9" fill="url(#tBrand)"/>
+  <text x="84" y="224" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="700" fill="#FFFFFF" text-anchor="middle">PRESS RELEASE</text>
+
+  <text x="38" y="264" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#FFFFFF">150+ Media Partner</text>
+  <text x="38" y="286" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#E2E8F0">Portal Berita Nasional, Ekonomi &amp; Lifestyle</text>
+
+  <rect x="38" y="308" width="180" height="28" rx="7" fill="#FFFFFF" fill-opacity="0.12"/>
+  <circle cx="54" cy="322" r="4.5" fill="#34D399"/>
+  <text x="66" y="325" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#F8FAFC">Terindeks Google News</text>
+
+  <rect x="230" y="308" width="180" height="28" rx="7" fill="#FFFFFF" fill-opacity="0.12"/>
+  <circle cx="246" cy="322" r="4.5" fill="#38BDF8"/>
+  <text x="258" y="325" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#F8FAFC">Laporan Clipping Resmi</text>
+
+  <!-- Article Body -->
+  <text x="20" y="390" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#334155">
+    <tspan font-weight="700" fill="#0F172A">JAKARTA — </tspan>Kehadiran berita resmi di portal media
+  </text>
+  <text x="20" y="409" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#334155">nasional menjadi fondasi kepercayaan audiens modern</text>
+  <text x="20" y="428" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#334155">terhadap produk, institusi, maupun layanan korporasi.</text>
+
+  <text x="20" y="456" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#475569">Distribusi press release terkurasi memastikan pesan</text>
+  <text x="20" y="475" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#475569">utama brand tampil optimal di desktop, tablet, dan HP.</text>
+
+  <!-- Related News Card -->
+  <rect x="20" y="500" width="410" height="78" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <rect x="34" y="514" width="68" height="16" rx="8" fill="#EDE9FE"/>
+  <text x="68" y="525" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="700" fill="#5C34FC" text-anchor="middle">BACA JUGA</text>
+  <text x="34" y="548" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#0F172A">Jaringan Media Nasional &amp; Internasional Digitalista</text>
+  <text x="34" y="566" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#64748B">Kompas • Detik • CNN Indonesia • CNBC • Tempo • Bisnis.com</text>
+</svg>

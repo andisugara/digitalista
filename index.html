@@ -190,97 +190,100 @@
             </div>
           </div>
 
-          <div class="lg:col-span-5 relative pt-4 lg:pt-0">
-            <div class="relative mx-auto max-w-lg lg:max-w-none">
+          <div class="lg:col-span-5 relative pt-2 lg:pt-0">
+            <div class="relative mx-auto max-w-xl lg:max-w-none group">
+              <!-- Soft Ambient Brand Glow Behind Devices (No Dark Box) -->
               <div
-                class="absolute -inset-3 bg-gradient-digitalista opacity-20 blur-2xl rounded-[2rem] pointer-events-none">
+                class="absolute inset-4 bg-gradient-digitalista opacity-15 blur-3xl rounded-full pointer-events-none">
               </div>
 
-              <!-- Floating Top-Right Badge (Zero overlap with mockup or bottom caption) -->
-              <div
-                class="hidden sm:flex absolute -top-5 -right-3 xl:-right-5 z-20 glass-card px-4 py-3 rounded-2xl shadow-xl items-center gap-3 animate-float">
-                <div
-                  class="w-10 h-10 rounded-xl bg-gradient-digitalista flex items-center justify-center text-white font-black text-sm shadow-sm shrink-0">
-                  150+
-                </div>
-                <div>
-                  <div class="text-[11px] text-slate-500 font-semibold leading-tight">Jaringan Media</div>
-                  <div class="text-xs font-extrabold text-slate-900 leading-tight mt-0.5">Online &amp; Cetak Nasional
+              <!-- Top Floating Media Network Badge -->
+              <div class="relative z-10 flex items-center justify-between gap-3 mb-4">
+                <span
+                  class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white/90 border border-slate-200/90 shadow-xs text-[11px] font-bold text-slate-700">
+                  <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                  Terindeks Google News
+                </span>
+                <div class="glass-card px-3.5 py-2 rounded-2xl shadow-lg flex items-center gap-2.5 animate-float">
+                  <div
+                    class="w-9 h-9 rounded-xl bg-gradient-digitalista flex items-center justify-center text-white font-black text-xs shadow-sm shrink-0">
+                    150+
+                  </div>
+                  <div>
+                    <div class="text-[10px] text-slate-500 font-semibold leading-tight">Jaringan Media</div>
+                    <div class="text-xs font-extrabold text-slate-900 leading-tight mt-0.5">Online Nasional</div>
                   </div>
                 </div>
               </div>
 
-              <div
-                class="relative rounded-3xl overflow-hidden shadow-2xl ring-1 ring-slate-900/10 bg-gradient-dark-brand p-5 sm:p-6 flex flex-col gap-5 group">
-                <div class="absolute inset-0 bg-grid-dark opacity-60 pointer-events-none"></div>
-
-                <!-- Top Live Publication Pill -->
-                <div class="relative z-10 flex items-center justify-between gap-2 pr-0 sm:pr-44">
-                  <span
-                    class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/10 border border-white/15 backdrop-blur-md text-[11px] font-bold uppercase tracking-wider text-brand-cyan">
-                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
-                    Mass Media &amp; PR
-                  </span>
+              <!-- 3-Device Composition: Laptop (Back-Left) + Tablet (Mid-Right) + Smartphone (Front-Center-Right) -->
+              <div class="relative z-10 pt-2 pb-5">
+                <!-- Laptop Mockup (Back-Left) -->
+                <div class="relative z-10 w-[78%] sm:w-[76%] transition-transform duration-500 group-hover:-translate-y-0.5">
+                  <div
+                    class="rounded-t-xl sm:rounded-t-2xl bg-slate-950 pt-2 px-1.5 sm:px-2 pb-1.5 border-[2px] border-slate-800 shadow-2xl overflow-hidden">
+                    <!-- Laptop Webcam Dot -->
+                    <div class="mx-auto mb-1.5 w-1.5 h-1.5 rounded-full bg-slate-700"></div>
+                    <!-- Screen Viewport: GANTI SRC DI BAWAH DENGAN FILE SCREENSHOT BERITA DESKTOP ASLI ANDA -->
+                    <div class="aspect-[16/10] rounded-sm bg-white overflow-hidden">
+                      <img src="assets/images/hero/press-release-news-dummy.svg"
+                        alt="Tampilan Press Release di Portal Berita Laptop"
+                        class="w-full h-full object-cover object-top">
+                    </div>
+                  </div>
+                  <!-- Realistic Brushed Aluminum MacBook Base -->
+                  <div
+                    class="w-[106%] -ml-[3%] h-3 sm:h-3.5 bg-gradient-to-b from-slate-200 via-slate-300 to-slate-400 rounded-t-[2px] rounded-b-xl border-t border-white/90 shadow-lg flex items-start justify-center">
+                    <div class="w-12 sm:w-14 h-1.5 bg-slate-400/90 rounded-b-md shadow-inner"></div>
+                  </div>
+                  <div class="w-[94%] mx-auto h-3 bg-slate-900/15 blur-md rounded-full -mt-0.5 pointer-events-none"></div>
                 </div>
 
-                <!-- Clean Side-by-Side Device Stage: Laptop + Smartphone (ZERO Overlap) -->
-                <div class="relative z-10 flex items-end justify-center gap-3 sm:gap-4 py-1">
-                  <!-- Laptop Mockup -->
-                  <div class="w-[73%] shrink-0 transition-transform duration-500 group-hover:-translate-y-0.5">
-                    <div class="rounded-t-xl bg-slate-900 border-2 border-slate-700/90 shadow-2xl overflow-hidden">
-                      <!-- Browser Top Chrome -->
-                      <div class="bg-slate-800 px-2.5 py-1.5 flex items-center gap-1.5 border-b border-slate-700/80">
-                        <span class="w-1.5 h-1.5 rounded-full bg-rose-400 shrink-0"></span>
-                        <span class="w-1.5 h-1.5 rounded-full bg-amber-400 shrink-0"></span>
-                        <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 shrink-0"></span>
-                        <div
-                          class="ml-1.5 flex-1 bg-slate-900/80 rounded px-2 py-0.5 text-[8px] text-slate-400 truncate font-medium">
-                          portalberita.id/press-release
-                        </div>
-                      </div>
-                      <!-- Screen Viewport: GANTI SRC DI BAWAH DENGAN FILE SCREENSHOT BERITA DESKTOP ASLI ANDA -->
-                      <div class="aspect-[16/10] bg-white overflow-hidden">
-                        <img src="assets/images/hero/press-release-news-dummy.svg"
-                          alt="Tampilan Press Release di Portal Berita Laptop"
+                <!-- Tablet / iPad Mockup (Mid-Right, overlapping right edge of Laptop) -->
+                <div
+                  class="absolute right-0 bottom-4 z-20 w-[34%] sm:w-[35%] transition-transform duration-500 group-hover:-translate-y-1">
+                  <div
+                    class="rounded-[14px] sm:rounded-[18px] bg-slate-950 p-[4px] sm:p-[5px] border border-slate-700/90 shadow-2xl ring-1 ring-slate-900/20">
+                    <div class="rounded-[10px] sm:rounded-[13px] overflow-hidden bg-white">
+                      <!-- Tablet Screen: GANTI SRC DI BAWAH DENGAN FILE SCREENSHOT BERITA TABLET ASLI ANDA -->
+                      <div class="aspect-[3/4] bg-white overflow-hidden">
+                        <img src="assets/images/hero/press-release-news-tablet-dummy.svg"
+                          alt="Tampilan Press Release di Tablet"
                           class="w-full h-full object-cover object-top">
                       </div>
                     </div>
-                    <!-- Laptop Base Hinge -->
-                    <div
-                      class="mx-auto w-[104%] -ml-[2%] h-2.5 bg-gradient-to-b from-slate-300 via-slate-400 to-slate-600 rounded-b-lg shadow-lg flex items-start justify-center">
-                      <div class="w-10 h-1 bg-slate-500/80 rounded-b"></div>
-                    </div>
                   </div>
-
-                  <!-- Smartphone Mockup (Cleanly Beside Laptop — Zero Overlap) -->
-                  <div
-                    class="w-[23%] min-w-[72px] max-w-[104px] shrink-0 rounded-[14px] sm:rounded-[16px] bg-slate-900 p-[3px] border border-slate-600/80 shadow-2xl ring-1 ring-black/40 transition-transform duration-500 group-hover:-translate-y-1">
-                    <div class="rounded-[11px] sm:rounded-[13px] overflow-hidden bg-white">
-                      <!-- Phone Notch -->
-                      <div class="bg-slate-950 flex justify-center py-1">
-                        <div class="w-6 h-1 rounded-full bg-slate-700"></div>
-                      </div>
-                      <!-- Phone Screen: GANTI SRC DI BAWAH DENGAN FILE SCREENSHOT BERITA MOBILE ASLI ANDA -->
-                      <div class="aspect-[9/16] bg-white overflow-hidden">
-                        <img src="assets/images/hero/press-release-news-mobile-dummy.svg"
-                          alt="Tampilan Press Release di Smartphone" class="w-full h-full object-cover object-top">
-                      </div>
-                    </div>
-                  </div>
+                  <div class="w-[86%] mx-auto h-3 bg-slate-900/20 blur-md rounded-full -mt-0.5 pointer-events-none"></div>
                 </div>
 
-                <!-- Bottom Editorial Caption (Clean, Unobstructed) -->
-                <div class="relative z-10 pt-3.5 border-t border-white/10 text-white">
-                  <div class="flex flex-wrap items-center justify-between gap-2">
-                    <h3 class="text-base sm:text-lg font-bold tracking-tight leading-snug">Sindikasi Ratusan Portal
-                      Berita Nasional</h3>
-                    <span
-                      class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-emerald-500/15 border border-emerald-400/25 text-[10px] font-bold text-emerald-300">
-                      Google News
-                    </span>
+                <!-- Smartphone / iPhone Mockup (Front-Center-Right, overlapping Laptop & Tablet) -->
+                <div
+                  class="absolute right-[24%] sm:right-[25%] bottom-1 z-30 w-[20%] sm:w-[21%] min-w-[66px] max-w-[104px] transition-transform duration-500 group-hover:-translate-y-1.5">
+                  <div
+                    class="rounded-[15px] sm:rounded-[19px] bg-slate-950 p-[3px] sm:p-[3.5px] border border-slate-700/90 shadow-2xl ring-1 ring-slate-900/30">
+                    <div class="relative rounded-[12px] sm:rounded-[15px] overflow-hidden bg-white">
+                      <!-- Dynamic Island -->
+                      <div class="absolute top-1 left-1/2 -translate-x-1/2 z-10 w-7 sm:w-8 h-1.5 rounded-full bg-slate-950"></div>
+                      <!-- Phone Screen: GANTI SRC DI BAWAH DENGAN FILE SCREENSHOT BERITA MOBILE ASLI ANDA -->
+                      <div class="aspect-[9/19] bg-white overflow-hidden">
+                        <img src="assets/images/hero/press-release-news-mobile-dummy.svg"
+                          alt="Tampilan Press Release di Smartphone"
+                          class="w-full h-full object-cover object-top">
+                      </div>
+                    </div>
                   </div>
-                  <p class="text-xs text-slate-300 mt-1 leading-relaxed">Kompas, Detik, CNN, CNBC, Tempo, Bisnis &amp;
-                    ratusan portal se-Indonesia.</p>
+                  <div class="w-[78%] mx-auto h-3 bg-slate-900/25 blur-md rounded-full mt-0.5 pointer-events-none"></div>
+                </div>
+              </div>
+
+              <!-- Light Subtle Caption Pill Below Devices -->
+              <div
+                class="relative z-10 mt-4 glass-card px-4 py-3 rounded-2xl shadow-sm flex flex-wrap items-center justify-between gap-2">
+                <div>
+                  <div class="text-xs sm:text-sm font-extrabold text-slate-900 leading-snug">Sindikasi Ratusan Portal
+                    Berita Nasional</div>
+                  <div class="text-[11px] text-slate-500 mt-0.5">Kompas, Detik, CNN, CNBC, Tempo, Bisnis &amp; portal
+                    se-Indonesia</div>
                 </div>
               </div>
             </div>
@@ -548,7 +551,7 @@
         <!-- Visual: Modern Corporate Office -->
         <div class="lg:col-span-5 relative reveal">
           <div class="relative rounded-3xl overflow-hidden shadow-2xl ring-1 ring-slate-900/10 bg-slate-950 group">
-            <img src="assets/images/showcase/manhattan-square.jpg" alt="The Manhattan Square Mid Tower Jakarta"
+            <img src="assets/images/showcase/manhattan-square.jpeg" alt="The Manhattan Square Mid Tower Jakarta"
               loading="lazy"
               class="w-full h-80 sm:h-96 xl:h-[450px] object-cover transform transition-transform duration-700 group-hover:scale-105">
             <div
@@ -1643,118 +1646,146 @@
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0 hover:border-brand-purple/40 transition-colors">
             <img src="assets/images/clients/pusat/panrb.png" alt="Kemenpan-RB" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0 hover:border-brand-purple/40 transition-colors">
             <img src="assets/images/clients/pusat/bmkg.webp" alt="BMKG" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0 hover:border-brand-purple/40 transition-colors">
             <img src="assets/images/clients/bumn/taspen.svg" alt="PT TASPEN" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0 hover:border-brand-purple/40 transition-colors">
             <img src="assets/images/clients/bumn/pnm.webp" alt="PNM BUMN" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0 hover:border-brand-purple/40 transition-colors">
             <img src="assets/images/clients/pusat/ojk.png" alt="OJK RI" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0 hover:border-brand-purple/40 transition-colors">
             <img src="assets/images/clients/pusat/kemenparekraf.png" alt="Kemenparekraf" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0 hover:border-brand-purple/40 transition-colors">
             <img src="assets/images/clients/pusat/kemensos.png" alt="Kemensos RI" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0 hover:border-brand-purple/40 transition-colors">
             <img src="assets/images/clients/pusat/lanri.png" alt="LAN RI" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0 hover:border-brand-purple/40 transition-colors">
             <img src="assets/images/clients/pemda/kabbekasi.webp" alt="Pemkab Bekasi" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0 hover:border-brand-purple/40 transition-colors">
             <img src="assets/images/clients/pemda/depok.png" alt="Pemkot Depok" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0 hover:border-brand-purple/40 transition-colors">
             <img src="assets/images/clients/pemda/jawabarat.webp" alt="Pemprov Jawa Barat" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0 hover:border-brand-purple/40 transition-colors">
             <img src="assets/images/clients/bumn/askrindo.png" alt="ASKRINDO" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0 hover:border-brand-purple/40 transition-colors">
             <img src="assets/images/clients/bumn/kbn.png" alt="PT KBN Persero" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0 hover:border-brand-purple/40 transition-colors">
             <img src="assets/images/clients/pusat/esdm.png" alt="Kementerian ESDM" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
         </div>
         <!-- Duplicate for seamless loop -->
         <div class="flex items-center gap-4 pr-4" aria-hidden="true">
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0">
             <img src="assets/images/clients/pusat/panrb.png" alt="" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0">
             <img src="assets/images/clients/pusat/bmkg.webp" alt="" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0">
             <img src="assets/images/clients/bumn/taspen.svg" alt="" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0">
             <img src="assets/images/clients/bumn/pnm.webp" alt="" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0">
             <img src="assets/images/clients/pusat/ojk.png" alt="" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0">
             <img src="assets/images/clients/pusat/kemenparekraf.png" alt="" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0">
             <img src="assets/images/clients/pusat/kemensos.png" alt="" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0">
             <img src="assets/images/clients/pusat/lanri.png" alt="" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0">
             <img src="assets/images/clients/pemda/kabbekasi.webp" alt="" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0">
             <img src="assets/images/clients/pemda/depok.png" alt="" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0">
             <img src="assets/images/clients/pemda/jawabarat.webp" alt="" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0">
             <img src="assets/images/clients/bumn/askrindo.png" alt="" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0">
             <img src="assets/images/clients/bumn/kbn.png" alt="" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0">
             <img src="assets/images/clients/pusat/esdm.png" alt="" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
         </div>
       </div>
 
@@ -1764,118 +1795,146 @@
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0 hover:border-brand-pink/40 transition-colors">
             <img src="assets/images/clients/swasta/majoo.svg" alt="majoo Indonesia" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0 hover:border-brand-pink/40 transition-colors">
             <img src="assets/images/clients/swasta/damaiputragroup.webp" alt="Damai Putra Group" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0 hover:border-brand-pink/40 transition-colors">
             <img src="assets/images/clients/swasta/omdcgroup.jpeg" alt="OMDC Group" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0 hover:border-brand-pink/40 transition-colors">
             <img src="assets/images/clients/swasta/dji.webp" alt="DJI Enterprise" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0 hover:border-brand-pink/40 transition-colors">
             <img src="assets/images/clients/swasta/ice.png" alt="ICE BSD City" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0 hover:border-brand-pink/40 transition-colors">
             <img src="assets/images/clients/swasta/xl-prioritas.webp" alt="XL Prioritas" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0 hover:border-brand-pink/40 transition-colors">
             <img src="assets/images/clients/swasta/dapurcokelat.png" alt="Dapur Cokelat" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0 hover:border-brand-pink/40 transition-colors">
             <img src="assets/images/clients/swasta/ecgo-bike.png" alt="ECGO Bike" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0 hover:border-brand-pink/40 transition-colors">
             <img src="assets/images/clients/lembagapendidikan/yayasanpendidikantelkom.png"
-              alt="Yayasan Pendidikan Telkom" loading="lazy" class="max-h-12 max-w-[120px] object-contain"></div>
+              alt="Yayasan Pendidikan Telkom" loading="lazy" class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0 hover:border-brand-pink/40 transition-colors">
             <img src="assets/images/clients/lembagapendidikan/trisakti.svg" alt="Universitas Trisakti" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0 hover:border-brand-pink/40 transition-colors">
             <img src="assets/images/clients/organisasi/inkindo.png" alt="INKINDO" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0 hover:border-brand-pink/40 transition-colors">
             <img src="assets/images/clients/organisasi/scbinternasionalconsulting.png"
-              alt="SCB International Consulting" loading="lazy" class="max-h-12 max-w-[120px] object-contain"></div>
+              alt="SCB International Consulting" loading="lazy" class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0 hover:border-brand-pink/40 transition-colors">
             <img src="assets/images/clients/swasta/petshopindonesia.png" alt="Petshop Indonesia" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0 hover:border-brand-pink/40 transition-colors">
             <img src="assets/images/clients/bumn/berdikari.webp" alt="PT Berdikari" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
         </div>
         <!-- Duplicate for seamless loop -->
         <div class="flex items-center gap-4 pr-4" aria-hidden="true">
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0">
             <img src="assets/images/clients/swasta/majoo.svg" alt="" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0">
             <img src="assets/images/clients/swasta/damaiputragroup.webp" alt="" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0">
             <img src="assets/images/clients/swasta/omdcgroup.jpeg" alt="" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0">
             <img src="assets/images/clients/swasta/dji.webp" alt="" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0">
             <img src="assets/images/clients/swasta/ice.png" alt="" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0">
             <img src="assets/images/clients/swasta/xl-prioritas.webp" alt="" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0">
             <img src="assets/images/clients/swasta/dapurcokelat.png" alt="" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0">
             <img src="assets/images/clients/swasta/ecgo-bike.png" alt="" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0">
             <img src="assets/images/clients/lembagapendidikan/yayasanpendidikantelkom.png" alt="" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0">
             <img src="assets/images/clients/lembagapendidikan/trisakti.svg" alt="" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0">
             <img src="assets/images/clients/organisasi/inkindo.png" alt="" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0">
             <img src="assets/images/clients/organisasi/scbinternasionalconsulting.png" alt="" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0">
             <img src="assets/images/clients/swasta/petshopindonesia.png" alt="" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0">
             <img src="assets/images/clients/bumn/berdikari.webp" alt="" loading="lazy"
-              class="max-h-12 max-w-[120px] object-contain"></div>
+              class="max-h-12 max-w-[120px] object-contain">
+          </div>
         </div>
       </div>
 
@@ -1885,15 +1944,18 @@
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0 hover:border-brand-blue/40 transition-colors">
             <img src="assets/images/clients/Logo%20Klien/Universitas/e11e707b-36cc-41a4-9625-cde1e83abb3c.png"
-              alt="Universitas Indonesia" loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain"></div>
+              alt="Universitas Indonesia" loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0 hover:border-brand-blue/40 transition-colors">
             <img src="assets/images/clients/Logo%20Klien/Universitas/telkom-university-logo-png_seeklogo-408307.png"
-              alt="Telkom University" loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain"></div>
+              alt="Telkom University" loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0 hover:border-brand-blue/40 transition-colors">
             <img src="assets/images/clients/Logo%20Klien/Universitas/Lencana%20Universitas%20Jenderal%20Soedirman.png"
-              alt="UNSOED" loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain"></div>
+              alt="UNSOED" loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0 hover:border-brand-blue/40 transition-colors">
             <img src="assets/images/clients/Logo%20Klien/Universitas/Lambang_Universitas_Negeri_Malang.jpg"
@@ -1902,152 +1964,188 @@
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0 hover:border-brand-blue/40 transition-colors">
             <img src="assets/images/clients/Logo%20Klien/Kuliner/43b9c319-58c3-40f7-ae51-8a2908eac04c.png" alt="MIXUE"
-              loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain"></div>
+              loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0 hover:border-brand-blue/40 transition-colors">
             <img src="assets/images/clients/Logo%20Klien/Kuliner/7ca37341-d365-4161-b6fe-5d467961444c.png"
-              alt="House of Rasa" loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain"></div>
+              alt="House of Rasa" loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0 hover:border-brand-blue/40 transition-colors">
             <img src="assets/images/clients/Logo%20Klien/Aplikasi/1681077804735-COROS_Wearables_Logo.png"
-              alt="COROS Wearables" loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain"></div>
+              alt="COROS Wearables" loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0 hover:border-brand-blue/40 transition-colors">
             <img src="assets/images/clients/Logo%20Klien/Aplikasi/logo-nav.png" alt="Levoit" loading="lazy"
-              class="max-h-12 max-w-[120px] rounded object-contain"></div>
+              class="max-h-12 max-w-[120px] rounded object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0 hover:border-brand-blue/40 transition-colors">
             <img src="assets/images/clients/Logo%20Klien/Aplikasi/logo-remington-002-500px.png" alt="Remington"
-              loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain"></div>
+              loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0 hover:border-brand-blue/40 transition-colors">
             <img src="assets/images/clients/Logo%20Klien/Aplikasi/cropped-cropped-Logo-Horizontal-Light-Blue.png"
-              alt="HSB Investasi" loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain"></div>
+              alt="HSB Investasi" loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0 hover:border-brand-blue/40 transition-colors">
             <img src="assets/images/clients/Logo%20Klien/Hotel/c2e3a6b3-238c-4821-a0ac-944c56b0d586.png"
-              alt="K-Club Ubud" loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain"></div>
+              alt="K-Club Ubud" loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0 hover:border-brand-blue/40 transition-colors">
             <img src="assets/images/clients/Logo%20Klien/Property/Logo%20Emas%20Shaistanaya%20City.png"
-              alt="Shaistanaya City" loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain"></div>
+              alt="Shaistanaya City" loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0 hover:border-brand-blue/40 transition-colors">
             <img src="assets/images/clients/Logo%20Klien/Klinik/f3cdc927-d722-432d-b23a-abfd4bef404b.png"
-              alt="MyDentismile" loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain"></div>
+              alt="MyDentismile" loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0 hover:border-brand-blue/40 transition-colors">
             <img src="assets/images/clients/Logo%20Klien/Klinik/ace40846-4953-4bbd-8951-d6d3b8cdf0c4.png" alt="REGROW"
-              loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain"></div>
+              loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0 hover:border-brand-blue/40 transition-colors">
             <img src="assets/images/clients/Logo%20Klien/Swasta/logo.4ffaa050.png" alt="Garasi.id" loading="lazy"
-              class="max-h-12 max-w-[120px] rounded object-contain"></div>
+              class="max-h-12 max-w-[120px] rounded object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0 hover:border-brand-blue/40 transition-colors">
             <img src="assets/images/clients/Logo%20Klien/Swasta/goda_logo_square_big_1771982107.png" alt="GODA"
-              loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain"></div>
+              loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0 hover:border-brand-blue/40 transition-colors">
             <img src="assets/images/clients/Logo%20Klien/Swasta/logo_servvo_1716781366.png" alt="SERVVO" loading="lazy"
-              class="max-h-12 max-w-[120px] rounded object-contain"></div>
+              class="max-h-12 max-w-[120px] rounded object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0 hover:border-brand-blue/40 transition-colors">
             <img src="assets/images/clients/Logo%20Klien/Kuliner/Nayati_Logo.png" alt="Nayati" loading="lazy"
-              class="max-h-12 max-w-[120px] rounded object-contain"></div>
+              class="max-h-12 max-w-[120px] rounded object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0 hover:border-brand-blue/40 transition-colors">
             <img
               src="assets/images/clients/Logo%20Klien/Aplikasi/Logo%20Mecapan%20Turkuois%20dengan%20Swoosh%20Dinamis.png"
-              alt="Mecapan" loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain"></div>
+              alt="Mecapan" loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0 hover:border-brand-blue/40 transition-colors">
             <img src="assets/images/clients/Logo%20Klien/Swasta/logo1.png" alt="Kautsar Motivatour" loading="lazy"
-              class="max-h-12 max-w-[120px] rounded object-contain"></div>
+              class="max-h-12 max-w-[120px] rounded object-contain">
+          </div>
         </div>
         <!-- Duplicate for seamless loop -->
         <div class="flex items-center gap-4 pr-4" aria-hidden="true">
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0">
             <img src="assets/images/clients/Logo%20Klien/Universitas/e11e707b-36cc-41a4-9625-cde1e83abb3c.png" alt=""
-              loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain"></div>
+              loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0">
             <img src="assets/images/clients/Logo%20Klien/Universitas/telkom-university-logo-png_seeklogo-408307.png"
-              alt="" loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain"></div>
+              alt="" loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0">
             <img src="assets/images/clients/Logo%20Klien/Universitas/Lencana%20Universitas%20Jenderal%20Soedirman.png"
-              alt="" loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain"></div>
+              alt="" loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0">
             <img src="assets/images/clients/Logo%20Klien/Universitas/Lambang_Universitas_Negeri_Malang.jpg" alt=""
-              loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain"></div>
+              loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0">
             <img src="assets/images/clients/Logo%20Klien/Kuliner/43b9c319-58c3-40f7-ae51-8a2908eac04c.png" alt=""
-              loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain"></div>
+              loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0">
             <img src="assets/images/clients/Logo%20Klien/Kuliner/7ca37341-d365-4161-b6fe-5d467961444c.png" alt=""
-              loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain"></div>
+              loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0">
             <img src="assets/images/clients/Logo%20Klien/Aplikasi/1681077804735-COROS_Wearables_Logo.png" alt=""
-              loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain"></div>
+              loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0">
             <img src="assets/images/clients/Logo%20Klien/Aplikasi/logo-nav.png" alt="" loading="lazy"
-              class="max-h-12 max-w-[120px] rounded object-contain"></div>
+              class="max-h-12 max-w-[120px] rounded object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0">
             <img src="assets/images/clients/Logo%20Klien/Aplikasi/logo-remington-002-500px.png" alt="" loading="lazy"
-              class="max-h-12 max-w-[120px] rounded object-contain"></div>
+              class="max-h-12 max-w-[120px] rounded object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0">
             <img src="assets/images/clients/Logo%20Klien/Aplikasi/cropped-cropped-Logo-Horizontal-Light-Blue.png" alt=""
-              loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain"></div>
+              loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0">
             <img src="assets/images/clients/Logo%20Klien/Hotel/c2e3a6b3-238c-4821-a0ac-944c56b0d586.png" alt=""
-              loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain"></div>
+              loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0">
             <img src="assets/images/clients/Logo%20Klien/Property/Logo%20Emas%20Shaistanaya%20City.png" alt=""
-              loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain"></div>
+              loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0">
             <img src="assets/images/clients/Logo%20Klien/Klinik/f3cdc927-d722-432d-b23a-abfd4bef404b.png" alt=""
-              loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain"></div>
+              loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0">
             <img src="assets/images/clients/Logo%20Klien/Klinik/ace40846-4953-4bbd-8951-d6d3b8cdf0c4.png" alt=""
-              loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain"></div>
+              loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0">
             <img src="assets/images/clients/Logo%20Klien/Swasta/logo.4ffaa050.png" alt="" loading="lazy"
-              class="max-h-12 max-w-[120px] rounded object-contain"></div>
+              class="max-h-12 max-w-[120px] rounded object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0">
             <img src="assets/images/clients/Logo%20Klien/Swasta/goda_logo_square_big_1771982107.png" alt=""
-              loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain"></div>
+              loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0">
             <img src="assets/images/clients/Logo%20Klien/Swasta/logo_servvo_1716781366.png" alt="" loading="lazy"
-              class="max-h-12 max-w-[120px] rounded object-contain"></div>
+              class="max-h-12 max-w-[120px] rounded object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0">
             <img src="assets/images/clients/Logo%20Klien/Kuliner/Nayati_Logo.png" alt="" loading="lazy"
-              class="max-h-12 max-w-[120px] rounded object-contain"></div>
+              class="max-h-12 max-w-[120px] rounded object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0">
             <img
               src="assets/images/clients/Logo%20Klien/Aplikasi/Logo%20Mecapan%20Turkuois%20dengan%20Swoosh%20Dinamis.png"
-              alt="" loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain"></div>
+              alt="" loading="lazy" class="max-h-12 max-w-[120px] rounded object-contain">
+          </div>
           <div
             class="w-44 h-24 rounded-2xl bg-white border border-slate-200/80 shadow-xs px-5 py-3 flex items-center justify-center shrink-0">
             <img src="assets/images/clients/Logo%20Klien/Swasta/logo1.png" alt="" loading="lazy"
-              class="max-h-12 max-w-[120px] rounded object-contain"></div>
+              class="max-h-12 max-w-[120px] rounded object-contain">
+          </div>
         </div>
       </div>
     </div>

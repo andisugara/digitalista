@@ -30,8 +30,8 @@
     "semantic_hash": ""
   },
   "about.html": {
-    "mtime": 1797158971.2586353,
-    "ast_hash": "d2737f848dc7d290c268611cd424d73e",
+    "mtime": 1797163380.140033,
+    "ast_hash": "3e6091ea97bb45236bd26aa03f871533",
     "semantic_hash": ""
   },
   "docker-compose.yml": {
@@ -40,8 +40,8 @@
     "semantic_hash": ""
   },
   "index.html": {
-    "mtime": 1797158971.2739441,
-    "ast_hash": "2a2307fb25f10d1820141e74f314f1b5",
+    "mtime": 1797163438.3126912,
+    "ast_hash": "1dd9604a0e15a3c506486f3a3e12a4d7",
     "semantic_hash": ""
   },
   "kontak.html": {
@@ -55,13 +55,13 @@
     "semantic_hash": ""
   },
   "portfolio.html": {
-    "mtime": 1797161081.879198,
-    "ast_hash": "6bb46c63f55dd6a15885b46016fb7db9",
+    "mtime": 1797163218.287431,
+    "ast_hash": "441d442e631c99dc7e2c0105a8fb62fb",
     "semantic_hash": ""
   },
   "tentang.html": {
-    "mtime": 1797158971.1675527,
-    "ast_hash": "d2737f848dc7d290c268611cd424d73e",
+    "mtime": 1797163379.9352279,
+    "ast_hash": "3e6091ea97bb45236bd26aa03f871533",
     "semantic_hash": ""
   },
   "Digitalista-ref-logo/Bonus/Digitalista Indonesia-14.png": {
@@ -874,9 +874,9 @@
     "ast_hash": "74a05b86e0b69f33ee853eb4746cd117",
     "semantic_hash": ""
   },
-  "assets/images/showcase/manhattan-square.jpg": {
-    "mtime": 1795883566.4417202,
-    "ast_hash": "899128853b7a452da3db8bcfb692fe20",
+  "assets/images/showcase/manhattan-square.jpeg": {
+    "mtime": 1797163182.251369,
+    "ast_hash": "2e651b732a7b88da114d64cb0aa89ef6",
     "semantic_hash": ""
   },
   "assets/images/showcase/media-coverage.jpg": {
@@ -2287,6 +2287,11 @@
   "assets/images/portfolio/web/slide-44.jpg": {
     "mtime": 1797160661.9259462,
     "ast_hash": "29397480e2851e34c4219d03dd2d10bb",
+    "semantic_hash": ""
+  },
+  "assets/images/hero/press-release-news-tablet-dummy.svg": {
+    "mtime": 1797163379.847352,
+    "ast_hash": "69a728e8c9c2b625b2ec048b4f1dccbd",
     "semantic_hash": ""
   }
 }

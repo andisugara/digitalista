@@ -198,12 +198,16 @@
         </button>
       </div>
 
-      <!-- Presentation Deck Frame -->
+      <!-- Presentation Deck inside Realistic Laptop Frame -->
       <div class="max-w-5xl mx-auto">
-        <div class="rounded-3xl bg-slate-950 p-3 sm:p-5 shadow-2xl ring-1 ring-slate-900/15 border border-slate-800/80">
+
+        <!-- Laptop Screen Lid -->
+        <div class="w-[95%] sm:w-[92%] mx-auto rounded-t-[1.5rem] sm:rounded-t-[1.85rem] bg-slate-950 pt-2.5 sm:pt-3 px-2.5 sm:px-4 pb-3 sm:pb-4 border-[3px] sm:border-[4px] border-b-0 border-slate-700/90 ring-1 ring-slate-900/20 shadow-2xl relative">
+          <!-- Laptop Webcam Dot -->
+          <div class="mx-auto mb-2 sm:mb-2.5 w-2 h-2 rounded-full bg-slate-700 ring-2 ring-slate-800/90"></div>
 
           <!-- Top Viewer Toolbar -->
-          <div class="flex flex-wrap items-center justify-between gap-3 pb-3 sm:pb-4 px-1 text-white">
+          <div class="flex flex-wrap items-center justify-between gap-3 pb-2.5 sm:pb-3 px-1 text-white">
             <div class="flex items-center gap-2.5">
               <span id="deck-chapter-badge" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-gradient-digitalista text-[11px] font-bold tracking-wide text-white shadow-sm">
                 Cover
@@ -225,7 +229,7 @@
           </div>
 
           <!-- 16:9 Main Slide Stage -->
-          <div id="deck-stage" class="relative aspect-video rounded-2xl overflow-hidden bg-white shadow-inner group select-none">
+          <div id="deck-stage" class="relative aspect-video rounded-xl overflow-hidden bg-white shadow-inner group select-none">
             <img id="deck-main-img" src="assets/images/portfolio/web/slide-01.jpg" alt="Portfolio PT Digitalista Kreasi Indonesia — Slide 01" class="w-full h-full object-contain bg-white transition-opacity duration-200 cursor-zoom-in">
 
             <!-- Prev Button Overlay -->
@@ -248,9 +252,25 @@
               <div id="deck-progress-bar" class="h-full bg-gradient-digitalista transition-all duration-300" style="width: 2.27%;"></div>
             </div>
           </div>
+        </div>
 
-          <!-- Bottom Navigation & Quick Jump Control Bar -->
-          <div class="mt-4 flex flex-wrap items-center justify-between gap-3 px-1">
+        <!-- Laptop Metallic Base / Footer -->
+        <div class="relative w-full">
+          <div class="h-4 sm:h-5 w-full bg-gradient-to-b from-slate-200 via-slate-300 to-slate-400 rounded-t-[4px] rounded-b-2xl shadow-xl border-t border-white/80 flex items-start justify-center">
+            <!-- MacBook Center Opening Notch -->
+            <div class="w-20 sm:w-28 h-2 sm:h-2.5 bg-gradient-to-b from-slate-400/90 to-slate-300 rounded-b-lg shadow-inner border-x border-b border-slate-400/60"></div>
+          </div>
+          <!-- Under-chassis dark lip -->
+          <div class="w-[96%] mx-auto h-1 bg-gradient-to-r from-slate-500/80 via-slate-600/80 to-slate-500/80 rounded-b-full"></div>
+          <!-- Soft Tabletop Shadow -->
+          <div class="w-[88%] mx-auto h-4 bg-slate-900/20 blur-lg rounded-full -mt-1 pointer-events-none"></div>
+        </div>
+
+        <!-- Control & Thumbnail Dock Below Laptop -->
+        <div class="mt-5 sm:mt-6 w-[95%] sm:w-[92%] mx-auto rounded-2xl bg-slate-950 p-3 sm:p-4 shadow-xl border border-slate-800/80">
+
+          <!-- Navigation & Quick Jump Control Bar -->
+          <div class="flex flex-wrap items-center justify-between gap-3 px-1">
             <button id="deck-prev-bar" type="button" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700/80 text-xs sm:text-sm font-bold text-slate-200 transition-all cursor-pointer">
               <span>&larr;</span>
               <span>Sebelumnya</span>
