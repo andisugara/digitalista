@@ -15,3 +15,10 @@ services:
       interval: 30s
       timeout: 5s
       retries: 3
+    networks:
+      - my-networks
+
+networks:
+  my-networks:
+    driver: bridge
+    external: true
