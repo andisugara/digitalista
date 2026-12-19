@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Sitemap lokasi resmi
+Sitemap: https://digitalistaindo.com/sitemap.xml

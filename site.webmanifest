@@ -1,0 +1,22 @@
+{
+  "name": "PT Digitalista Kreasi Indonesia",
+  "short_name": "Digitalista",
+  "description": "Mitra strategis di bidang Public Relations, Jasa Press Release, Iklan Videotron, Kelola Media Sosial, Event Organizer, dan Creative Production.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#5C34FC",
+  "lang": "id-ID",
+  "icons": [
+    {
+      "src": "/assets/logo/logo-mark.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/logo/logo-square.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

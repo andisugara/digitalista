@@ -30,8 +30,8 @@
     "semantic_hash": ""
   },
   "about.html": {
-    "mtime": 1797163380.140033,
-    "ast_hash": "3e6091ea97bb45236bd26aa03f871533",
+    "mtime": 1797676229.9730375,
+    "ast_hash": "5101dfd75f5f2e8d54ec2ab566ead0f9",
     "semantic_hash": ""
   },
   "docker-compose.yml": {
@@ -40,28 +40,28 @@
     "semantic_hash": ""
   },
   "index.html": {
-    "mtime": 1797163438.3126912,
-    "ast_hash": "1dd9604a0e15a3c506486f3a3e12a4d7",
+    "mtime": 1797676229.972057,
+    "ast_hash": "10f886e280cac93e5921dd9eedd743ac",
     "semantic_hash": ""
   },
   "kontak.html": {
-    "mtime": 1797158971.146255,
-    "ast_hash": "b21f77caebfe4a1da64f6e20f4cc9dcb",
+    "mtime": 1797676229.9756825,
+    "ast_hash": "2913fc5b58d77d1675edf0021b37d739",
     "semantic_hash": ""
   },
   "layanan.html": {
-    "mtime": 1797158971.2585511,
-    "ast_hash": "d63f9810522b1382e5a14c9fab305c6e",
+    "mtime": 1797676229.9742959,
+    "ast_hash": "17b57b902a62af6cd4f5df6b67b5dca0",
     "semantic_hash": ""
   },
   "portfolio.html": {
-    "mtime": 1797163218.287431,
-    "ast_hash": "441d442e631c99dc7e2c0105a8fb62fb",
+    "mtime": 1797676229.97483,
+    "ast_hash": "9ffe3c44a4279fb472718947551fa505",
     "semantic_hash": ""
   },
   "tentang.html": {
-    "mtime": 1797163379.9352279,
-    "ast_hash": "3e6091ea97bb45236bd26aa03f871533",
+    "mtime": 1797676229.9736989,
+    "ast_hash": "5101dfd75f5f2e8d54ec2ab566ead0f9",
     "semantic_hash": ""
   },
   "Digitalista-ref-logo/Bonus/Digitalista Indonesia-14.png": {
@@ -1625,8 +1625,8 @@
     "semantic_hash": ""
   },
   "assets/images/hero/press-release-news-mobile-dummy.svg": {
-    "mtime": 1797069220.4779382,
-    "ast_hash": "015ae81699d58b41ee61c025955cdb42",
+    "mtime": 1797163940.4124632,
+    "ast_hash": "5f3634d5cd42df1d5052b976110a0cda",
     "semantic_hash": ""
   },
   "assets/images/portfolio/PORTFOLIO PT DIGITALISTA KREASI INDONESIA_page-0001.jpg": {
@@ -2292,6 +2292,16 @@
   "assets/images/hero/press-release-news-tablet-dummy.svg": {
     "mtime": 1797163379.847352,
     "ast_hash": "69a728e8c9c2b625b2ec048b4f1dccbd",
+    "semantic_hash": ""
+  },
+  "robots.txt": {
+    "mtime": 1797676157.9265378,
+    "ast_hash": "3f2a58ee2435bc99fcc3d3fbdea8bbb8",
+    "semantic_hash": ""
+  },
+  "assets/images/og-digitalista.jpg": {
+    "mtime": 1797676135.8603506,
+    "ast_hash": "d5a5e3dcecf2526a2ef2d704d9cf205b",
     "semantic_hash": ""
   }
 }

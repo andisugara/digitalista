@@ -7,8 +7,9 @@ RUN rm -rf /usr/share/nginx/html/*
 # Copy custom nginx configuration
 COPY nginx.conf /etc/nginx/nginx.conf
 
-# Copy all HTML files and assets
+# Copy all HTML files, SEO files, and assets
 COPY *.html /usr/share/nginx/html/
+COPY robots.txt sitemap.xml site.webmanifest /usr/share/nginx/html/
 COPY assets/ /usr/share/nginx/html/assets/
 
 # Expose HTTP port
